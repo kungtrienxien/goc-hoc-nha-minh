@@ -1,0 +1,9 @@
+# Góc học nhà mình
+
+Trang học tập cho các bạn nhỏ trong nhà: chọn lớp, xem tổng hợp từng môn và những nội dung đáng nhớ, kèm hình minh họa kể chuyện và câu hỏi ôn nhanh.
+
+Hiện có:
+- Toán lớp 5: Ôn tập và bổ sung, Số thập phân, Các phép tính với số thập phân
+- Toán lớp 8: đủ 10 chương (Đa thức, Hằng đẳng thức và Phân tích nhân tử, Tứ giác, Thalès, Dữ liệu, Phân thức, Phương trình, Xác suất, Tam giác đồng dạng, Hình khối)
+
+Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt gì. Mở file bằng trình duyệt là dùng được.
