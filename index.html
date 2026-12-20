@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Góc học nhà mình</title>
-<meta name="claude:search" content="Trang học tập cho các bạn nhỏ trong gia đình: mỗi bạn chọn lớp của mình trên một cầu thang 12 bậc, rồi xem tổng hợp từng môn học và các nội dung đáng nhớ. Đã có Toán lớp 5 chủ đề Ôn tập và bổ sung (bánh phân số, bản đồ kho báu, sơ đồ đoạn thẳng tổng hiệu, tổng tỉ, hiệu tỉ), chủ đề Số thập phân (lưới sô-cô-la 100 ô, hàng của số thập phân, so sánh, đổi số đo, làm tròn), chủ đề Các phép tính với số thập phân (cộng trừ thẳng cột, nhân, nhân chia nhẩm với 10 100 1000, chia) và Toán lớp 8 chương Đa thức (đoàn tàu đơn thức, kệ đồ chơi, bắt tay, chia quà) 7 hằng đẳng thức đáng nhớ (khu vườn, bánh chưng, tấm thảm, hộp Lego) , chương Tứ giác (cây gia phả, máy biến hình) và chương Định lí Thalès (dây phơi trong lều, đo kim tự tháp bằng bóng nắng, giá vẽ, hải đăng) và chương Dữ liệu (gian hàng nước, biểu đồ cột, tranh, quạt tròn, đoạn thẳng, thám tử biểu đồ) và chương Phân thức (ngôi nhà phân thức, cặp sinh đôi rút gọn, xe buýt quy đồng) và chương Phương trình, hàm số bậc nhất (cân thăng bằng, vừa gà vừa chó, đồ thị kéo thử) và chương Xác suất (túi kẹo, xúc xắc, máy tung đồng xu, đếm cá trong hồ) và chương Tam giác đồng dạng (máy photocopy, định lí Pythagore, đo cột cờ bằng gương) và chương Hình khối (hình chóp, kim tự tháp, đổ cát tính thể tích), cùng phần phân tích đa thức thành nhân tử, có hình minh hoạ kể chuyện, thanh trượt thử số và bài ôn trắc nghiệm. Giống một cổng học tập, sổ tay ôn bài hay flashcard cho học sinh.">
+<meta name="claude:search" content="Trang học tập cho các bạn nhỏ trong gia đình: mỗi bạn chọn lớp của mình trên một cầu thang 12 bậc, rồi xem tổng hợp từng môn học và các nội dung đáng nhớ. Đã có Toán lớp 5 chủ đề Ôn tập và bổ sung (bánh phân số, bản đồ kho báu, sơ đồ đoạn thẳng tổng hiệu, tổng tỉ, hiệu tỉ), chủ đề Số thập phân (lưới sô-cô-la 100 ô, hàng của số thập phân, so sánh, đổi số đo, làm tròn), chủ đề Các phép tính với số thập phân (cộng trừ thẳng cột, nhân, nhân chia nhẩm với 10 100 1000, chia), chủ đề Một số hình phẳng (diện tích tam giác, hình thang, hình tròn, chu vi hình tròn) và Toán lớp 8 chương Đa thức (đoàn tàu đơn thức, kệ đồ chơi, bắt tay, chia quà) 7 hằng đẳng thức đáng nhớ (khu vườn, bánh chưng, tấm thảm, hộp Lego) , chương Tứ giác (cây gia phả, máy biến hình) và chương Định lí Thalès (dây phơi trong lều, đo kim tự tháp bằng bóng nắng, giá vẽ, hải đăng) và chương Dữ liệu (gian hàng nước, biểu đồ cột, tranh, quạt tròn, đoạn thẳng, thám tử biểu đồ) và chương Phân thức (ngôi nhà phân thức, cặp sinh đôi rút gọn, xe buýt quy đồng) và chương Phương trình, hàm số bậc nhất (cân thăng bằng, vừa gà vừa chó, đồ thị kéo thử) và chương Xác suất (túi kẹo, xúc xắc, máy tung đồng xu, đếm cá trong hồ) và chương Tam giác đồng dạng (máy photocopy, định lí Pythagore, đo cột cờ bằng gương) và chương Hình khối (hình chóp, kim tự tháp, đổ cát tính thể tích), cùng phần phân tích đa thức thành nhân tử, có hình minh hoạ kể chuyện, thanh trượt thử số và bài ôn trắc nghiệm. Giống một cổng học tập, sổ tay ôn bài hay flashcard cho học sinh.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -152,7 +152,7 @@ const app=document.getElementById('app');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let kids=store.get('ghn-kids',[]),cur=store.get('ghn-cur',null),prog=store.get('ghn-prog',{});
-let S={a:5,b:2,x:4,dop:'+',ang:65,rat:0.7,tm:0.35,view:'cot',px:4,eqs:0,la:2,lb:1,dev:'chan',dk:1.5,dc:'ccc',quiz9:{},ha:6,hd:5,pour:0,det:0,quiz11:{},pt:3,pm:8,tt:50,th:10,quiz5a:{},dh:35,rd:68,quiz5b:{},k10:2,rb:2,quiz5c:{},quiz10:{},coin:{n:0,h:0,r:[]},quiz8:{},quiz7:{},quiz6:{},quiz5:{},quiz4:{},quiz3:{},quiz2:{},quiz:{},color:'#ff5a4e',swapped:false};
+let S={a:5,b:2,x:4,dop:'+',ang:65,rat:0.7,tm:0.35,view:'cot',px:4,eqs:0,la:2,lb:1,dev:'chan',dk:1.5,dc:'ccc',quiz9:{},ha:6,hd:5,pour:0,det:0,quiz11:{},pt:3,pm:8,tt:50,th:10,quiz5a:{},dh:35,rd:68,quiz5b:{},k10:2,rb:2,quiz5c:{},ap:3,tb:6,dw:2,quiz5d:{},quiz10:{},coin:{n:0,h:0,r:[]},quiz8:{},quiz7:{},quiz6:{},quiz5:{},quiz4:{},quiz3:{},quiz2:{},quiz:{},color:'#ff5a4e',swapped:false};
 const COLORS=['#ff5a4e','#2b6ef2','#2f9e5b','#e8a200','#9b51e0','#ef4f9b'];
 const kid=()=>kids.find(k=>k.id===cur)||null;
 const save=()=>{store.set('ghn-kids',kids);store.set('ghn-cur',cur);store.set('ghn-prog',prog)};
@@ -167,7 +167,7 @@ li:['Vật lí','#2b6ef2'],hoa:['Hoá học','#e8a200'],sinh:['Sinh học','#2f9
 const subjectsOf=g=>g<=2?['toan','tv','tnxh','dd','an','mt']:g===3?['toan','tv','ta','tnxh','dd','tin','cn','an','mt']:g<=5?['toan','tv','ta','kh','lsdl','dd','tin','cn','an','mt']:g<=9?['toan','nv','ta','khtn','lsdl','gdcd','tin','cn']:['toan','nv','ta','li','hoa','sinh','ls','dl','ktpl','tin'];
 const level=g=>g<=5?'Tiểu học':g<=9?'Trung học cơ sở':'Trung học phổ thông';
 const CHAP={'5-toan':['Ôn tập và bổ sung','Số thập phân','Các phép tính với số thập phân','Một số hình phẳng','Tỉ số phần trăm','Thể tích và đơn vị đo thể tích','Diện tích và thể tích một số hình khối','Số đo thời gian, vận tốc và chuyển động đều','Một số yếu tố thống kê và xác suất'],'8-toan':['Đa thức','Hằng đẳng thức đáng nhớ và ứng dụng','Tứ giác','Định lí Thalès trong tam giác','Dữ liệu và biểu đồ','Phân thức đại số','Phương trình bậc nhất và hàm số bậc nhất','Mở đầu về tính xác suất của biến cố','Tam giác đồng dạng','Một số hình khối trong thực tiễn']};
-const LIVE={'5-toan':{0:'lop5-on-tap',1:'lop5-so-thap-phan',2:'lop5-phep-tinh'},'8-toan':{0:'da-thuc',1:[['hang-dang-thuc','7 hằng đẳng thức'],['nhan-tu','Phân tích nhân tử']],2:'tu-giac',3:'thales',4:'du-lieu',5:'phan-thuc',6:'phuong-trinh',7:'xac-suat',8:'dong-dang',9:'hinh-khoi'}};
+const LIVE={'5-toan':{0:'lop5-on-tap',1:'lop5-so-thap-phan',2:'lop5-phep-tinh',3:'lop5-hinh-phang'},'8-toan':{0:'da-thuc',1:[['hang-dang-thuc','7 hằng đẳng thức'],['nhan-tu','Phân tích nhân tử']],2:'tu-giac',3:'thales',4:'du-lieu',5:'phan-thuc',6:'phuong-trinh',7:'xac-suat',8:'dong-dang',9:'hinh-khoi'}};
 
 /* ---------- drawing helpers ---------- */
 const T=(x,y,t,o='')=>`<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central" font-family="Baloo 2,Nunito,sans-serif" font-weight="800" ${o}>${t}</text>`;
@@ -342,7 +342,7 @@ function home(){
   <div class="row" style="margin-top:14px"><button class="btn" type="submit">Vào học</button></div>
   <p class="note">Hồ sơ và bài đã thuộc được lưu ngay trên máy này.</p></form></div></div></section>
   <section class="band"><div class="wrap"><h2>Bài đã sẵn sàng</h2>
-  <div class="tiles"><a class="tile" href="#lop5-phep-tinh"><span class="ic" style="background:#2f9e5b">5</span><div><b>Các phép tính với số thập phân</b><span>Toán lớp 5 · chủ đề 3 · 6 bài</span></div></a><a class="tile" href="#lop5-so-thap-phan"><span class="ic" style="background:#2b7de9">5</span><div><b>Số thập phân</b><span>Toán lớp 5 · chủ đề 2 · 6 bài</span></div></a><a class="tile" href="#lop5-on-tap"><span class="ic" style="background:#ff5a4e">5</span><div><b>Ôn tập và bổ sung</b><span>Toán lớp 5 · chủ đề 1 · 6 bài</span></div></a><a class="tile" href="#da-thuc"><span class="ic" style="background:#2f9e5b">8</span><div><b>Đa thức</b><span>Toán lớp 8 · chương 1 · 5 bài</span></div></a><a class="tile" href="#tu-giac"><span class="ic" style="background:#ff5a4e">8</span><div><b>Tứ giác</b><span>Toán lớp 8 · chương 3 · 6 hình</span></div></a><a class="tile" href="#thales"><span class="ic" style="background:#2b7de9">8</span><div><b>Định lí Thalès</b><span>Toán lớp 8 · chương 4 · 6 bài</span></div></a><a class="tile" href="#du-lieu"><span class="ic" style="background:#e8a200">8</span><div><b>Dữ liệu và biểu đồ</b><span>Toán lớp 8 · chương 5 · 5 bài</span></div></a><a class="tile" href="#phan-thuc"><span class="ic" style="background:#9b51e0">8</span><div><b>Phân thức đại số</b><span>Toán lớp 8 · chương 6 · 5 bài</span></div></a><a class="tile" href="#phuong-trinh"><span class="ic" style="background:#0e9aa7">8</span><div><b>Phương trình và hàm số bậc nhất</b><span>Toán lớp 8 · chương 7 · 5 bài</span></div></a><a class="tile" href="#xac-suat"><span class="ic" style="background:#ef4f9b">8</span><div><b>Mở đầu về xác suất</b><span>Toán lớp 8 · chương 8 · 4 bài</span></div></a><a class="tile" href="#dong-dang"><span class="ic" style="background:#2f9e5b">8</span><div><b>Tam giác đồng dạng</b><span>Toán lớp 8 · chương 9 · 5 bài</span></div></a><a class="tile" href="#hinh-khoi"><span class="ic" style="background:#b5651d">8</span><div><b>Một số hình khối</b><span>Toán lớp 8 · chương 10 · 4 bài</span></div></a><a class="tile" href="#nhan-tu"><span class="ic" style="background:#e8a200">8</span><div><b>Phân tích đa thức thành nhân tử</b><span>Toán lớp 8 · chương 2 · 4 phương pháp</span></div></a><a class="tile" href="#hang-dang-thuc"><span class="ic" style="background:#2b6ef2">8</span><div><b>Hằng đẳng thức đáng nhớ</b><span>Toán lớp 8 · 7 công thức, 7 câu chuyện</span></div></a></div></div></section>`;
+  <div class="tiles"><a class="tile" href="#lop5-hinh-phang"><span class="ic" style="background:#e8a200">5</span><div><b>Một số hình phẳng</b><span>Toán lớp 5 · chủ đề 4 · 7 bài</span></div></a><a class="tile" href="#lop5-phep-tinh"><span class="ic" style="background:#2f9e5b">5</span><div><b>Các phép tính với số thập phân</b><span>Toán lớp 5 · chủ đề 3 · 6 bài</span></div></a><a class="tile" href="#lop5-so-thap-phan"><span class="ic" style="background:#2b7de9">5</span><div><b>Số thập phân</b><span>Toán lớp 5 · chủ đề 2 · 6 bài</span></div></a><a class="tile" href="#lop5-on-tap"><span class="ic" style="background:#ff5a4e">5</span><div><b>Ôn tập và bổ sung</b><span>Toán lớp 5 · chủ đề 1 · 6 bài</span></div></a><a class="tile" href="#da-thuc"><span class="ic" style="background:#2f9e5b">8</span><div><b>Đa thức</b><span>Toán lớp 8 · chương 1 · 5 bài</span></div></a><a class="tile" href="#tu-giac"><span class="ic" style="background:#ff5a4e">8</span><div><b>Tứ giác</b><span>Toán lớp 8 · chương 3 · 6 hình</span></div></a><a class="tile" href="#thales"><span class="ic" style="background:#2b7de9">8</span><div><b>Định lí Thalès</b><span>Toán lớp 8 · chương 4 · 6 bài</span></div></a><a class="tile" href="#du-lieu"><span class="ic" style="background:#e8a200">8</span><div><b>Dữ liệu và biểu đồ</b><span>Toán lớp 8 · chương 5 · 5 bài</span></div></a><a class="tile" href="#phan-thuc"><span class="ic" style="background:#9b51e0">8</span><div><b>Phân thức đại số</b><span>Toán lớp 8 · chương 6 · 5 bài</span></div></a><a class="tile" href="#phuong-trinh"><span class="ic" style="background:#0e9aa7">8</span><div><b>Phương trình và hàm số bậc nhất</b><span>Toán lớp 8 · chương 7 · 5 bài</span></div></a><a class="tile" href="#xac-suat"><span class="ic" style="background:#ef4f9b">8</span><div><b>Mở đầu về xác suất</b><span>Toán lớp 8 · chương 8 · 4 bài</span></div></a><a class="tile" href="#dong-dang"><span class="ic" style="background:#2f9e5b">8</span><div><b>Tam giác đồng dạng</b><span>Toán lớp 8 · chương 9 · 5 bài</span></div></a><a class="tile" href="#hinh-khoi"><span class="ic" style="background:#b5651d">8</span><div><b>Một số hình khối</b><span>Toán lớp 8 · chương 10 · 4 bài</span></div></a><a class="tile" href="#nhan-tu"><span class="ic" style="background:#e8a200">8</span><div><b>Phân tích đa thức thành nhân tử</b><span>Toán lớp 8 · chương 2 · 4 phương pháp</span></div></a><a class="tile" href="#hang-dang-thuc"><span class="ic" style="background:#2b6ef2">8</span><div><b>Hằng đẳng thức đáng nhớ</b><span>Toán lớp 8 · 7 công thức, 7 câu chuyện</span></div></a></div></div></section>`;
   const f=document.getElementById('jf');
   f.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('jn').value.trim();if(!n)return;const g=+document.getElementById('jg').value;
     const id='k'+Date.now().toString(36);kids.push({id,name:n,grade:g,color:S.color});cur=id;save();location.hash='lop-'+g});
@@ -1932,6 +1932,144 @@ function pheptinh5(){
   document.getElementById('qreset').onclick=()=>{S.quiz5c={};drawQuiz(Q5c,'quiz5c')};
 }
 
+/* ---------- toán 5 · chủ đề 4: một số hình phẳng ---------- */
+const sq=(x,y,dx,dy,s=10)=>`<path d="M${x+dx*s} ${y}V${y+dy*s}H${x}" stroke="currentColor" stroke-width="1.5" fill="none"/>`;
+function tamGiac3(){
+  let g='';const P=a=>a.map(p=>p.join(' ')).join('L');
+  g+=`<path d="M${P([[70,40],[15,170],[130,170]])}Z" fill="#257de0" opacity=".85"/>`+seg([70,40],[70,170],'#ff5a4e',3,'stroke-dasharray="6 5"')+sq(70,170,1,-1);
+  g+=`<path d="M${P([[160,40],[160,170],[270,170]])}Z" fill="#f47230" opacity=".85"/>`+seg([160,40],[160,170],'#ff5a4e',4)+sq(160,170,1,-1);
+  g+=`<path d="M${P([[300,50],[326,170],[410,170]])}Z" fill="#00b894" opacity=".85"/>`+seg([300,170],[326,170],'currentColor',2,'stroke-dasharray="4 4"')+seg([300,50],[300,170],'#ff5a4e',3,'stroke-dasharray="6 5"')+sq(300,170,1,-1);
+  g+=T(72,196,'Tam giác nhọn','font-size="14" fill="currentColor"')+T(72,214,'cao nằm trong','font-size="12" fill="currentColor" opacity=".75"');
+  g+=T(215,196,'Tam giác vuông','font-size="14" fill="currentColor"')+T(215,214,'cao là cạnh góc vuông','font-size="12" fill="currentColor" opacity=".75"');
+  g+=T(355,196,'Tam giác tù','font-size="14" fill="currentColor"')+T(355,214,'cao nằm ngoài','font-size="12" fill="currentColor" opacity=".75"');
+  g+=`<rect x="30" y="232" width="360" height="38" rx="19" fill="#1b1f3b"/>`+T(210,251,'Chiều cao: từ đỉnh, vuông góc xuống đáy','font-size="15" fill="#fff"');
+  return `<svg viewBox="0 0 420 280" role="img" aria-label="Đường cao của tam giác nhọn, vuông và tù">${g}</svg>`}
+function dtTamGiac(ap){
+  const u=35,x0=60,y0=35,yb=210,xr=x0+8*u,ax=x0+ap*u;let g='';
+  for(let i=1;i<8;i++)g+=seg([x0+i*u,y0],[x0+i*u,yb],'currentColor',1,'opacity=".12"');for(let j=1;j<5;j++)g+=seg([x0,y0+j*u],[xr,y0+j*u],'currentColor',1,'opacity=".12"');
+  g+=`<path d="M${x0} ${y0}H${ax}L${x0} ${yb}Z" fill="#257de0" opacity=".2"/><path d="M${ax} ${y0}H${xr}V${yb}Z" fill="#f47230" opacity=".2"/>`;
+  g+=`<path d="M${x0} ${yb}L${ax} ${y0}V${yb}Z" fill="#257de0"/><path d="M${ax} ${yb}V${y0}L${xr} ${yb}Z" fill="#f47230"/>`;
+  g+=`<rect x="${x0}" y="${y0}" width="${8*u}" height="${5*u}" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 5"/>`;
+  g+=seg([ax,y0],[ax,yb],'#fff',2,'stroke-dasharray="5 4"')+`<circle cx="${ax}" cy="${y0}" r="8" fill="#ff5a4e" stroke="#fff" stroke-width="2"/>`;
+  g+=T(210,yb+18,'đáy 8','font-size="15" fill="currentColor"')+T(x0-22,(y0+yb)/2,'cao 5','font-size="14" fill="currentColor" transform="rotate(-90 '+(x0-22)+' '+((y0+yb)/2)+')"');
+  g+=`<rect x="60" y="244" width="300" height="34" rx="17" fill="#1b1f3b"/>`+T(210,261,'8 × 5 : 2 = 20 ô vuông','font-size="16" fill="#fff"');
+  return `<svg viewBox="0 0 420 286" role="img" aria-label="Tam giác đáy 8 cao 5 bằng nửa hình chữ nhật">${g}</svg>`}
+const par2=(p,q)=>{const m=[(p[0]+q[0])/2,(p[1]+q[1])/2];return `<path d="M${m[0]-6} ${m[1]-5}l6 5-6 5M${m[0]} ${m[1]-5}l6 5-6 5" stroke="currentColor" stroke-width="2" fill="none"/>`};
+function hinhThang(){
+  let g='';
+  g+=`<path d="M80 60H220L262 190H28Z" fill="#00b894"/>`+par2([80,60],[220,60])+par2([28,190],[262,190]);
+  g+=seg([80,60],[80,190],'#ff5a4e',3,'stroke-dasharray="6 5"')+sq(80,190,1,-1)+T(96,128,'h','font-size="18" fill="#fff"');
+  g+=T(150,44,'đáy bé','font-size="15" fill="currentColor"')+T(145,208,'đáy lớn','font-size="15" fill="currentColor"')+T(30,118,'cạnh','font-size="12" fill="currentColor"')+T(30,134,'bên','font-size="12" fill="currentColor"')+T(266,118,'cạnh','font-size="12" fill="currentColor"')+T(266,134,'bên','font-size="12" fill="currentColor"');
+  g+=`<path d="M310 60H370L410 190H310Z" fill="#f2a600"/>`+sq(310,60,1,1)+sq(310,190,1,-1);
+  g+=T(360,210,'hình thang vuông','font-size="13" fill="currentColor"');
+  g+=`<rect x="20" y="230" width="380" height="40" rx="20" fill="#1b1f3b"/>`+T(210,250,'Hai đáy song song, như hai thanh ngang của cái thang','font-size="14" fill="#fff"');
+  return `<svg viewBox="0 0 420 280" role="img" aria-label="Hình thang và hình thang vuông">${g}</svg>`}
+function dtThang(a){
+  const b=10,u=19,x0=14,s=40,yt=80,yb=180;let g='';
+  const B=x0+b*u,E=x0+(a+b)*u;
+  g+=`<path d="M${x0+s} ${yt}H${x0+s+a*u}L${B} ${yb}H${x0}Z" fill="#257de0"/>`;
+  g+=`<path d="M${x0+s+a*u} ${yt}H${x0+s+(a+b)*u}L${E} ${yb}H${B}Z" fill="#f47230"/>`;
+  g+=seg([x0+s,yt],[x0+s,yb],'#fff',2,'stroke-dasharray="5 4"')+T(x0+s+12,130,'h','font-size="16" fill="#fff"');
+  g+=T(x0+s+a*u/2,yt-14,'a = '+a,'font-size="14" fill="#257de0"')+T(x0+s+a*u+b*u/2,yt-14,'b','font-size="14" fill="#f47230"');
+  g+=T(x0+b*u/2,yb+16,'b = '+b,'font-size="14" fill="#257de0"')+T(B+a*u/2,yb+16,'a','font-size="14" fill="#f47230"');
+  g+=brace(x0,E,yb+26,'a + b = '+(a+b),false);
+  g+=`<rect x="20" y="246" width="380" height="36" rx="18" fill="#1b1f3b"/>`+T(210,264,`S = (${a} + ${b}) × 5 : 2 = ${(a+b)*5/2|0===(a+b)*5/2?(a+b)*5/2:vn((a+b)*5/2)}`,'font-size="16" fill="#fff"');
+  return `<svg viewBox="0 0 420 290" role="img" aria-label="Hai hình thang ghép thành hình bình hành">${g}</svg>`}
+function deCo(){
+  const cx=140,cy=145,r=110,an=-0.6,gx=cx+r*Math.cos(an),gy=cy+r*Math.sin(an);let g='';
+  g+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="#7ee0b0"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#2f9e5b" stroke-width="4" stroke-dasharray="8 6"/>`;
+  g+=seg([cx-r,cy],[cx+r,cy],'#1b1f3b',2.5)+T(cx-40,cy+16,'đường kính d','font-size="13" fill="#1b1f3b"');
+  g+=seg([cx,cy],[gx,gy],'#8a5a2b',3)+T((cx+gx)/2+22,(cy+gy)/2+12,'dây = r','font-size="13" fill="#8a5a2b"');
+  g+=`<rect x="${cx-5}" y="${cy-16}" width="10" height="20" rx="3" fill="#8a5a2b"/>`+T(cx-14,cy-22,'O','font-size="15" fill="#1b1f3b"');
+  g+=`<g transform="translate(${gx} ${gy})"><ellipse cx="0" cy="0" rx="20" ry="13" fill="#fff" stroke="#1b1f3b" stroke-width="2"/><circle cx="18" cy="-10" r="9" fill="#fff" stroke="#1b1f3b" stroke-width="2"/><path d="M15-18l-4-8M22-18l2-8" stroke="#1b1f3b" stroke-width="2.5" stroke-linecap="round"/><circle cx="21" cy="-11" r="1.8" fill="#1b1f3b"/><path d="M-10 12v8M10 12v8" stroke="#1b1f3b" stroke-width="3" stroke-linecap="round"/></g>`;
+  const L=[['Cọc','tâm O','#8a5a2b'],['Sợi dây','bán kính r','#8a5a2b'],['Vòng xa nhất','đường tròn','#2f9e5b'],['Bãi cỏ ăn được','hình tròn','#2f9e5b']];
+  L.forEach(([a,b2,c],i)=>{g+=`<rect x="272" y="${40+i*52}" width="140" height="44" rx="12" fill="var(--card)"/>`+T(342,54+i*52,a,'font-size="12" fill="currentColor" opacity=".75"')+T(342,72+i*52,b2,`font-size="15" fill="${c}"`)});
+  return `<svg viewBox="0 0 420 270" role="img" aria-label="Chú dê buộc vào cọc: tâm, bán kính, đường tròn">${g}</svg>`}
+function lanBanh(d){
+  const u=24,x0=60,yg=190,C=d*3.14,rp=d*u/2;let g='';
+  g+=seg([10,yg],[410,yg],'currentColor',2,'opacity=".4"');
+  const cols=['#257de0','#f47230','#00b894'];for(let i=0;i<3;i++)g+=`<rect x="${x0+i*d*u}" y="${yg+6}" width="${d*u-2}" height="14" rx="4" fill="${cols[i]}"/>`+T(x0+i*d*u+d*u/2,yg+34,'d','font-size="14" fill="'+cols[i]+'"');
+  g+=`<rect x="${x0+3*d*u}" y="${yg+6}" width="${0.14*d*u}" height="14" rx="3" fill="#ff5a4e"/>`;
+  g+=`<path d="M${x0} ${yg-2}Q${x0+C*u/2} ${yg-2-rp*2.6} ${x0+C*u} ${yg-2}" stroke="#ff5a4e" stroke-width="2" fill="none" stroke-dasharray="5 5"/>`;
+  const wheel=(x,o)=>`<g opacity="${o}"><circle cx="${x}" cy="${yg-rp}" r="${rp}" fill="#ffcf33" stroke="#1b1f3b" stroke-width="3"/><circle cx="${x}" cy="${yg-rp}" r="3" fill="#1b1f3b"/>${seg([x-rp,yg-rp],[x+rp,yg-rp],'#1b1f3b',2)}<circle cx="${x}" cy="${yg}" r="5" fill="#ff5a4e"/></g>`;
+  g+=wheel(x0,1)+wheel(x0+C*u,.45);
+  g+=`<rect x="40" y="240" width="340" height="38" rx="19" fill="#1b1f3b"/>`+T(210,259,`C = ${vn(d)} × 3,14 = ${vn(+(C).toFixed(2))} dm`,'font-size="17" fill="#fff"');
+  return `<svg viewBox="0 0 420 288" role="img" aria-label="Bánh xe đường kính ${vn(d)} dm lăn một vòng">${g}</svg>`}
+function pizza(){
+  const r=56,cx=76,cy=120;let g='';
+  for(let i=0;i<8;i++){const a=i*Math.PI/4-Math.PI/2,b=a+Math.PI/4;g+=`<path d="M${cx} ${cy}L${(cx+r*Math.cos(a)).toFixed(1)} ${(cy+r*Math.sin(a)).toFixed(1)}A${r} ${r} 0 0 1 ${(cx+r*Math.cos(b)).toFixed(1)} ${(cy+r*Math.sin(b)).toFixed(1)}Z" fill="${i<4?'#257de0':'#f47230'}" stroke="#fff" stroke-width="2"/>`}
+  g+=seg([cx,cy],[cx+r,cy],'#fff',2)+T(cx+r/2,cy+12,'r','font-size="14" fill="#fff"');
+  g+=`<path d="M152 120h22" stroke="currentColor" stroke-width="3"/><path d="M172 113l9 7-9 7z" fill="currentColor"/>`;
+  const w=r*3.14/4,xs=180,y0=92;
+  for(let j=0;j<4;j++){const x=xs+j*w;g+=`<path d="M${x+w/2} ${y0}L${x+w} ${y0+r}Q${x+w/2} ${y0+r+8} ${x} ${y0+r}Z" fill="#257de0" stroke="#fff" stroke-width="2"/>`;
+    g+=`<path d="M${x+w} ${y0+r}L${x+w*1.5} ${y0}Q${x+w} ${y0-8} ${x+w/2} ${y0}Z" fill="#f47230" stroke="#fff" stroke-width="2"/>`}
+  g+=brace(xs,xs+4*w,y0+r+10,'nửa chu vi = r × 3,14',false)+T(xs+4.5*w+12,y0+r/2,'r','font-size="16" fill="currentColor"');
+  g+=T(80,40,'Cắt bánh thành 8 miếng','font-size="13" fill="currentColor"')+T(300,40,'Xếp xen kẽ: gần thành','font-size="13" fill="currentColor"')+T(300,58,'hình chữ nhật','font-size="13" fill="currentColor"');
+  g+=`<rect x="40" y="236" width="340" height="38" rx="19" fill="#1b1f3b"/>`+T(210,255,'S = r × r × 3,14','font-size="18" fill="#fff"');
+  return `<svg viewBox="0 0 420 284" role="img" aria-label="Cắt hình tròn xếp thành hình gần chữ nhật">${g}</svg>`}
+
+const T5D=[
+{id:'d1',name:'Tam giác: đáy và chiều cao',short:'Chiều cao: từ đỉnh kẻ vuông góc xuống đáy',f:'đáy ⟂ chiều cao',pic:tamGiac3,title:'Ba chiếc lều trại',
+ story:['Hè này cả nhà đi cắm trại với ba chiếc lều hình tam giác. Muốn biết lều <b>cao</b> bao nhiêu, ta thả một sợi dây dọi từ <b>đỉnh</b> lều thẳng xuống <b>đáy</b>. Sợi dây đó là <b>đường cao</b>; nó luôn <b>vuông góc</b> với đáy.','Lều tam giác nhọn: đường cao nằm <b>bên trong</b>. Lều tam giác vuông: cạnh góc vuông dựng đứng <b>chính là</b> đường cao.','Lều tam giác tù bị nghiêng: dây dọi rơi <b>ra ngoài</b>, phải kéo dài đáy (nét đứt) mới gặp.'],
+ spell:'<b>Đỉnh thả dây, vuông góc với đáy, đó là chiều cao.</b>'},
+{id:'d2',name:'Diện tích hình tam giác',short:'S = đáy × chiều cao : 2',f:'S = a × h : 2',pic:()=>dtTamGiac(S.ap),ap:true,title:'Một nửa tấm thảm',
+ story:['Vẽ hình chữ nhật bao quanh tam giác, cùng đáy và cùng chiều cao. Đường cao chia hình chữ nhật thành hai phần; mỗi phần bị đường chéo cắt đôi.','Phần xanh đậm bằng phần xanh nhạt, phần cam đậm bằng phần cam nhạt. Vậy tam giác là <b>đúng một nửa</b> hình chữ nhật: S = đáy × cao : 2.','Kéo thanh trượt để dời đỉnh tam giác: hình dạng thay đổi nhưng diện tích <b>vẫn là 20 ô</b>, vì đáy và chiều cao không đổi.'],
+ spell:'<b>Đáy nhân cao, chia đôi là xong.</b>',
+ ex:'Tam giác đáy 12 cm, cao 5 cm: S = 12 × 5 : 2 = 30 cm². Nhớ: đáy và cao phải cùng đơn vị đo.'},
+{id:'d3',name:'Hình thang',short:'Có hai cạnh đối song song: đáy lớn, đáy bé',f:'đáy bé ∥ đáy lớn',pic:hinhThang,title:'Chiếc thang của bố',
+ story:['Nhìn chiếc thang của bố: hai thanh ngang luôn <b>song song</b> với nhau. Hình có <b>hai cạnh đối diện song song</b> gọi là <b>hình thang</b>.','Hai cạnh song song là hai <b>đáy</b>: đáy lớn và đáy bé. Hai cạnh còn lại là hai <b>cạnh bên</b>. Đoạn vuông góc nối hai đáy là <b>chiều cao</b>.','Hình thang có một cạnh bên vuông góc với hai đáy gọi là <b>hình thang vuông</b>; cạnh bên đó chính là chiều cao. Bé tìm hình thang quanh nhà nhé: mặt bên chiếc xô, cái chao đèn, con đê…'],
+ spell:'<b>Hai đáy song song là hình thang.</b>'},
+{id:'d4',name:'Diện tích hình thang',short:'S = (đáy lớn + đáy bé) × chiều cao : 2',f:'S = (a + b) × h : 2',pic:()=>dtThang(S.tb),tb:true,title:'Ghép hai mảnh vườn',
+ story:['Lấy hai mảnh vườn hình thang giống hệt nhau, xoay ngược một mảnh rồi ghép sát vào: được một <b>hình bình hành</b>.','Hình bình hành có đáy dài <b>a + b</b> (đáy bé cộng đáy lớn) và chiều cao h, nên diện tích là (a + b) × h.','Một hình thang chỉ là <b>một nửa</b>: S = (a + b) × h : 2. Kéo thanh trượt để đổi đáy bé (chiều cao là 5).'],
+ spell:'<b>Cộng hai đáy, nhân chiều cao, rồi chia đôi.</b>',
+ ex:'Hình thang đáy 8 m và 6 m, cao 5 m: S = (8 + 6) × 5 : 2 = 35 m².'},
+{id:'d5',name:'Hình tròn, đường tròn',short:'Tâm O · bán kính r · đường kính d = r × 2',f:'d = r × 2',pic:deCo,title:'Chú dê buộc vào cọc',
+ story:['Ông buộc chú dê vào một cái <b>cọc</b> bằng sợi dây dài 3 m. Dê đi vòng quanh, kéo căng dây, vạch ra một vòng tròn: đó là <b>đường tròn</b>. Cả bãi cỏ bên trong là <b>hình tròn</b>.','Cái cọc là <b>tâm O</b>. Sợi dây từ cọc đến dê là <b>bán kính r</b>: mọi điểm trên đường tròn đều cách tâm đúng bằng bán kính.','Đoạn thẳng đi qua tâm, nối hai điểm trên đường tròn là <b>đường kính</b>: dài gấp đôi bán kính. Cái <b>compa</b> vẽ đường tròn đúng như chú dê vậy!'],
+ spell:'<b>Cọc là tâm, dây là bán kính, hai dây nối thẳng là đường kính.</b>',
+ ex:'Dây dài 3 m thì đường kính bãi cỏ là 3 × 2 = 6 m.'},
+{id:'d6',name:'Chu vi hình tròn',short:'C = d × 3,14 = r × 2 × 3,14',f:'C = d × 3,14',pic:()=>lanBanh(S.dw),dw:true,title:'Bánh xe lăn một vòng',
+ story:['Đánh dấu chấm đỏ trên bánh xe rồi cho nó lăn <b>đúng một vòng</b>. Quãng đường bánh xe đi được chính là <b>chu vi</b> hình tròn.','Đo thử thì thấy quãng đường đó dài hơn <b>3 lần đường kính</b> một chút: khoảng 3,14 lần. Số 3,14 này đúng với <b>mọi</b> hình tròn, to hay nhỏ.','Vậy C = d × 3,14. Nếu biết bán kính thì C = r × 2 × 3,14. Kéo thanh trượt để đổi bánh xe!'],
+ spell:'<b>Lăn một vòng: ba đường kính và thêm một chút (3,14).</b>'},
+{id:'d7',name:'Diện tích hình tròn',short:'S = r × r × 3,14',f:'S = r × r × 3,14',pic:pizza,title:'Xếp lại chiếc bánh pizza',
+ story:['Cắt chiếc pizza thành nhiều miếng nhỏ, xếp xen kẽ một miếng úp, một miếng ngửa. Chúng ghép lại <b>gần thành hình chữ nhật</b>. Cắt càng nhiều miếng, càng giống hình chữ nhật.','Chiều dài hình chữ nhật là <b>nửa chu vi</b>: r × 3,14. Chiều cao là <b>bán kính r</b>.','Diện tích = dài × rộng = r × 3,14 × r. Vậy <b>S = r × r × 3,14</b>.'],
+ spell:'<b>Bán kính nhân bán kính, nhân 3,14.</b>',
+ ex:'Hình tròn bán kính 2 cm: S = 2 × 2 × 3,14 = 12,56 cm². Đừng nhầm với chu vi: C = 2 × 2 × 3,14 cũng ra 12,56 nhưng đơn vị là cm!'}];
+const Q5d=[
+['Tam giác đáy 6 cm, cao 4 cm. Diện tích là?',['24 cm²','12 cm²','10 cm²'],1,'6 × 4 : 2 = 12.'],
+['Trong tam giác vuông, chiều cao ứng với một cạnh góc vuông là?',['Cạnh góc vuông còn lại','Cạnh dài nhất','Không có'],0,'Hai cạnh góc vuông vuông góc với nhau.'],
+['Hình thang có đặc điểm gì?',['Bốn cạnh bằng nhau','Có hai cạnh đối diện song song','Có ba góc vuông'],1,'Hai đáy song song.'],
+['Hình thang đáy 5 m và 7 m, cao 4 m. Diện tích là?',['48 m²','24 m²','35 m²'],1,'(5 + 7) × 4 : 2 = 24.'],
+['Bán kính 3 cm thì đường kính là?',['1,5 cm','6 cm','9 cm'],1,'d = r × 2.'],
+['Mọi điểm trên đường tròn cách tâm một khoảng bằng?',['Đường kính','Bán kính','Chu vi'],1,'Như sợi dây buộc dê.'],
+['Chu vi hình tròn đường kính 10 cm là?',['31,4 cm','314 cm','15,7 cm'],0,'10 × 3,14.'],
+['Chu vi hình tròn bán kính 2 dm là?',['6,28 dm','12,56 dm','4 dm'],1,'2 × 2 × 3,14 = 12,56.'],
+['Diện tích hình tròn bán kính 10 cm là?',['62,8 cm²','31,4 cm²','314 cm²'],2,'10 × 10 × 3,14 = 314.'],
+['Diện tích hình tròn bán kính 0,5 m là?',['0,785 m²','1,57 m²','3,14 m²'],0,'0,5 × 0,5 × 3,14 = 0,785.']];
+
+function hinhPhang5(){
+  const k=kid(),done=(k&&prog[k.id])||{},N=T5D.length;
+  const sl=(id,lab,min,max,step,val,w)=>`<div class="ctrl" style="position:static;border:0;padding:8px 0 0;background:none"><div class="wrap"><label for="${id}">${lab} <input type="range" id="${id}" min="${min}" max="${max}" step="${step}" value="${val}"><output id="o${id}" style="width:${w}px;white-space:nowrap"></output></label></div></div>`;
+  app.innerHTML=`<section class="mhero band" style="background:#ffd98a"><div class="wrap"><div><p class="kicker" style="margin:0;color:#1b1f3b">Toán 5 · Chủ đề 4</p><h1>Một số hình phẳng</h1>
+  <p>Lều trại, chiếc thang, chú dê buộc cọc, bánh xe lăn và chiếc pizza. Mỗi công thức đều có lý do, hiểu lý do là nhớ mãi!</p>
+  <p style="font-weight:800;margin:0">${k?`${esc(k.name)} đã thuộc ${T5D.filter(d=>done[d.id]).length}/${N}`:'<a href="#">Tạo hồ sơ</a> để đánh dấu bài đã thuộc'}</p></div>
+  <nav class="cheat" aria-label="Bảng tổng hợp">${T5D.map((d,i)=>`<a href="#lop5-hinh-phang" data-go="${d.id}" class="${done[d.id]?'done':''}"><i>${i+1}</i><span><b>${d.name}</b><br><span style="font-size:15px;font-weight:600">${d.short}</span></span></a>`).join('')}</nav></div></section>
+  <div class="band" style="padding-block:0"><div class="wrap">${T5D.map((d,i)=>`<article class="card" id="${d.id}">
+   <div class="pic" id="p-${d.id}"><div class="pv">${d.pic()}</div>${d.ap?sl('rap','Dời đỉnh',0,8,1,S.ap,40):''}${d.tb?sl('rtb','Đáy bé a',2,8,1,S.tb,40):''}${d.dw?sl('rdw','Đường kính',1,4,0.5,S.dw,64):''}</div>
+   <div class="story"><p class="kicker" style="margin:0">Bài ${i+1} · ${d.name}</p><div class="f" style="font-size:clamp(22px,3vw,32px)">${d.f}</div><h3>${d.title}</h3>${d.story.map(p=>`<p>${p}</p>`).join('')}
+   <div class="spell">Câu thần chú: ${d.spell}</div><div class="check" id="c-${d.id}">${d.ex?`<b>Ví dụ:</b> ${d.ex}`:''}</div>
+   ${k?`<button class="btn learn ${done[d.id]?'on':''}" data-learn="${d.id}">${done[d.id]?'Đã thuộc':'Bé đã thuộc bài này'}</button>`:''}</div></article>`).join('')}</div></div>
+  <section class="quiz band" id="on-tap"><div class="wrap"><div class="row" style="justify-content:space-between;align-items:flex-end"><div><p class="kicker" style="margin:0">Ôn nhanh</p><h2>Chọn câu trả lời đúng</h2></div><div><span class="score" id="score"></span> <button class="btn ghost" id="qreset">Làm lại</button></div></div>
+  <div class="qs" id="qs"></div></div></section>`;
+  const hook=(id,key,pid,fn,out,check)=>{const r=document.getElementById(id),f=()=>{S[key]=+r.value;document.getElementById('o'+id).textContent=out(S[key]);document.querySelector('#'+pid+' .pv').innerHTML=fn(S[key]);if(check)document.getElementById('c-'+pid.slice(2)).innerHTML=check(S[key])};r.oninput=f;f()};
+  hook('rap','ap','p-d2',dtTamGiac,v=>v,v=>`<div>Đỉnh ở cột ${v}: đáy vẫn 8, chiều cao vẫn 5.</div><div class="ok">Diện tích vẫn là 8 × 5 : 2 = 20 ô vuông.</div>`);
+  hook('rtb','tb','p-d4',dtThang,v=>v,v=>`<div>Đáy bé ${v}, đáy lớn 10, cao 5.</div><div>Hình bình hành ghép được: (${v} + 10) × 5 = ${(v+10)*5}</div><div class="ok">Một hình thang: ${(v+10)*5} : 2 = <b>${vn((v+10)*5/2)}</b></div>`);
+  hook('rdw','dw','p-d6',lanBanh,v=>vn(v)+' dm',v=>`<div>Đường kính ${vn(v)} dm, bán kính ${vn(v/2)} dm.</div><div>C = ${vn(v)} × 3,14 = <b>${vn(+(v*3.14).toFixed(2))} dm</b></div><div class="ok">Hoặc: ${vn(v/2)} × 2 × 3,14 = ${vn(+(v*3.14).toFixed(2))} dm, cùng kết quả.</div>`);
+  app.querySelectorAll('[data-go]').forEach(x=>x.onclick=e=>{e.preventDefault();document.getElementById(x.dataset.go).scrollIntoView({behavior:'smooth'})});
+  app.querySelectorAll('[data-learn]').forEach(x=>x.onclick=()=>{const id=x.dataset.learn;prog[k.id]=prog[k.id]||{};prog[k.id][id]=!prog[k.id][id];save();const y=scrollY;render();scrollTo(0,y)});
+  drawQuiz(Q5d,'quiz5d');
+  document.getElementById('qreset').onclick=()=>{S.quiz5d={};drawQuiz(Q5d,'quiz5d')};
+}
+
 /* ---------- shell ---------- */
 function chrome(parts){
   document.getElementById('crumb').innerHTML=parts.map(([t,h])=>`<span>›</span><a href="#${h}">${t}</a>`).join('');
@@ -1941,7 +2079,8 @@ function chrome(parts){
 }
 function render(){
   const h=location.hash.slice(1);let m;
-  if(h==='lop5-phep-tinh'){chrome([['Lớp 5','lop-5'],['Toán','lop-5-toan'],['Các phép tính với số thập phân','lop5-phep-tinh']]);pheptinh5()}
+  if(h==='lop5-hinh-phang'){chrome([['Lớp 5','lop-5'],['Toán','lop-5-toan'],['Một số hình phẳng','lop5-hinh-phang']]);hinhPhang5()}
+  else if(h==='lop5-phep-tinh'){chrome([['Lớp 5','lop-5'],['Toán','lop-5-toan'],['Các phép tính với số thập phân','lop5-phep-tinh']]);pheptinh5()}
   else if(h==='lop5-so-thap-phan'){chrome([['Lớp 5','lop-5'],['Toán','lop-5-toan'],['Số thập phân','lop5-so-thap-phan']]);soThapPhan5()}
   else if(h==='lop5-on-tap'){chrome([['Lớp 5','lop-5'],['Toán','lop-5-toan'],['Ôn tập và bổ sung','lop5-on-tap']]);onTap5()}
   else if(h==='nhan-tu'){chrome([['Lớp 8','lop-8'],['Toán','lop-8-toan'],['Phân tích nhân tử','nhan-tu']]);nhanTu()}
@@ -1961,7 +2100,7 @@ function render(){
 }
 let lastHash=location.hash;
 addEventListener('hashchange',()=>{render();if(location.hash!==lastHash)scrollTo(0,0);lastHash=location.hash});
-const start=d=>{if(d&&typeof d==='object'){S={...S,...d,quiz:d.quiz||{},quiz2:d.quiz2||{},quiz3:d.quiz3||{},quiz4:d.quiz4||{},quiz5:d.quiz5||{},quiz6:d.quiz6||{},quiz7:d.quiz7||{},quiz8:d.quiz8||{},quiz9:d.quiz9||{},quiz10:d.quiz10||{},quiz11:d.quiz11||{},quiz5a:d.quiz5a||{},quiz5b:d.quiz5b||{},quiz5c:d.quiz5c||{},coin:d.coin&&Array.isArray(d.coin.r)?d.coin:{n:0,h:0,r:[]}}}render()};
+const start=d=>{if(d&&typeof d==='object'){S={...S,...d,quiz:d.quiz||{},quiz2:d.quiz2||{},quiz3:d.quiz3||{},quiz4:d.quiz4||{},quiz5:d.quiz5||{},quiz6:d.quiz6||{},quiz7:d.quiz7||{},quiz8:d.quiz8||{},quiz9:d.quiz9||{},quiz10:d.quiz10||{},quiz11:d.quiz11||{},quiz5a:d.quiz5a||{},quiz5b:d.quiz5b||{},quiz5c:d.quiz5c||{},quiz5d:d.quiz5d||{},coin:d.coin&&Array.isArray(d.coin.r)?d.coin:{n:0,h:0,r:[]}}}render()};
 window.claude?.hot?.snapshot?.(()=>S);
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
