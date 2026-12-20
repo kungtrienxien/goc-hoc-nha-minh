@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Góc học nhà mình</title>
-<meta name="claude:search" content="Trang học tập cho các bạn nhỏ trong gia đình: mỗi bạn chọn lớp của mình trên một cầu thang 12 bậc, rồi xem tổng hợp từng môn học và các nội dung đáng nhớ. Đã có Toán lớp 5 chủ đề Ôn tập và bổ sung (bánh phân số, bản đồ kho báu, sơ đồ đoạn thẳng tổng hiệu, tổng tỉ, hiệu tỉ), chủ đề Số thập phân (lưới sô-cô-la 100 ô, hàng của số thập phân, so sánh, đổi số đo, làm tròn), chủ đề Các phép tính với số thập phân (cộng trừ thẳng cột, nhân, nhân chia nhẩm với 10 100 1000, chia), chủ đề Một số hình phẳng (diện tích tam giác, hình thang, hình tròn, chu vi hình tròn) và Toán lớp 8 chương Đa thức (đoàn tàu đơn thức, kệ đồ chơi, bắt tay, chia quà) 7 hằng đẳng thức đáng nhớ (khu vườn, bánh chưng, tấm thảm, hộp Lego) , chương Tứ giác (cây gia phả, máy biến hình) và chương Định lí Thalès (dây phơi trong lều, đo kim tự tháp bằng bóng nắng, giá vẽ, hải đăng) và chương Dữ liệu (gian hàng nước, biểu đồ cột, tranh, quạt tròn, đoạn thẳng, thám tử biểu đồ) và chương Phân thức (ngôi nhà phân thức, cặp sinh đôi rút gọn, xe buýt quy đồng) và chương Phương trình, hàm số bậc nhất (cân thăng bằng, vừa gà vừa chó, đồ thị kéo thử) và chương Xác suất (túi kẹo, xúc xắc, máy tung đồng xu, đếm cá trong hồ) và chương Tam giác đồng dạng (máy photocopy, định lí Pythagore, đo cột cờ bằng gương) và chương Hình khối (hình chóp, kim tự tháp, đổ cát tính thể tích), cùng phần phân tích đa thức thành nhân tử, có hình minh hoạ kể chuyện, thanh trượt thử số và bài ôn trắc nghiệm. Giống một cổng học tập, sổ tay ôn bài hay flashcard cho học sinh.">
+<meta name="claude:search" content="Trang học tập cho các bạn nhỏ trong gia đình: mỗi bạn chọn lớp của mình trên một cầu thang 12 bậc, rồi xem tổng hợp từng môn học và các nội dung đáng nhớ. Đã có Toán lớp 5 chủ đề Ôn tập và bổ sung (bánh phân số, bản đồ kho báu, sơ đồ đoạn thẳng tổng hiệu, tổng tỉ, hiệu tỉ), chủ đề Số thập phân (lưới sô-cô-la 100 ô, hàng của số thập phân, so sánh, đổi số đo, làm tròn), chủ đề Các phép tính với số thập phân (cộng trừ thẳng cột, nhân, nhân chia nhẩm với 10 100 1000, chia), chủ đề Một số hình phẳng (diện tích tam giác, hình thang, hình tròn, chu vi hình tròn), chủ đề Tỉ số phần trăm (vườn hoa 100 ô, giảm giá, pin điện thoại, biểu đồ hình quạt) và Toán lớp 8 chương Đa thức (đoàn tàu đơn thức, kệ đồ chơi, bắt tay, chia quà) 7 hằng đẳng thức đáng nhớ (khu vườn, bánh chưng, tấm thảm, hộp Lego) , chương Tứ giác (cây gia phả, máy biến hình) và chương Định lí Thalès (dây phơi trong lều, đo kim tự tháp bằng bóng nắng, giá vẽ, hải đăng) và chương Dữ liệu (gian hàng nước, biểu đồ cột, tranh, quạt tròn, đoạn thẳng, thám tử biểu đồ) và chương Phân thức (ngôi nhà phân thức, cặp sinh đôi rút gọn, xe buýt quy đồng) và chương Phương trình, hàm số bậc nhất (cân thăng bằng, vừa gà vừa chó, đồ thị kéo thử) và chương Xác suất (túi kẹo, xúc xắc, máy tung đồng xu, đếm cá trong hồ) và chương Tam giác đồng dạng (máy photocopy, định lí Pythagore, đo cột cờ bằng gương) và chương Hình khối (hình chóp, kim tự tháp, đổ cát tính thể tích), cùng phần phân tích đa thức thành nhân tử, có hình minh hoạ kể chuyện, thanh trượt thử số và bài ôn trắc nghiệm. Giống một cổng học tập, sổ tay ôn bài hay flashcard cho học sinh.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -152,7 +152,7 @@ const app=document.getElementById('app');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let kids=store.get('ghn-kids',[]),cur=store.get('ghn-cur',null),prog=store.get('ghn-prog',{});
-let S={a:5,b:2,x:4,dop:'+',ang:65,rat:0.7,tm:0.35,view:'cot',px:4,eqs:0,la:2,lb:1,dev:'chan',dk:1.5,dc:'ccc',quiz9:{},ha:6,hd:5,pour:0,det:0,quiz11:{},pt:3,pm:8,tt:50,th:10,quiz5a:{},dh:35,rd:68,quiz5b:{},k10:2,rb:2,quiz5c:{},ap:3,tb:6,dw:2,quiz5d:{},quiz10:{},coin:{n:0,h:0,r:[]},quiz8:{},quiz7:{},quiz6:{},quiz5:{},quiz4:{},quiz3:{},quiz2:{},quiz:{},color:'#ff5a4e',swapped:false};
+let S={a:5,b:2,x:4,dop:'+',ang:65,rat:0.7,tm:0.35,view:'cot',px:4,eqs:0,la:2,lb:1,dev:'chan',dk:1.5,dc:'ccc',quiz9:{},ha:6,hd:5,pour:0,det:0,quiz11:{},pt:3,pm:8,tt:50,th:10,quiz5a:{},dh:35,rd:68,quiz5b:{},k10:2,rb:2,quiz5c:{},ap:3,tb:6,dw:2,quiz5d:{},pc:25,ng:15,gg:20,quiz5e:{},quiz10:{},coin:{n:0,h:0,r:[]},quiz8:{},quiz7:{},quiz6:{},quiz5:{},quiz4:{},quiz3:{},quiz2:{},quiz:{},color:'#ff5a4e',swapped:false};
 const COLORS=['#ff5a4e','#2b6ef2','#2f9e5b','#e8a200','#9b51e0','#ef4f9b'];
 const kid=()=>kids.find(k=>k.id===cur)||null;
 const save=()=>{store.set('ghn-kids',kids);store.set('ghn-cur',cur);store.set('ghn-prog',prog)};
@@ -167,7 +167,7 @@ li:['Vật lí','#2b6ef2'],hoa:['Hoá học','#e8a200'],sinh:['Sinh học','#2f9
 const subjectsOf=g=>g<=2?['toan','tv','tnxh','dd','an','mt']:g===3?['toan','tv','ta','tnxh','dd','tin','cn','an','mt']:g<=5?['toan','tv','ta','kh','lsdl','dd','tin','cn','an','mt']:g<=9?['toan','nv','ta','khtn','lsdl','gdcd','tin','cn']:['toan','nv','ta','li','hoa','sinh','ls','dl','ktpl','tin'];
 const level=g=>g<=5?'Tiểu học':g<=9?'Trung học cơ sở':'Trung học phổ thông';
 const CHAP={'5-toan':['Ôn tập và bổ sung','Số thập phân','Các phép tính với số thập phân','Một số hình phẳng','Tỉ số phần trăm','Thể tích và đơn vị đo thể tích','Diện tích và thể tích một số hình khối','Số đo thời gian, vận tốc và chuyển động đều','Một số yếu tố thống kê và xác suất'],'8-toan':['Đa thức','Hằng đẳng thức đáng nhớ và ứng dụng','Tứ giác','Định lí Thalès trong tam giác','Dữ liệu và biểu đồ','Phân thức đại số','Phương trình bậc nhất và hàm số bậc nhất','Mở đầu về tính xác suất của biến cố','Tam giác đồng dạng','Một số hình khối trong thực tiễn']};
-const LIVE={'5-toan':{0:'lop5-on-tap',1:'lop5-so-thap-phan',2:'lop5-phep-tinh',3:'lop5-hinh-phang'},'8-toan':{0:'da-thuc',1:[['hang-dang-thuc','7 hằng đẳng thức'],['nhan-tu','Phân tích nhân tử']],2:'tu-giac',3:'thales',4:'du-lieu',5:'phan-thuc',6:'phuong-trinh',7:'xac-suat',8:'dong-dang',9:'hinh-khoi'}};
+const LIVE={'5-toan':{0:'lop5-on-tap',1:'lop5-so-thap-phan',2:'lop5-phep-tinh',3:'lop5-hinh-phang',4:'lop5-phan-tram'},'8-toan':{0:'da-thuc',1:[['hang-dang-thuc','7 hằng đẳng thức'],['nhan-tu','Phân tích nhân tử']],2:'tu-giac',3:'thales',4:'du-lieu',5:'phan-thuc',6:'phuong-trinh',7:'xac-suat',8:'dong-dang',9:'hinh-khoi'}};
 
 /* ---------- drawing helpers ---------- */
 const T=(x,y,t,o='')=>`<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central" font-family="Baloo 2,Nunito,sans-serif" font-weight="800" ${o}>${t}</text>`;
@@ -342,7 +342,7 @@ function home(){
   <div class="row" style="margin-top:14px"><button class="btn" type="submit">Vào học</button></div>
   <p class="note">Hồ sơ và bài đã thuộc được lưu ngay trên máy này.</p></form></div></div></section>
   <section class="band"><div class="wrap"><h2>Bài đã sẵn sàng</h2>
-  <div class="tiles"><a class="tile" href="#lop5-hinh-phang"><span class="ic" style="background:#e8a200">5</span><div><b>Một số hình phẳng</b><span>Toán lớp 5 · chủ đề 4 · 7 bài</span></div></a><a class="tile" href="#lop5-phep-tinh"><span class="ic" style="background:#2f9e5b">5</span><div><b>Các phép tính với số thập phân</b><span>Toán lớp 5 · chủ đề 3 · 6 bài</span></div></a><a class="tile" href="#lop5-so-thap-phan"><span class="ic" style="background:#2b7de9">5</span><div><b>Số thập phân</b><span>Toán lớp 5 · chủ đề 2 · 6 bài</span></div></a><a class="tile" href="#lop5-on-tap"><span class="ic" style="background:#ff5a4e">5</span><div><b>Ôn tập và bổ sung</b><span>Toán lớp 5 · chủ đề 1 · 6 bài</span></div></a><a class="tile" href="#da-thuc"><span class="ic" style="background:#2f9e5b">8</span><div><b>Đa thức</b><span>Toán lớp 8 · chương 1 · 5 bài</span></div></a><a class="tile" href="#tu-giac"><span class="ic" style="background:#ff5a4e">8</span><div><b>Tứ giác</b><span>Toán lớp 8 · chương 3 · 6 hình</span></div></a><a class="tile" href="#thales"><span class="ic" style="background:#2b7de9">8</span><div><b>Định lí Thalès</b><span>Toán lớp 8 · chương 4 · 6 bài</span></div></a><a class="tile" href="#du-lieu"><span class="ic" style="background:#e8a200">8</span><div><b>Dữ liệu và biểu đồ</b><span>Toán lớp 8 · chương 5 · 5 bài</span></div></a><a class="tile" href="#phan-thuc"><span class="ic" style="background:#9b51e0">8</span><div><b>Phân thức đại số</b><span>Toán lớp 8 · chương 6 · 5 bài</span></div></a><a class="tile" href="#phuong-trinh"><span class="ic" style="background:#0e9aa7">8</span><div><b>Phương trình và hàm số bậc nhất</b><span>Toán lớp 8 · chương 7 · 5 bài</span></div></a><a class="tile" href="#xac-suat"><span class="ic" style="background:#ef4f9b">8</span><div><b>Mở đầu về xác suất</b><span>Toán lớp 8 · chương 8 · 4 bài</span></div></a><a class="tile" href="#dong-dang"><span class="ic" style="background:#2f9e5b">8</span><div><b>Tam giác đồng dạng</b><span>Toán lớp 8 · chương 9 · 5 bài</span></div></a><a class="tile" href="#hinh-khoi"><span class="ic" style="background:#b5651d">8</span><div><b>Một số hình khối</b><span>Toán lớp 8 · chương 10 · 4 bài</span></div></a><a class="tile" href="#nhan-tu"><span class="ic" style="background:#e8a200">8</span><div><b>Phân tích đa thức thành nhân tử</b><span>Toán lớp 8 · chương 2 · 4 phương pháp</span></div></a><a class="tile" href="#hang-dang-thuc"><span class="ic" style="background:#2b6ef2">8</span><div><b>Hằng đẳng thức đáng nhớ</b><span>Toán lớp 8 · 7 công thức, 7 câu chuyện</span></div></a></div></div></section>`;
+  <div class="tiles"><a class="tile" href="#lop5-phan-tram"><span class="ic" style="background:#ef4f9b">5</span><div><b>Tỉ số phần trăm</b><span>Toán lớp 5 · chủ đề 5 · 5 bài</span></div></a><a class="tile" href="#lop5-hinh-phang"><span class="ic" style="background:#e8a200">5</span><div><b>Một số hình phẳng</b><span>Toán lớp 5 · chủ đề 4 · 7 bài</span></div></a><a class="tile" href="#lop5-phep-tinh"><span class="ic" style="background:#2f9e5b">5</span><div><b>Các phép tính với số thập phân</b><span>Toán lớp 5 · chủ đề 3 · 6 bài</span></div></a><a class="tile" href="#lop5-so-thap-phan"><span class="ic" style="background:#2b7de9">5</span><div><b>Số thập phân</b><span>Toán lớp 5 · chủ đề 2 · 6 bài</span></div></a><a class="tile" href="#lop5-on-tap"><span class="ic" style="background:#ff5a4e">5</span><div><b>Ôn tập và bổ sung</b><span>Toán lớp 5 · chủ đề 1 · 6 bài</span></div></a><a class="tile" href="#da-thuc"><span class="ic" style="background:#2f9e5b">8</span><div><b>Đa thức</b><span>Toán lớp 8 · chương 1 · 5 bài</span></div></a><a class="tile" href="#tu-giac"><span class="ic" style="background:#ff5a4e">8</span><div><b>Tứ giác</b><span>Toán lớp 8 · chương 3 · 6 hình</span></div></a><a class="tile" href="#thales"><span class="ic" style="background:#2b7de9">8</span><div><b>Định lí Thalès</b><span>Toán lớp 8 · chương 4 · 6 bài</span></div></a><a class="tile" href="#du-lieu"><span class="ic" style="background:#e8a200">8</span><div><b>Dữ liệu và biểu đồ</b><span>Toán lớp 8 · chương 5 · 5 bài</span></div></a><a class="tile" href="#phan-thuc"><span class="ic" style="background:#9b51e0">8</span><div><b>Phân thức đại số</b><span>Toán lớp 8 · chương 6 · 5 bài</span></div></a><a class="tile" href="#phuong-trinh"><span class="ic" style="background:#0e9aa7">8</span><div><b>Phương trình và hàm số bậc nhất</b><span>Toán lớp 8 · chương 7 · 5 bài</span></div></a><a class="tile" href="#xac-suat"><span class="ic" style="background:#ef4f9b">8</span><div><b>Mở đầu về xác suất</b><span>Toán lớp 8 · chương 8 · 4 bài</span></div></a><a class="tile" href="#dong-dang"><span class="ic" style="background:#2f9e5b">8</span><div><b>Tam giác đồng dạng</b><span>Toán lớp 8 · chương 9 · 5 bài</span></div></a><a class="tile" href="#hinh-khoi"><span class="ic" style="background:#b5651d">8</span><div><b>Một số hình khối</b><span>Toán lớp 8 · chương 10 · 4 bài</span></div></a><a class="tile" href="#nhan-tu"><span class="ic" style="background:#e8a200">8</span><div><b>Phân tích đa thức thành nhân tử</b><span>Toán lớp 8 · chương 2 · 4 phương pháp</span></div></a><a class="tile" href="#hang-dang-thuc"><span class="ic" style="background:#2b6ef2">8</span><div><b>Hằng đẳng thức đáng nhớ</b><span>Toán lớp 8 · 7 công thức, 7 câu chuyện</span></div></a></div></div></section>`;
   const f=document.getElementById('jf');
   f.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('jn').value.trim();if(!n)return;const g=+document.getElementById('jg').value;
     const id='k'+Date.now().toString(36);kids.push({id,name:n,grade:g,color:S.color});cur=id;save();location.hash='lop-'+g});
@@ -2070,6 +2070,109 @@ function hinhPhang5(){
   document.getElementById('qreset').onclick=()=>{S.quiz5d={};drawQuiz(Q5d,'quiz5d')};
 }
 
+/* ---------- toán 5 · chủ đề 5: tỉ số phần trăm ---------- */
+const tien=n=>String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+function vuonHoa(n){
+  const c=26,x0=20,y0=20;let g='';
+  for(let i=0;i<100;i++){const row=Math.floor(i/10),col=i%10,on=i<n,x=x0+col*c,y=y0+row*c;
+    g+=`<rect x="${x}" y="${y}" width="${c-2}" height="${c-2}" rx="4" fill="${on?'#ffd6d2':'#c9efd9'}"/>`+(on?`<circle cx="${x+12}" cy="${y+12}" r="7" fill="#ff5a4e"/><circle cx="${x+12}" cy="${y+12}" r="3" fill="#ffcf33"/>`:'')}
+  g+=`<rect x="296" y="40" width="116" height="220" rx="18" fill="var(--card)"/>`+T(354,80,n+'%','font-size="36" fill="#ff5a4e"')+fsv(354,148,String(n),'100',60,'currentColor',24);
+  g+=T(354,206,'= '+vn(n/100),'font-size="20" fill="currentColor"')+T(354,236,'ô có hoa','font-size="13" fill="currentColor" opacity=".7"');
+  return `<svg viewBox="0 0 420 300" role="img" aria-label="Vườn 100 ô, ${n} ô có hoa: ${n}%">${g}</svg>`}
+function lopHoc(ng){
+  let g='';
+  for(let i=0;i<25;i++){const x=34+(i%5)*44,y=30+Math.floor(i/5)*44,c=i<ng?'#ef4f9b':'#257de0';g+=`<circle cx="${x}" cy="${y}" r="9" fill="${c}"/><path d="M${x-14} ${y+28}q0-16 14-16t14 16z" fill="${c}"/>`}
+  const p=ng*4,X0=270,H=200,Y0=30;
+  g+=`<rect x="${X0}" y="${Y0}" width="54" height="${H}" rx="10" fill="var(--card)" stroke="currentColor" stroke-opacity=".2"/><rect x="${X0}" y="${Y0+H*(1-p/100)}" width="54" height="${H*p/100}" rx="10" fill="#ef4f9b"/>`;
+  for(let k=0;k<=4;k++)g+=seg([X0+54,Y0+H*(1-k/4)],[X0+62,Y0+H*(1-k/4)],'currentColor',2)+tx(X0+66,Y0+H*(1-k/4)+5,k*25+'%','font-size="12"');
+  g+=T(X0+27,Y0+H*(1-p/100)-12,p+'%','font-size="16" fill="#ef4f9b"');
+  g+=`<rect x="20" y="246" width="380" height="36" rx="18" fill="#1b1f3b"/>`+T(210,264,`${ng} : 25 = ${vn(ng/25)} = ${p}% (bạn nữ)`,'font-size="16" fill="#fff"');
+  return `<svg viewBox="0 0 420 292" role="img" aria-label="${ng} trên 25 bạn là bạn nữ: ${p}%">${g}</svg>`}
+function giamGia(p){
+  const P=150000,u=36,x0=30;let g='';
+  g+=`<path d="M60 26h200l30 30-30 30h-200z" fill="#ffcf33" stroke="#e8a200" stroke-width="3"/><circle cx="76" cy="56" r="6" fill="#fff" stroke="#e8a200" stroke-width="2"/>`+T(170,56,'Cặp sách: '+tien(P)+' đ','font-size="17" fill="#1b1f3b"');
+  g+=`<circle cx="340" cy="56" r="36" fill="#ff5a4e"/>`+T(340,50,'GIẢM','font-size="12" fill="#fff"')+T(340,68,p+'%','font-size="22" fill="#fff"');
+  for(let i=0;i<10;i++)g+=`<rect x="${x0+i*u}" y="120" width="${u-2}" height="40" rx="5" fill="${(i+1)*10<=p?'#ff5a4e':i*10<p?'url(#hg)':'#00b894'}"/>`+T(x0+i*u+u/2-1,140,'10%','font-size="11" fill="#fff"');
+  g+=`<defs><linearGradient id="hg"><stop offset=".5" stop-color="#ff5a4e"/><stop offset=".5" stop-color="#00b894"/></linearGradient></defs>`;
+  g+=T(210,106,'mỗi ô 10% = '+tien(P/10)+' đ','font-size="13" fill="currentColor"');
+  const d=P*p/100;
+  g+=brace(x0,x0+p/10*u,166,'giảm '+tien(d)+' đ',false,'#ff5a4e');
+  g+=`<rect x="20" y="230" width="380" height="40" rx="20" fill="#1b1f3b"/>`+T(210,250,`Còn phải trả: ${tien(P)} − ${tien(d)} = ${tien(P-d)} đ`,'font-size="15" fill="#fff"');
+  return `<svg viewBox="0 0 420 280" role="img" aria-label="Cặp giảm ${p}%">${g}</svg>`}
+function pinDT(){
+  let g='';const x0=30,w=64,y=70;
+  g+=`<rect x="${x0-6}" y="${y-6}" width="${5*w+10}" height="72" rx="14" fill="none" stroke="currentColor" stroke-width="4"/><rect x="${x0+5*w+6}" y="${y+18}" width="12" height="24" rx="4" fill="currentColor"/>`;
+  for(let i=0;i<5;i++)g+=`<rect x="${x0+i*w}" y="${y}" width="${w-6}" height="60" rx="8" fill="${i?'#00b894':'#ff5a4e'}" opacity="${i?.25:1}"/>`+T(x0+i*w+w/2-3,y+22,'20%','font-size="14" fill="'+(i?'currentColor':'#fff')+'"')+T(x0+i*w+w/2-3,y+42,'2 giờ','font-size="13" fill="'+(i?'currentColor':'#fff')+'"');
+  g+=T(x0+w/2-3,y-24,'Pin còn 20%','font-size="14" fill="#ff5a4e"');
+  g+=brace(x0,x0+5*w-6,y+70,'100% = 5 lần 20% = 10 giờ',false,'#00b894');
+  g+=`<rect x="30" y="200" width="360" height="40" rx="20" fill="var(--card)"/>`+T(210,220,'1% chạy được: 2 : 20 = 0,1 giờ','font-size="15" fill="currentColor"');
+  g+=`<rect x="30" y="248" width="360" height="40" rx="20" fill="#1b1f3b"/>`+T(210,268,'Đầy pin: 2 : 20 × 100 = 10 giờ','font-size="16" fill="#fff"');
+  return `<svg viewBox="0 0 420 296" role="img" aria-label="Pin 20% chạy 2 giờ, đầy pin chạy 10 giờ">${g}</svg>`}
+const SOTH=[['Bóng đá',50,'#257de0'],['Cầu lông',25,'#f47230'],['Bơi',15,'#00b894'],['Cờ vua',10,'#f2a600']];
+function quatTron(){
+  const cx=130,cy=140,r=110;let g='',a=-Math.PI/2;
+  SOTH.forEach(([n,p,c])=>{const b=a+p/100*2*Math.PI,m=(a+b)/2,lg=p>50?1:0;
+    g+=`<path d="M${cx} ${cy}L${(cx+r*Math.cos(a)).toFixed(1)} ${(cy+r*Math.sin(a)).toFixed(1)}A${r} ${r} 0 ${lg} 1 ${(cx+r*Math.cos(b)).toFixed(1)} ${(cy+r*Math.sin(b)).toFixed(1)}Z" fill="${c}" stroke="#fff" stroke-width="3"><title>${n}: ${p}%</title></path>`+T((cx+r*.62*Math.cos(m)).toFixed(1),(cy+r*.62*Math.sin(m)).toFixed(1),p+'%','font-size="16" fill="#fff"');a=b});
+  SOTH.forEach(([n,p,c],i)=>g+=`<rect x="270" y="${54+i*42}" width="18" height="18" rx="5" fill="${c}"/>`+tx(296,68+i*42,n,'font-size="15" font-weight="800"')+tx(372,68+i*42,p+'%','font-size="15"'));
+  g+=T(330,32,'Môn thể thao yêu thích','font-size="13" fill="currentColor"');
+  g+=`<rect x="262" y="236" width="150" height="34" rx="17" fill="#1b1f3b"/>`+T(337,253,'Cả hình = 100%','font-size="14" fill="#fff"');
+  return `<svg viewBox="0 0 420 280" role="img" aria-label="Biểu đồ hình quạt: bóng đá 50%, cầu lông 25%, bơi 15%, cờ vua 10%">${g}</svg>`}
+
+const T5E=[
+{id:'e1',name:'Tỉ số phần trăm là gì',short:'25% = 25/100 = 0,25: 25 phần trong 100 phần',f:`25% = ${fr('25','100')} = 0,25`,pic:()=>vuonHoa(S.pc),pc:true,title:'Khu vườn 100 ô',
+ story:['Bà có mảnh vườn chia thành <b>100 ô</b> bằng nhau. Bà trồng hoa ở 25 ô. Ta nói hoa chiếm <b>25 phần trăm</b> mảnh vườn, viết là <b>25%</b>.','"Phần trăm" nghĩa là "trên một trăm": 25% = 25/100 = 0,25. Ký hiệu % giống số 1 với hai số 0, nhắc bé nhớ số 100.','Cả mảnh vườn là <b>100%</b>. Nửa vườn là 50%. Kéo thanh trượt để trồng thêm hoa!'],
+ spell:'<b>Phần trăm là trên một trăm.</b>'},
+{id:'e2',name:'Tìm tỉ số phần trăm của hai số',short:'a : b rồi nhân 100, viết thêm %',f:'a : b × 100%',pic:()=>lopHoc(S.ng),ng:true,title:'Bao nhiêu phần trăm là bạn nữ?',
+ story:['Lớp bé có 25 bạn, trong đó 15 bạn nữ. Bạn nữ chiếm bao nhiêu phần trăm cả lớp?','Bước 1: chia số bạn nữ cho cả lớp: 15 : 25 = <b>0,6</b>.','Bước 2: nhân 0,6 với 100 rồi viết thêm ký hiệu %: <b>60%</b>. Nói cách khác, chuyển dấu phẩy sang phải 2 bước là ra phần trăm. Kéo thanh trượt để đổi số bạn nữ!'],
+ spell:'<b>Chia trước, nhân trăm sau, nhớ viết thêm %.</b>',
+ ex:'Tỉ số phần trăm của 9 và 12: 9 : 12 = 0,75 = 75%.'},
+{id:'e3',name:'Tìm giá trị phần trăm của một số',short:'p% của A = A : 100 × p',f:'20% của 150.000 = 30.000',pic:()=>giamGia(S.gg),gg:true,title:'Siêu thị giảm giá',
+ story:['Chiếc cặp sách giá <b>150.000 đồng</b>, siêu thị dán nhãn <b>giảm 20%</b>. Được giảm bao nhiêu tiền?','Chia giá tiền thành 100 phần: mỗi phần (1%) là 150.000 : 100 = 1.500 đồng. 20% là 20 phần: 1.500 × 20 = <b>30.000 đồng</b>.','Mẹ chỉ phải trả 150.000 − 30.000 = <b>120.000 đồng</b>. Kéo thanh trượt để đổi mức giảm giá!'],
+ spell:'<b>Chia trăm ra một phần trăm, rồi nhân lên bao nhiêu phần.</b>'},
+{id:'e4',name:'Tìm một số khi biết giá trị phần trăm',short:'Biết p% là B → cả số = B : p × 100',f:'20% là 2 giờ → 100% là 10 giờ',pic:pinDT,title:'Viên pin điện thoại',
+ story:['Điện thoại của bố còn <b>20% pin</b> và dùng được thêm <b>2 giờ</b>. Nếu pin đầy 100% thì dùng được bao lâu?','Cách 1: 1% pin dùng được 2 : 20 = 0,1 giờ. 100% dùng được 0,1 × 100 = <b>10 giờ</b>.','Cách 2: 100% gấp 20% đúng 5 lần, nên 2 × 5 = 10 giờ. Bài này ngược với bài 3: ở đây biết <b>một phần</b>, phải tìm <b>cả số</b>.'],
+ spell:'<b>Biết một phần thì chia về 1%, rồi nhân lên 100.</b>',
+ ex:'30% số học sinh của lớp là 12 bạn. Cả lớp có 12 : 30 × 100 = 40 bạn.'},
+{id:'e5',name:'Biểu đồ hình quạt tròn',short:'Cả hình tròn là 100% · nửa hình là 50% · một phần tư là 25%',f:'cả hình tròn = 100%',pic:quatTron,title:'Lớp mình thích môn gì?',
+ story:['Cô giáo hỏi cả lớp thích môn thể thao nào, rồi vẽ <b>biểu đồ hình quạt tròn</b>. Cả hình tròn là toàn bộ lớp: <b>100%</b>.','Bóng đá chiếm <b>nửa</b> hình tròn: 50%. Cầu lông chiếm <b>một phần tư</b>: 25%. Bơi 15%, cờ vua 10%. Cộng lại: 50 + 25 + 15 + 10 = 100%.','Nhìn biểu đồ là biết ngay môn nào nhiều bạn thích nhất. Nếu lớp có 40 bạn thì số bạn thích bóng đá là 50% của 40 = <b>20 bạn</b>.'],
+ spell:'<b>Cả bánh tròn là 100%, các miếng cộng lại vừa đủ.</b>',
+ ex:'Lớp 40 bạn: bóng đá 20 bạn, cầu lông 10 bạn, bơi 6 bạn, cờ vua 4 bạn.'}];
+const Q5e=[
+['45% nghĩa là?',[fr('45','100'),fr('45','10'),'4,5'],0,'Phần trăm là trên một trăm.'],
+['0,3 = ?%',['3%','30%','0,3%'],1,'0,3 = 30/100.'],
+['Tỉ số phần trăm của 9 và 12 là?',['75%','25%','108%'],0,'9 : 12 = 0,75.'],
+['Lớp 40 bạn, 10 bạn đeo kính. Bạn đeo kính chiếm?',['10%','25%','40%'],1,'10 : 40 = 0,25 = 25%.'],
+['20% của 80 là?',['16','4','60'],0,'80 : 100 × 20 = 16.'],
+['Cặp giá 200.000 đ giảm 10%. Còn phải trả?',['180.000 đ','20.000 đ','190.000 đ'],0,'Giảm 20.000 đ.'],
+['15% của một số là 30. Số đó là?',['200','45','4,5'],0,'30 : 15 × 100 = 200.'],
+['Pin 25% dùng được 3 giờ. Đầy pin dùng được?',['12 giờ','75 giờ','9 giờ'],0,'100% gấp 4 lần 25%.'],
+['Nửa hình tròn trong biểu đồ quạt ứng với?',['25%','50%','100%'],1,'Cả hình là 100%.'],
+['Biểu đồ: 50% của 40 bạn thích bóng đá. Có mấy bạn?',['20 bạn','50 bạn','25 bạn'],0,'40 : 100 × 50 = 20.']];
+
+function phanTram5(){
+  const k=kid(),done=(k&&prog[k.id])||{},N=T5E.length;
+  const sl=(id,lab,min,max,step,val,w)=>`<div class="ctrl" style="position:static;border:0;padding:8px 0 0;background:none"><div class="wrap"><label for="${id}">${lab} <input type="range" id="${id}" min="${min}" max="${max}" step="${step}" value="${val}"><output id="o${id}" style="width:${w}px;white-space:nowrap"></output></label></div></div>`;
+  app.innerHTML=`<section class="mhero band" style="background:#f7b6d6"><div class="wrap"><div><p class="kicker" style="margin:0;color:#1b1f3b">Toán 5 · Chủ đề 5</p><h1>Tỉ số phần trăm</h1>
+  <p>Vườn hoa của bà, lớp học, siêu thị giảm giá, viên pin điện thoại và biểu đồ quạt tròn. Phần trăm có ở khắp nơi quanh bé!</p>
+  <p style="font-weight:800;margin:0">${k?`${esc(k.name)} đã thuộc ${T5E.filter(d=>done[d.id]).length}/${N}`:'<a href="#">Tạo hồ sơ</a> để đánh dấu bài đã thuộc'}</p></div>
+  <nav class="cheat" aria-label="Bảng tổng hợp">${T5E.map((d,i)=>`<a href="#lop5-phan-tram" data-go="${d.id}" class="${done[d.id]?'done':''}"><i>${i+1}</i><span><b>${d.name}</b><br><span style="font-size:15px;font-weight:600">${d.short}</span></span></a>`).join('')}</nav></div></section>
+  <div class="band" style="padding-block:0"><div class="wrap">${T5E.map((d,i)=>`<article class="card" id="${d.id}">
+   <div class="pic" id="p-${d.id}"><div class="pv">${d.pic()}</div>${d.pc?sl('rpc','Số ô có hoa',0,100,1,S.pc,52):''}${d.ng?sl('rng','Số bạn nữ',0,25,1,S.ng,40):''}${d.gg?sl('rgg','Giảm giá',5,50,5,S.gg,52):''}</div>
+   <div class="story"><p class="kicker" style="margin:0">Bài ${i+1} · ${d.name}</p><div class="f" style="font-size:clamp(22px,3vw,32px)">${d.f}</div><h3>${d.title}</h3>${d.story.map(p=>`<p>${p}</p>`).join('')}
+   <div class="spell">Câu thần chú: ${d.spell}</div><div class="check" id="c-${d.id}">${d.ex?`<b>Ví dụ:</b> ${d.ex}`:''}</div>
+   ${k?`<button class="btn learn ${done[d.id]?'on':''}" data-learn="${d.id}">${done[d.id]?'Đã thuộc':'Bé đã thuộc bài này'}</button>`:''}</div></article>`).join('')}</div></div>
+  <section class="quiz band" id="on-tap"><div class="wrap"><div class="row" style="justify-content:space-between;align-items:flex-end"><div><p class="kicker" style="margin:0">Ôn nhanh</p><h2>Chọn câu trả lời đúng</h2></div><div><span class="score" id="score"></span> <button class="btn ghost" id="qreset">Làm lại</button></div></div>
+  <div class="qs" id="qs"></div></div></section>`;
+  const hook=(id,key,pid,fn,out,check)=>{const r=document.getElementById(id),f=()=>{S[key]=+r.value;document.getElementById('o'+id).textContent=out(S[key]);document.querySelector('#'+pid+' .pv').innerHTML=fn(S[key]);if(check)document.getElementById('c-'+pid.slice(2)).innerHTML=check(S[key])};r.oninput=f;f()};
+  hook('rpc','pc','p-e1',vuonHoa,v=>v,v=>`<div>${v} ô trên 100 ô có hoa: <b>${v}%</b> = ${v}/100 = ${vn(v/100)}</div><div>Còn ${100-v} ô cỏ: ${100-v}%. Cộng lại: ${v}% + ${100-v}% = 100%.</div>${v===50?'<div class="ok">Đúng một nửa vườn: 50%!</div>':v===25?'<div class="ok">Một phần tư vườn: 25%!</div>':''}`);
+  hook('rng','ng','p-e2',lopHoc,v=>v,v=>`<div>${v} : 25 = ${vn(v/25)}</div><div>${vn(v/25)} × 100 = <b>${v*4}%</b> là bạn nữ</div><div class="ok">Bạn nam: ${25-v} bạn = ${100-v*4}%</div>`);
+  hook('rgg','gg','p-e3',giamGia,v=>v+'%',v=>`<div>1% của 150.000 đ = 150.000 : 100 = 1.500 đ</div><div>${v}% = 1.500 × ${v} = <b>${tien(1500*v)} đ</b> được giảm</div><div class="ok">Phải trả: ${tien(150000-1500*v)} đ (bằng ${100-v}% giá cũ)</div>`);
+  app.querySelectorAll('[data-go]').forEach(x=>x.onclick=e=>{e.preventDefault();document.getElementById(x.dataset.go).scrollIntoView({behavior:'smooth'})});
+  app.querySelectorAll('[data-learn]').forEach(x=>x.onclick=()=>{const id=x.dataset.learn;prog[k.id]=prog[k.id]||{};prog[k.id][id]=!prog[k.id][id];save();const y=scrollY;render();scrollTo(0,y)});
+  drawQuiz(Q5e,'quiz5e');
+  document.getElementById('qreset').onclick=()=>{S.quiz5e={};drawQuiz(Q5e,'quiz5e')};
+}
+
 /* ---------- shell ---------- */
 function chrome(parts){
   document.getElementById('crumb').innerHTML=parts.map(([t,h])=>`<span>›</span><a href="#${h}">${t}</a>`).join('');
@@ -2079,7 +2182,8 @@ function chrome(parts){
 }
 function render(){
   const h=location.hash.slice(1);let m;
-  if(h==='lop5-hinh-phang'){chrome([['Lớp 5','lop-5'],['Toán','lop-5-toan'],['Một số hình phẳng','lop5-hinh-phang']]);hinhPhang5()}
+  if(h==='lop5-phan-tram'){chrome([['Lớp 5','lop-5'],['Toán','lop-5-toan'],['Tỉ số phần trăm','lop5-phan-tram']]);phanTram5()}
+  else if(h==='lop5-hinh-phang'){chrome([['Lớp 5','lop-5'],['Toán','lop-5-toan'],['Một số hình phẳng','lop5-hinh-phang']]);hinhPhang5()}
   else if(h==='lop5-phep-tinh'){chrome([['Lớp 5','lop-5'],['Toán','lop-5-toan'],['Các phép tính với số thập phân','lop5-phep-tinh']]);pheptinh5()}
   else if(h==='lop5-so-thap-phan'){chrome([['Lớp 5','lop-5'],['Toán','lop-5-toan'],['Số thập phân','lop5-so-thap-phan']]);soThapPhan5()}
   else if(h==='lop5-on-tap'){chrome([['Lớp 5','lop-5'],['Toán','lop-5-toan'],['Ôn tập và bổ sung','lop5-on-tap']]);onTap5()}
@@ -2100,7 +2204,7 @@ function render(){
 }
 let lastHash=location.hash;
 addEventListener('hashchange',()=>{render();if(location.hash!==lastHash)scrollTo(0,0);lastHash=location.hash});
-const start=d=>{if(d&&typeof d==='object'){S={...S,...d,quiz:d.quiz||{},quiz2:d.quiz2||{},quiz3:d.quiz3||{},quiz4:d.quiz4||{},quiz5:d.quiz5||{},quiz6:d.quiz6||{},quiz7:d.quiz7||{},quiz8:d.quiz8||{},quiz9:d.quiz9||{},quiz10:d.quiz10||{},quiz11:d.quiz11||{},quiz5a:d.quiz5a||{},quiz5b:d.quiz5b||{},quiz5c:d.quiz5c||{},quiz5d:d.quiz5d||{},coin:d.coin&&Array.isArray(d.coin.r)?d.coin:{n:0,h:0,r:[]}}}render()};
+const start=d=>{if(d&&typeof d==='object'){S={...S,...d,quiz:d.quiz||{},quiz2:d.quiz2||{},quiz3:d.quiz3||{},quiz4:d.quiz4||{},quiz5:d.quiz5||{},quiz6:d.quiz6||{},quiz7:d.quiz7||{},quiz8:d.quiz8||{},quiz9:d.quiz9||{},quiz10:d.quiz10||{},quiz11:d.quiz11||{},quiz5a:d.quiz5a||{},quiz5b:d.quiz5b||{},quiz5c:d.quiz5c||{},quiz5d:d.quiz5d||{},quiz5e:d.quiz5e||{},coin:d.coin&&Array.isArray(d.coin.r)?d.coin:{n:0,h:0,r:[]}}}render()};
 window.claude?.hot?.snapshot?.(()=>S);
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
