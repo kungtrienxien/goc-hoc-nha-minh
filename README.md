@@ -7,6 +7,6 @@ Trang học tập cho các bạn nhỏ trong nhà: chọn lớp, xem tổng hợ
 Hiện có:
 - Toán lớp 5: đủ 9 chủ đề (Ôn tập và bổ sung, Số thập phân, Các phép tính với số thập phân, Một số hình phẳng, Tỉ số phần trăm, Thể tích và đơn vị đo thể tích, Diện tích và thể tích một số hình khối, Số đo thời gian, vận tốc và chuyển động đều, Một số yếu tố thống kê và xác suất)
 - Toán lớp 8: đủ 10 chương (Đa thức, Hằng đẳng thức và Phân tích nhân tử, Tứ giác, Thalès, Dữ liệu, Phân thức, Phương trình, Xác suất, Tam giác đồng dạng, Hình khối)
-- Tiếng Pháp (song ngữ) lớp 5: chương 1 Être, avoir et les verbes en -er; chương 2 Les noms, les articles et le genre; chương 3 Le pluriel et l'accord de l'adjectif; chương 4 Les verbes irréguliers (aller, faire, venir, prendre); chương 10 Làm quen bài thi DELF Prim
+- Tiếng Pháp (song ngữ) lớp 5: chương 1 Être, avoir et les verbes en -er; chương 2 Les noms, les articles et le genre; chương 3 Le pluriel et l'accord de l'adjectif; chương 4 Les verbes irréguliers (aller, faire, venir, prendre); chương 5 L'impératif; chương 10 Làm quen bài thi DELF Prim
 
 Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt gì. Mở file bằng trình duyệt là dùng được.
