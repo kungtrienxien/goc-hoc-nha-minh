@@ -7,6 +7,7 @@ Trang học tập cho các bạn nhỏ trong nhà: chọn lớp, xem tổng hợ
 Hiện có:
 - Toán lớp 5: đủ 9 chủ đề (Ôn tập và bổ sung, Số thập phân, Các phép tính với số thập phân, Một số hình phẳng, Tỉ số phần trăm, Thể tích và đơn vị đo thể tích, Diện tích và thể tích một số hình khối, Số đo thời gian, vận tốc và chuyển động đều, Một số yếu tố thống kê và xác suất)
 - Toán lớp 8: đủ 10 chương (Đa thức, Hằng đẳng thức và Phân tích nhân tử, Tứ giác, Thalès, Dữ liệu, Phân thức, Phương trình, Xác suất, Tam giác đồng dạng, Hình khối)
+- Toán lớp 8 nâng cao: chuyên đề 1 Phân tích nhân tử nâng cao
 - Tiếng Pháp (song ngữ) lớp 5: chương 1 Être, avoir et les verbes en -er; chương 2 Les noms, les articles et le genre; chương 3 Le pluriel et l'accord de l'adjectif; chương 4 Les verbes irréguliers (aller, faire, venir, prendre); chương 5 L'impératif; chương 6 Poser des questions, et, mais, parce que; chương 7 Le passé composé; chương 8 Le futur proche et le futur simple; chương 9 Les nombres, la date, l'heure et les lieux; chương 10 Làm quen bài thi DELF Prim; luyện đề DELF Prim A1 (2 đề) và A2 (2 đề), đủ 4 phần, tự chấm điểm
 - Tiếng Pháp (song ngữ) lớp 8: chương 1 L'imparfait; chương 2 Les pronoms compléments; chương 3 Les pronoms relatifs; chương 4 Le conditionnel; chương 5 Le comparatif et le superlatif; chương 6 Le subjonctif présent; chương 7 Plus-que-parfait et discours indirect; chương 8 Exprimer son opinion; chương 9 La voix passive et le gérondif; chương 10 DELF A2/B1 junior; 2 đề luyện DELF B1 junior
 
