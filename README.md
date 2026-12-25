@@ -15,3 +15,4 @@ Hiện có:
 
 Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt gì. Mở file bằng trình duyệt là dùng được.
 - Khoa học tự nhiên lớp 8 (Kết nối tri thức): Mở đầu (hoá chất, thiết bị phòng thí nghiệm); chương I–VIII (Phản ứng hoá học; Hợp chất thông dụng; Khối lượng riêng và áp suất; Moment lực; Điện; Nhiệt; Cơ thể người; Sinh vật và môi trường)
+- Lịch sử và Địa lí lớp 8 (Kết nối tri thức): danh sách chương; Lịch sử chương 1 (cách mạng tư sản, cách mạng công nghiệp); Địa lí chương 1 (vị trí, địa hình, khoáng sản)
