@@ -14,4 +14,4 @@ Hiện có:
 - Tiếng Pháp (song ngữ) lớp 8: chương 1 L'imparfait; chương 2 Les pronoms compléments; chương 3 Les pronoms relatifs; chương 4 Le conditionnel; chương 5 Le comparatif et le superlatif; chương 6 Le subjonctif présent; chương 7 Plus-que-parfait et discours indirect; chương 8 Exprimer son opinion; chương 9 La voix passive et le gérondif; chương 10 DELF A2/B1 junior; 2 đề luyện DELF B1 junior
 
 Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt gì. Mở file bằng trình duyệt là dùng được.
-- Khoa học tự nhiên lớp 8 (Kết nối tri thức): danh sách chương; chương I–VIII (Phản ứng hoá học; Hợp chất thông dụng; Khối lượng riêng và áp suất; Moment lực; Điện; Nhiệt; Cơ thể người; Sinh vật và môi trường)
+- Khoa học tự nhiên lớp 8 (Kết nối tri thức): Mở đầu (hoá chất, thiết bị phòng thí nghiệm); chương I–VIII (Phản ứng hoá học; Hợp chất thông dụng; Khối lượng riêng và áp suất; Moment lực; Điện; Nhiệt; Cơ thể người; Sinh vật và môi trường)
