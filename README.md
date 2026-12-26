@@ -21,3 +21,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Công nghệ lớp 8 (Kết nối tri thức): đủ 5 chương (vẽ kĩ thuật, cơ khí, an toàn điện, kĩ thuật điện, thiết kế kĩ thuật)
 - Tiếng Anh lớp 8 (Global Success): đủ 12 Unit, từ vựng, ngữ pháp, máy điền từ
 - Khoa học lớp 5 (Kết nối tri thức): 6 chủ đề, máy trạng thái của nước, mạch điện, vòng đời
+- Tiếng Anh lớp 5 (Global Success): đủ 20 Unit, mẫu câu, từ vựng, máy điền từ
