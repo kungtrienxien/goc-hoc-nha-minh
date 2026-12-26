@@ -18,3 +18,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Lịch sử và Địa lí lớp 8 (Kết nối tri thức): Lịch sử chương 1–7, Địa lí chương 1–4, 2 chủ đề chung (văn minh châu thổ; chủ quyền Biển Đông) — đủ cả môn
 - Giáo dục công dân lớp 8 (Kết nối tri thức): đủ 10 bài, máy tình huống, kế hoạch chi tiêu, tuổi lao động
 - Tin học lớp 8 (Kết nối tri thức): chủ đề 1–6 (lịch sử máy tính, đạo đức số, bảng tính nâng cao, soạn thảo và trình chiếu nhánh 4a, lập trình Scratch, nghề nghiệp)
+- Công nghệ lớp 8 (Kết nối tri thức): đủ 5 chương (vẽ kĩ thuật, cơ khí, an toàn điện, kĩ thuật điện, thiết kế kĩ thuật)
