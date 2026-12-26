@@ -17,3 +17,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Khoa học tự nhiên lớp 8 (Kết nối tri thức): Mở đầu (hoá chất, thiết bị phòng thí nghiệm); chương I–VIII (Phản ứng hoá học; Hợp chất thông dụng; Khối lượng riêng và áp suất; Moment lực; Điện; Nhiệt; Cơ thể người; Sinh vật và môi trường)
 - Lịch sử và Địa lí lớp 8 (Kết nối tri thức): Lịch sử chương 1–7, Địa lí chương 1–4, 2 chủ đề chung (văn minh châu thổ; chủ quyền Biển Đông) — đủ cả môn
 - Giáo dục công dân lớp 8 (Kết nối tri thức): đủ 10 bài, máy tình huống, kế hoạch chi tiêu, tuổi lao động
+- Tin học lớp 8 (Kết nối tri thức): chủ đề 1–6 (lịch sử máy tính, đạo đức số, bảng tính nâng cao, soạn thảo và trình chiếu nhánh 4a, lập trình Scratch, nghề nghiệp)
