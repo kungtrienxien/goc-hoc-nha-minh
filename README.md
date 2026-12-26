@@ -19,3 +19,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Giáo dục công dân lớp 8 (Kết nối tri thức): đủ 10 bài, máy tình huống, kế hoạch chi tiêu, tuổi lao động
 - Tin học lớp 8 (Kết nối tri thức): chủ đề 1–6 (lịch sử máy tính, đạo đức số, bảng tính nâng cao, soạn thảo và trình chiếu nhánh 4a, lập trình Scratch, nghề nghiệp)
 - Công nghệ lớp 8 (Kết nối tri thức): đủ 5 chương (vẽ kĩ thuật, cơ khí, an toàn điện, kĩ thuật điện, thiết kế kĩ thuật)
+- Tiếng Anh lớp 8 (Global Success): đủ 12 Unit, từ vựng, ngữ pháp, máy điền từ
