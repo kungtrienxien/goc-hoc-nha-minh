@@ -27,3 +27,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Tin học lớp 5 (Kết nối tri thức): 6 chủ đề, máy vòng lặp vẽ hình, máy biến điểm
 - Công nghệ lớp 5 (Kết nối tri thức): 9 bài, máy tủ lạnh, máy mô hình điện
 - Đạo đức lớp 5 (Kết nối tri thức): 8 bài, máy tình huống, máy heo đất tiết kiệm
+- Âm nhạc lớp 5 (kiến thức chung): đọc nhạc, tiết tấu, nhạc cụ; đàn phím phát tiếng, máy tiết tấu
