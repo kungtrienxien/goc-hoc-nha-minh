@@ -24,3 +24,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Tiếng Anh lớp 5 (Global Success): đủ 20 Unit, mẫu câu, từ vựng, máy điền từ
 - Địa lí lớp 5 (LS&ĐL Kết nối tri thức, chủ đề 1, 4, 5, 6): máy khí hậu, nước láng giềng, châu lục
 - Lịch sử lớp 5 (LS&ĐL Kết nối tri thức, chủ đề 2, 3, bài 24–25): 5 trang, máy dòng thời gian
+- Tin học lớp 5 (Kết nối tri thức): 6 chủ đề, máy vòng lặp vẽ hình, máy biến điểm
