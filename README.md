@@ -29,3 +29,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Đạo đức lớp 5 (Kết nối tri thức): 8 bài, máy tình huống, máy heo đất tiết kiệm
 - Âm nhạc lớp 5 (kiến thức chung): đọc nhạc, tiết tấu, nhạc cụ; đàn phím phát tiếng, máy tiết tấu
 - KHTN 8: tách Bài 36 Điều hoà môi trường trong (máy đường huyết), thêm trang mục lục đủ 47 bài
+- KHTN 8: thêm khung "Kí hiệu trong công thức" (ý nghĩa, đơn vị) cho 29 bài có công thức
