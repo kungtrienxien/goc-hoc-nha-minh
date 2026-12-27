@@ -138,6 +138,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .piece{transition:transform .9s cubic-bezier(.6,0,.3,1)}
 .leg8{background:#f3f6ff;border:2px solid #d6def5;border-radius:14px;padding:10px 12px;margin:0 0 14px;font-size:15px}.leg8 .lt{font-weight:800;margin-bottom:4px}.leg8 table{border-collapse:collapse;width:100%}.leg8 th{text-align:left;white-space:nowrap;padding:4px 10px 4px 0;color:#2b6ef2;vertical-align:top}.leg8 td{padding:4px 6px 4px 0;vertical-align:top;line-height:1.4}.leg8 td.u{white-space:nowrap;color:#6b7290;font-size:13.5px}.leg8 tr+tr{border-top:1px dashed #d6def5}@media(max-width:600px){.leg8 td.u{white-space:normal}}
 :root,:root[data-theme=dark],[data-theme=dark]{color-scheme:light!important}
+.btl{background:#f6f8ff}.btg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:14px}.btc{background:#fff;border:2px solid #d6def5;border-radius:16px;padding:14px}.btc.ok{border-color:#2f9e5b}.btc.no{border-color:#ff5a4e}.btt{font-weight:800;color:#2b6ef2;font-size:14px;margin-bottom:6px}.btq{font-size:17px;line-height:1.5;margin-bottom:10px;min-height:52px}.btr{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.btr input{width:130px;font:inherit;font-size:17px;padding:8px 10px;border:2px solid #c9ccd6;border-radius:10px;color:#1b1f3b;background:#fff}.btu{font-weight:700;color:#6b7290;min-width:0}.btr .btn{padding:8px 12px;font-size:14px}.btf{margin-top:8px;line-height:1.5}.btn-l{font-size:17px;line-height:1.55;padding-left:22px}.btn-l li{margin-bottom:12px}.btn-l details{margin-top:4px}.btn-l summary{cursor:pointer;color:#2b6ef2;font-weight:800}.btn-l details div{background:#fff;border-left:4px solid #2f9e5b;padding:8px 12px;border-radius:8px;margin-top:6px}
 </style>
 </head>
 <body>
@@ -8389,6 +8390,259 @@ const mt5a=m5Kh('mt5-a','Phần 1','Yếu tố tạo hình: nét, hình, khối,
 const mt5b=m5Kh('mt5-b','Phần 2','Nguyên lí tạo hình, bố cục, xa gần','#e3ecff',MT5B,QMT5B,'quizmt5b',['mt5-a','Phần 1'],['mt5-c','Phần 3'],'Luật chơi của hoạ sĩ, xếp đồ chơi vào khung, con đường đi xa mãi.',()=>{const up=()=>{const i=S.bc5;kSet8('mt5b2',boCuc5(i),BC5.map(([n],j)=>KB8(`data-i="${j}"`,n,j===i)).join(''),`<div>Bố cục <b>${BC5[i][0]}</b>: ${BC5[i][1]}</div>`)};kOn8('mt5b2',d=>{S.bc5=+d.i;up()});up()});
 const mt5c=m5Kh('mt5-c','Phần 3','Chất liệu, mĩ thuật truyền thống, thưởng thức','#fff1d6',MT5C,QMT5C,'quizmt5c',['mt5-b','Phần 2'],null,'Xưởng sáng tạo của lớp, tờ giấy lấp lánh vỏ sò, bảo tàng trong lớp học.',null,'<section class="band" style="background:#fff4d6;text-align:center"><div class="wrap"><h2>🎉 Hoàn thành Mĩ thuật 5!</h2><p>Phần kiến thức chung.</p></div></section>');
 
+/* ---------- luyện tập: bài tự sinh + nâng cao ---------- */
+const BX={ri:(a,b)=>a+Math.floor(Math.random()*(b-a+1)),pk:a=>a[Math.floor(Math.random()*a.length)],
+ g:(a,b)=>{a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b]}return a||1},
+ fr(a,b){if(b<0){a=-a;b=-b}const g=BX.g(a,b);a/=g;b/=g;return b===1?BX.n(a):`${a}/${b}`},
+ n(x){if(typeof x==='string')return x;let r=Math.round(x*10000)/10000;let [i,d]=String(Math.abs(r)).split('.');if(i.length>4)i=i.replace(/\B(?=(\d{3})+(?!\d))/g,' ');return (r<0?'−':'')+i+(d?','+d:'')},
+ sg:x=>x<0?' − '+BX.n(-x):' + '+BX.n(x),
+ par(s){s=String(s).replace(/\s/g,'').replace(/−/g,'-').replace(/,/g,'.');if(!s)return NaN;if(s.includes('/')){const [a,b]=s.split('/');return +a/+b}return +s}};
+const MOL=[['H₂O',18],['CO₂',44],['NaCl',58.5],['NaOH',40],['CaCO₃',100],['O₂',32],['Fe',56],['Cu',64],['Zn',65],['Mg',24],['H₂SO₄',98],['HCl',36.5],['CuO',80],['Al',27]];
+const KHI=[['H₂',2],['O₂',32],['CO₂',44],['N₂',28],['CH₄',16],['SO₂',64],['NH₃',17],['Cl₂',71]];
+const BTL={
+/* ===== TOÁN 8 ===== */
+'da-thuc':{g:[
+ ['Tính giá trị của đa thức',()=>{const a=BX.ri(1,5),b=BX.ri(-6,6),c=BX.ri(-9,9),x=BX.ri(-3,4),v=a*x*x+b*x+c;return{q:`Tính giá trị của P = ${a}x²${BX.sg(b)}x${BX.sg(c)} tại x = ${x}.`,a:v,s:`Thay x = ${x}: P = ${a}·(${x})²${BX.sg(b)}·(${x})${BX.sg(c)} = ${a*x*x}${BX.sg(b*x)}${BX.sg(c)} = <b>${v}</b>.`}}],
+ ['Thu gọn đơn thức đồng dạng',()=>{const a=BX.ri(2,9),b=BX.ri(1,7),c=BX.ri(1,8),d=BX.ri(1,6);return{q:`Thu gọn Q = ${a}x²y + ${b}xy − ${c}x²y + ${d}xy. Hệ số của x²y là bao nhiêu?`,a:a-c,s:`Nhóm đơn thức đồng dạng: (${a} − ${c})x²y + (${b} + ${d})xy = <b>${a-c}</b>x²y + ${b+d}xy.`}}],
+ ['Nhân hai đa thức',()=>{const a=BX.ri(-7,7)||1,b=BX.ri(-7,7)||2;return{q:`Khai triển (x${BX.sg(a)})(x${BX.sg(b)}) = x² + px + q. Tính p.`,a:a+b,s:`(x${BX.sg(a)})(x${BX.sg(b)}) = x² ${BX.sg(b)}x${BX.sg(a)}x${BX.sg(a*b)} = x²${BX.sg(a+b)}x${BX.sg(a*b)}. Vậy p = <b>${a+b}</b> (và q = ${a*b}).`}}],
+ ['Chia đa thức cho đơn thức',()=>{const k=BX.ri(2,5),a=BX.ri(1,6),b=BX.ri(1,6),x=BX.ri(-2,3);return{q:`Tính (${k*a}x³y − ${k*b}x²y) : ${k}x²y rồi tính giá trị kết quả tại x = ${x}.`,a:a*x-b,s:`Chia từng hạng tử: ${k*a}x³y : ${k}x²y = ${a}x; ${k*b}x²y : ${k}x²y = ${b}. Kết quả ${a}x − ${b}; tại x = ${x}: ${a}·(${x}) − ${b} = <b>${a*x-b}</b>.`}}]],
+ nc:[['Chứng minh giá trị của A = (x + 1)(x − 1) − x² + 3 không phụ thuộc vào x. Tính giá trị đó.','A = x² − 1 − x² + 3 = <b>2</b> với mọi x.'],
+ ['Cho x + y = 5 và xy = 6. Tính x² + y².','x² + y² = (x + y)² − 2xy = 25 − 12 = <b>13</b>.'],
+ ['Tìm x biết 3x(x − 2) − 3x² = 12.','3x² − 6x − 3x² = 12 ⇒ −6x = 12 ⇒ <b>x = −2</b>.'],
+ ['Tìm a để đa thức x² + ax + 9 viết được thành bình phương (x + 3)².','(x + 3)² = x² + 6x + 9 ⇒ <b>a = 6</b>.'],
+ ['Tính giá trị B = x⁴ − 2x³ + x² tại x = 11.','B = x²(x² − 2x + 1) = x²(x − 1)² = (x(x − 1))² = (11·10)² = <b>12 100</b>.']]},
+'hang-dang-thuc':{g:[
+ ['Tính nhanh bình phương',()=>{const t=BX.pk([20,30,40,50,60,70,80,90,100]),d=BX.pk([-3,-2,-1,1,2,3]),n=t+d;return{q:`Tính nhanh ${n}².`,a:n*n,s:`${n}² = (${t}${BX.sg(d)})² = ${t}²${d<0?' − ':' + '}2·${t}·${Math.abs(d)} + ${d*d} = ${t*t}${BX.sg(2*t*d)} + ${d*d} = <b>${BX.n(n*n)}</b>.`}}],
+ ['Hiệu hai bình phương',()=>{const s=BX.pk([100,100,200,60,80]),d=BX.ri(2,20)*2,a=(s+d)/2,b=(s-d)/2;return{q:`Tính nhanh ${a}² − ${b}².`,a:a*a-b*b,s:`a² − b² = (a − b)(a + b) = (${a} − ${b})(${a} + ${b}) = ${a-b}·${a+b} = <b>${BX.n(a*a-b*b)}</b>.`}}],
+ ['Tổng – tích ⇒ tổng bình phương',()=>{const x=BX.ri(-5,7),y=BX.ri(1,8),s=x+y,p=x*y;return{q:`Cho x + y = ${s} và xy = ${p}. Tính x² + y².`,a:s*s-2*p,s:`x² + y² = (x + y)² − 2xy = ${s*s} − ${2*p<0?'('+2*p+')':2*p} = <b>${s*s-2*p}</b>.`}}],
+ ['Tổng hai lập phương',()=>{const x=BX.ri(1,5),y=BX.ri(1,5),s=x+y,p=x*y;return{q:`Cho x + y = ${s} và xy = ${p}. Tính x³ + y³.`,a:s**3-3*p*s,s:`x³ + y³ = (x + y)³ − 3xy(x + y) = ${s**3} − 3·${p}·${s} = <b>${s**3-3*p*s}</b>.`}}],
+ ['Khai triển (x + a)²',()=>{const a=BX.ri(-9,9)||4,x=BX.ri(-4,5);return{q:`Khai triển (x${BX.sg(a)})² rồi tính giá trị tại x = ${x}.`,a:(x+a)**2,s:`(x${BX.sg(a)})² = x²${BX.sg(2*a)}x + ${a*a}. Tại x = ${x}: ${x*x}${BX.sg(2*a*x)} + ${a*a} = <b>${(x+a)**2}</b>.`}}]],
+ nc:[['Tính 1002² − 998².','= (1002 − 998)(1002 + 998) = 4 · 2000 = <b>8000</b>.'],
+ ['Tìm giá trị nhỏ nhất của A = x² − 4x + 7.','A = (x − 2)² + 3 ≥ 3. GTNN là <b>3</b> khi x = 2.'],
+ ['Cho a + b = 1. Tính a³ + b³ + 3ab.','a³ + b³ = (a + b)³ − 3ab(a + b) = 1 − 3ab ⇒ a³ + b³ + 3ab = <b>1</b>.'],
+ ['Rút gọn (x + 2)² − (x − 2)².','= [(x + 2) − (x − 2)][(x + 2) + (x − 2)] = 4 · 2x = <b>8x</b>.'],
+ ['Cho x − y = 3, xy = 10. Tính x³ − y³.','x³ − y³ = (x − y)³ + 3xy(x − y) = 27 + 90 = <b>117</b>.'],
+ ['Tính 87² + 26·87 + 13².','= 87² + 2·87·13 + 13² = (87 + 13)² = <b>10 000</b>.']]},
+'nhan-tu':{g:[
+ ['Tìm x bằng đặt nhân tử chung',()=>{const a=BX.ri(2,12)*BX.pk([1,-1]);return{q:`Tìm x ≠ 0 thỏa mãn x² ${a>0?'−':'+'} ${Math.abs(a)}x = 0.`,a:a,s:`x(x ${a>0?'−':'+'} ${Math.abs(a)}) = 0 ⇒ x = 0 hoặc x = ${a}. Nghiệm khác 0: <b>x = ${a}</b>.`}}],
+ ['Hiệu hai bình phương',()=>{const a=BX.ri(2,15);return{q:`Tìm x > 0 biết x² − ${a*a} = 0.`,a:a,s:`x² − ${a}² = (x − ${a})(x + ${a}) = 0 ⇒ x = ±${a}. Vì x > 0 nên <b>x = ${a}</b>.`}}],
+ ['Tính nhanh bằng nhân tử chung',()=>{const a=BX.ri(12,99),b=BX.ri(11,89),c=100-b;return{q:`Tính nhanh ${a}·${b} + ${a}·${c}.`,a:a*100,s:`= ${a}·(${b} + ${c}) = ${a}·100 = <b>${BX.n(a*100)}</b>.`}}],
+ ['Tìm x bằng hằng đẳng thức',()=>{const a=BX.ri(1,9)*BX.pk([1,-1]);return{q:`Tìm x biết x² ${a>0?'+':'−'} ${2*Math.abs(a)}x + ${a*a} = 0.`,a:-a,s:`Vế trái = (x ${a>0?'+':'−'} ${Math.abs(a)})² = 0 ⇒ <b>x = ${-a}</b>.`}}],
+ ['Tách hạng tử x² + bx + c',()=>{const p=BX.ri(1,6),q=BX.ri(1,7);return{q:`Phân tích x² − ${p+q}x + ${p*q} thành (x − m)(x − n) với m < n. Tìm n.`,a:Math.max(p,q),s:`Tìm hai số có tổng ${p+q}, tích ${p*q}: đó là ${Math.min(p,q)} và ${Math.max(p,q)}. Vậy x² − ${p+q}x + ${p*q} = (x − ${Math.min(p,q)})(x − ${Math.max(p,q)}), <b>n = ${Math.max(p,q)}</b>.`}}]],
+ nc:[['Phân tích a² − b² − 2b − 1 thành nhân tử.','= a² − (b + 1)² = <b>(a − b − 1)(a + b + 1)</b>.'],
+ ['Tìm x biết x³ − 4x = 0. Tính tổng các nghiệm.','x(x − 2)(x + 2) = 0 ⇒ x ∈ {0; 2; −2}. Tổng = <b>0</b>.'],
+ ['Phân tích x² − 7x + 12.','= x² − 3x − 4x + 12 = x(x − 3) − 4(x − 3) = <b>(x − 3)(x − 4)</b>.'],
+ ['Chứng minh n³ − n chia hết cho 6 với mọi số nguyên n.','n³ − n = (n − 1)n(n + 1): tích ba số nguyên liên tiếp nên chia hết cho 2 và 3, do đó <b>chia hết cho 6</b>.'],
+ ['Tìm x biết 2x(x − 5) − x + 5 = 0.','2x(x − 5) − (x − 5) = (x − 5)(2x − 1) = 0 ⇒ <b>x = 5 hoặc x = 1/2</b>.']]},
+'tu-giac':{g:[
+ ['Tổng các góc của tứ giác',()=>{const a=BX.ri(60,120),b=BX.ri(60,120),c=BX.ri(50,110);const d=360-a-b-c;return{q:`Tứ giác ABCD có Â = ${a}°, B̂ = ${b}°, Ĉ = ${c}°. Tính D̂ (độ).`,a:d,s:`D̂ = 360° − (${a}° + ${b}° + ${c}°) = <b>${d}°</b>.`}}],
+ ['Hình bình hành',()=>{const a=BX.ri(40,140);return{q:`Hình bình hành ABCD có Â = ${a}°. Tính B̂ (độ).`,a:180-a,s:`Hai góc kề một cạnh của hình bình hành bù nhau: B̂ = 180° − ${a}° = <b>${180-a}°</b>.`}}],
+ ['Hình thang cân',()=>{const a=BX.ri(40,85);return{q:`Hình thang cân ABCD (AB ∥ CD) có Ĉ = ${a}°. Tính Â (độ).`,a:180-a,s:`D̂ = Ĉ = ${a}°; Â và D̂ là hai góc trong cùng phía nên Â = 180° − ${a}° = <b>${180-a}°</b>.`}}],
+ ['Đường chéo hình chữ nhật',()=>{const d=BX.ri(3,20)*2;return{q:`Hình chữ nhật ABCD có đường chéo AC = ${d} cm, O là giao điểm hai đường chéo. Tính OB (cm).`,a:d/2,s:`Hai đường chéo bằng nhau và cắt nhau tại trung điểm: OB = BD/2 = AC/2 = <b>${d/2} cm</b>.`}}],
+ ['Hình thoi',()=>{const c=BX.ri(3,25);return{q:`Hình thoi có chu vi ${4*c} cm. Tính độ dài một cạnh (cm).`,a:c,s:`Hình thoi có 4 cạnh bằng nhau: cạnh = ${4*c} : 4 = <b>${c} cm</b>.`}}]],
+ nc:[['Tứ giác có các góc tỉ lệ 1 : 2 : 3 : 4. Tính góc lớn nhất.','Tổng 10 phần = 360° ⇒ 1 phần = 36°. Góc lớn nhất = 4·36° = <b>144°</b>.'],
+ ['Hình bình hành ABCD có Â − B̂ = 40°. Tính Â.','Â + B̂ = 180°, Â − B̂ = 40° ⇒ Â = (180° + 40°) : 2 = <b>110°</b>.'],
+ ['Tam giác ABC vuông tại A, BC = 10 cm, M là trung điểm BC. Tính AM.','Vẽ thêm D đối xứng A qua M thì ABDC là hình chữ nhật ⇒ AD = BC ⇒ AM = BC/2 = <b>5 cm</b>.'],
+ ['Hình thang cân có hai đáy 4 cm và 10 cm, cạnh bên 5 cm. Tính chiều cao.','Hạ hai đường cao, mỗi bên dư (10 − 4) : 2 = 3 cm. Chiều cao = √(5² − 3²) = <b>4 cm</b> (định lí Pythagore).'],
+ ['Tứ giác ABCD có Â = 110°, B̂ = 80°, Ĉ = D̂. Tính Ĉ.','Ĉ + D̂ = 360° − 190° = 170° ⇒ Ĉ = <b>85°</b>.']]},
+'thales':{g:[
+ ['Định lí Thales',()=>{const k=BX.ri(2,5),a=BX.ri(2,6),b=BX.ri(1,6),c=a*k;return{q:`Tam giác ABC có MN ∥ BC (M ∈ AB, N ∈ AC), AM = ${a} cm, MB = ${b} cm, AN = ${c} cm. Tính NC (cm).`,a:b*k,s:`AM/MB = AN/NC ⇒ NC = AN·MB/AM = ${c}·${b}/${a} = <b>${b*k} cm</b>.`}}],
+ ['Hệ quả định lí Thales',()=>{const ab=BX.ri(4,12),am=BX.ri(1,ab-1),bc=ab*BX.ri(1,3);return{q:`MN ∥ BC, AM = ${am} cm, AB = ${ab} cm, BC = ${bc} cm. Tính MN (cm).`,a:bc*am/ab,s:`MN/BC = AM/AB ⇒ MN = ${bc}·${am}/${ab} = <b>${BX.n(bc*am/ab)} cm</b>.`}}],
+ ['Đường trung bình',()=>{const b=BX.ri(3,30)*2;return{q:`M, N là trung điểm của AB, AC; BC = ${b} cm. Tính MN (cm).`,a:b/2,s:`MN là đường trung bình: MN = BC/2 = <b>${b/2} cm</b>.`}}],
+ ['Tính chất đường phân giác',()=>{const p=BX.ri(2,5),q=BX.ri(p+1,7),k=BX.ri(1,3),ab=p*k*2,ac=q*k*2,bc=(p+q)*BX.ri(1,3);return{q:`Tam giác ABC có AB = ${ab} cm, AC = ${ac} cm, BC = ${bc} cm, AD là phân giác (D ∈ BC). Tính DB (cm).`,a:bc*ab/(ab+ac),s:`DB/DC = AB/AC = ${p}/${q} ⇒ DB = BC·${p}/(${p}+${q}) = ${bc}·${p}/${p+q} = <b>${BX.n(bc*ab/(ab+ac))} cm</b>.`}}]],
+ nc:[['Một cọc cao 1,5 m có bóng dài 2 m; cùng lúc bóng một cây dài 12 m. Tính chiều cao cây.','Tia nắng song song nên tỉ số bằng nhau: h/12 = 1,5/2 ⇒ h = <b>9 m</b>.'],
+ ['Hình thang có hai đáy 6 cm và 10 cm. Tính đường trung bình.','= (6 + 10) : 2 = <b>8 cm</b>.'],
+ ['Tam giác ABC có AB = 6, AC = 9, BC = 10, AD phân giác. Tính DB, DC.','DB/DC = 6/9 = 2/3 ⇒ DB = 10·2/5 = <b>4</b>, DC = <b>6</b>.'],
+ ['Để đo khoảng cách AB qua sông, chọn điểm C, D, E sao cho DE ∥ AB, CD = 4 m, CA = 20 m, DE = 6 m. Tính AB.','DE/AB = CD/CA ⇒ AB = 6·20/4 = <b>30 m</b>.']]},
+'du-lieu':{g:[
+ ['Trung bình cộng',()=>{const L=Array.from({length:5},()=>BX.ri(5,10));const s=L.reduce((a,b)=>a+b,0);return{q:`Điểm 5 bài kiểm tra: ${L.join('; ')}. Tính điểm trung bình.`,a:s/5,s:`(${L.join(' + ')}) : 5 = ${s} : 5 = <b>${BX.n(s/5)}</b>.`}}],
+ ['Tỉ lệ phần trăm từ biểu đồ',()=>{const t=BX.pk([20,25,40,50]),a=BX.ri(1,t-1);return{q:`Lớp có ${t} học sinh, trong đó ${a} bạn thích bóng đá. Biểu đồ hình quạt ghi bao nhiêu % ở phần này?`,a:a/t*100,s:`${a} : ${t} × 100% = <b>${BX.n(a/t*100)}%</b>.`}}]],
+ nc:[['Biểu đồ hình quạt: 30% thích đọc sách. Phần này ứng với góc ở tâm bao nhiêu độ?','30% · 360° = <b>108°</b>.']]},
+'phan-thuc':{g:[
+ ['Điều kiện xác định',()=>{const a=BX.ri(-9,9),b=BX.ri(-9,9)||3;return{q:`Phân thức (x${BX.sg(a)})/(x${BX.sg(-b)}) không xác định tại x = ?`,a:b,s:`Mẫu x${BX.sg(-b)} = 0 ⇔ x = ${b}. Vậy phân thức xác định khi x ≠ ${b}; không xác định tại <b>x = ${b}</b>.`}}],
+ ['Giá trị phân thức',()=>{const a=BX.ri(-5,6),b=BX.ri(1,5),x=BX.ri(b+1,b+6);return{q:`Tính giá trị của (x${BX.sg(a)})/(x − ${b}) tại x = ${x}.`,a:(x+a)/(x-b),s:`= (${x}${BX.sg(a)})/(${x} − ${b}) = ${x+a}/${x-b} = <b>${BX.fr(x+a,x-b)}</b>.`}}],
+ ['Rút gọn phân thức',()=>{const a=BX.ri(1,9),x=BX.ri(-5,10);const xx=x===a?x+1:x;return{q:`Rút gọn (x² − ${a*a})/(x − ${a}) rồi tính giá trị tại x = ${xx}.`,a:xx+a,s:`(x − ${a})(x + ${a})/(x − ${a}) = x + ${a}. Tại x = ${xx}: <b>${xx+a}</b>.`}}],
+ ['Cộng phân thức cùng mẫu',()=>{const a=BX.ri(1,9),b=BX.ri(1,9),x=BX.ri(1,6);return{q:`Tính ${a}/(x + 1) + ${b}/(x + 1) tại x = ${x}.`,a:(a+b)/(x+1),s:`= ${a+b}/(x + 1) = ${a+b}/${x+1} = <b>${BX.fr(a+b,x+1)}</b>.`}}],
+ ['Nhân phân thức',()=>{const a=BX.ri(2,6),b=BX.ri(2,6),x=BX.ri(1,5);return{q:`Tính (${a}x/${b}) · (${b*2}/x²) tại x = ${x}.`,a:2*a/x,s:`= ${a*b*2}x/(${b}x²) = ${2*a}/x. Tại x = ${x}: <b>${BX.fr(2*a,x)}</b>.`}}]],
+ nc:[['Rút gọn (x² + 2x + 1)/(x² − 1) rồi tính tại x = 3.','= (x + 1)²/[(x − 1)(x + 1)] = (x + 1)/(x − 1). Tại x = 3: <b>2</b>.'],
+ ['Có bao nhiêu số nguyên x để 3/(x − 1) là số nguyên?','x − 1 ∈ Ư(3) = {±1; ±3} ⇒ x ∈ {2; 0; 4; −2}: <b>4 số</b>.'],
+ ['Cho x + 1/x = 3. Tính x² + 1/x².','= (x + 1/x)² − 2 = 9 − 2 = <b>7</b>.'],
+ ['Tính 1/(1·2) + 1/(2·3) + … + 1/(9·10).','Mỗi số hạng 1/(n(n+1)) = 1/n − 1/(n+1). Tổng = 1 − 1/10 = <b>9/10</b>.']]},
+'phuong-trinh':{g:[
+ ['Giải ax + b = c',()=>{const a=BX.ri(2,9)*BX.pk([1,-1]),x=BX.ri(-8,8),b=BX.ri(-15,15),c=a*x+b;return{q:`Giải phương trình ${a}x${BX.sg(b)} = ${c}.`,a:x,s:`${a}x = ${c}${BX.sg(-b)} = ${c-b} ⇒ x = ${c-b} : ${a} = <b>${x}</b>.`}}],
+ ['Phương trình có ngoặc',()=>{const a=BX.ri(2,6),b=BX.ri(1,5),c=BX.ri(1,a-1)||1,x=BX.ri(-6,8),d=a*(x-b)-c*x;return{q:`Giải phương trình ${a}(x − ${b}) = ${c}x${BX.sg(d)}.`,a:x,s:`${a}x − ${a*b} = ${c}x${BX.sg(d)} ⇒ ${a-c}x = ${d+a*b} ⇒ x = <b>${x}</b>.`}}],
+ ['Giá trị hàm số',()=>{const a=BX.ri(-5,5)||2,b=BX.ri(-9,9),x=BX.ri(-4,5);return{q:`Cho y = ${a}x${BX.sg(b)}. Tính y khi x = ${x}.`,a:a*x+b,s:`y = ${a}·(${x})${BX.sg(b)} = <b>${a*x+b}</b>.`}}],
+ ['Giao điểm với trục hoành',()=>{const a=BX.ri(1,6)*BX.pk([1,-1]),x=BX.ri(-6,6),b=-a*x;return{q:`Đồ thị y = ${a}x${BX.sg(b)} cắt trục hoành tại điểm có hoành độ bằng bao nhiêu?`,a:x,s:`Cho y = 0: ${a}x${BX.sg(b)} = 0 ⇒ x = ${-b}/${a} = <b>${x}</b>.`}}],
+ ['Bài toán tổng – hiệu',()=>{const l=BX.ri(20,90),s=BX.ri(5,l-1);return{q:`Hai số có tổng ${l+s} và hiệu ${l-s}. Tìm số lớn (giải bằng lập phương trình).`,a:l,s:`Gọi số lớn là x thì số bé là x − ${l-s}. Ta có x + x − ${l-s} = ${l+s} ⇒ 2x = ${2*l} ⇒ <b>x = ${l}</b>.`}}]],
+ nc:[['Một ô tô đi từ A đến B với vận tốc 40 km/h, lúc về với 50 km/h. Tổng thời gian 4,5 giờ. Tính quãng đường AB.','Gọi AB = x (km): x/40 + x/50 = 4,5 ⇒ 9x/200 = 4,5 ⇒ <b>x = 100 km</b>.'],
+ ['Tìm m để đường thẳng y = (m − 1)x + 3 song song với y = 2x + 1.','Song song khi hệ số góc bằng nhau, tung độ gốc khác nhau: m − 1 = 2 ⇒ <b>m = 3</b> (3 ≠ 1 thoả mãn).'],
+ ['Giải (x − 1)/2 + (x + 1)/3 = 4.','Nhân hai vế với 6: 3(x − 1) + 2(x + 1) = 24 ⇒ 5x − 1 = 24 ⇒ <b>x = 5</b>.'],
+ ['Mẹ hơn con 28 tuổi. Sau 3 năm nữa tuổi mẹ gấp 3 lần tuổi con. Tính tuổi con hiện nay.','Gọi tuổi con x: x + 28 + 3 = 3(x + 3) ⇒ 31 = 2x + 9 ⇒ <b>x = 11</b>.'],
+ ['Một hình chữ nhật có chu vi 56 m, chiều dài hơn chiều rộng 6 m. Tính diện tích.','Rộng x: 2(x + x + 6) = 56 ⇒ x = 11, dài 17. Diện tích = <b>187 m²</b>.']]},
+'xac-suat':{g:[
+ ['Lấy bi trong túi',()=>{const a=BX.ri(1,9),b=BX.ri(1,9);return{q:`Túi có ${a} bi đỏ và ${b} bi xanh. Lấy ngẫu nhiên 1 viên. Tính xác suất lấy được bi đỏ (viết phân số hoặc số thập phân).`,a:a/(a+b),s:`P = số bi đỏ / tổng số bi = ${a}/${a+b} = <b>${BX.fr(a,a+b)}</b>.`}}],
+ ['Gieo xúc xắc',()=>{const k=BX.pk([['chẵn',3],['lẻ',3],['chia hết cho 3',2],['lớn hơn 4',2],['nhỏ hơn 3',2],['là số nguyên tố',3]]);return{q:`Gieo một con xúc xắc. Tính xác suất mặt xuất hiện có số chấm ${k[0]}.`,a:k[1]/6,s:`Có ${k[1]} kết quả thuận lợi trong 6 kết quả: P = ${k[1]}/6 = <b>${BX.fr(k[1],6)}</b>.`}}],
+ ['Xác suất thực nghiệm',()=>{const n=BX.pk([20,40,50,100]),k=BX.ri(Math.round(n*.3),Math.round(n*.7));return{q:`Tung một đồng xu ${n} lần thấy ${k} lần mặt sấp. Xác suất thực nghiệm của biến cố "mặt sấp" là?`,a:k/n,s:`${k}/${n} = <b>${BX.n(k/n)}</b>.`}}],
+ ['Ước lượng số lượng',()=>{const p=BX.pk([.2,.25,.4,.5]),N=BX.pk([20,40,60,80,100]);return{q:`Hộp có ${N} viên bi. Xác suất lấy được bi vàng là ${BX.n(p)}. Hộp có bao nhiêu bi vàng?`,a:p*N,s:`Số bi vàng = ${BX.n(p)} × ${N} = <b>${p*N}</b>.`}}]],
+ nc:[['Chọn ngẫu nhiên một số từ 1 đến 20. Tính xác suất được số nguyên tố.','Số nguyên tố: 2, 3, 5, 7, 11, 13, 17, 19 (8 số). P = 8/20 = <b>2/5</b>.'],
+ ['Tung hai đồng xu cùng lúc. Tính xác suất cả hai đều sấp.','Có 4 kết quả SS, SN, NS, NN. P = <b>1/4</b>.'],
+ ['Gieo hai xúc xắc. Xác suất tổng số chấm bằng 7?','Các cặp (1,6), (2,5), (3,4), (4,3), (5,2), (6,1): 6/36 = <b>1/6</b>.'],
+ ['Bắt 50 con cá, đánh dấu rồi thả lại. Lần sau bắt 100 con thấy 5 con có dấu. Ước lượng số cá trong hồ.','5/100 ≈ 50/N ⇒ N ≈ <b>1000 con</b>.']]},
+'dong-dang':{g:[
+ ['Tỉ số đồng dạng',()=>{const k=BX.pk([2,3,.5,1.5]),ab=BX.ri(2,12);return{q:`ΔA′B′C′ ∽ ΔABC với tỉ số k = ${BX.n(k)}. AB = ${ab} cm. Tính A′B′ (cm).`,a:k*ab,s:`A′B′ = k · AB = ${BX.n(k)} · ${ab} = <b>${BX.n(k*ab)} cm</b>.`}}],
+ ['Pythagore: tìm cạnh huyền',()=>{const [a,b,c]=BX.pk([[3,4,5],[6,8,10],[5,12,13],[9,12,15],[8,15,17],[12,16,20],[7,24,25]]);return{q:`Tam giác ABC vuông tại A có AB = ${a} cm, AC = ${b} cm. Tính BC (cm).`,a:c,s:`BC² = ${a}² + ${b}² = ${a*a+b*b} ⇒ BC = <b>${c} cm</b>.`}}],
+ ['Pythagore: tìm cạnh góc vuông',()=>{const [a,b,c]=BX.pk([[3,4,5],[6,8,10],[5,12,13],[9,12,15],[8,15,17],[20,21,29]]);return{q:`Tam giác vuông có cạnh huyền ${c} cm và một cạnh góc vuông ${a} cm. Tính cạnh góc vuông còn lại (cm).`,a:b,s:`b² = ${c}² − ${a}² = ${c*c-a*a} ⇒ b = <b>${b} cm</b>.`}}],
+ ['Tỉ số diện tích',()=>{const k=BX.ri(2,5),s=BX.ri(2,15);return{q:`Hai tam giác đồng dạng với tỉ số ${k}. Tam giác nhỏ có diện tích ${s} cm². Tính diện tích tam giác lớn (cm²).`,a:k*k*s,s:`Tỉ số diện tích bằng k² = ${k*k}: S = ${k*k}·${s} = <b>${k*k*s} cm²</b>.`}}]],
+ nc:[['Tam giác ABC vuông tại A, AB = 6, AC = 8, AH là đường cao. Tính AH.','BC = 10. AH · BC = AB · AC ⇒ AH = 48/10 = <b>4,8</b>.'],
+ ['Một chiếc thang dài 5 m dựa vào tường, chân thang cách tường 3 m. Đầu thang cao bao nhiêu?','√(5² − 3²) = <b>4 m</b>.'],
+ ['Tam giác vuông có AH = 6, BH = 4 (H ∈ BC). Tính HC.','AH² = BH · HC ⇒ HC = 36/4 = <b>9</b>.'],
+ ['Màn hình tivi 32 inch (đường chéo) tỉ lệ 4 : 3? Nếu chiều rộng 4k, cao 3k thì đường chéo bao nhiêu k?','√(16k² + 9k²) = <b>5k</b> (với 5k = 32 inch ⇒ k = 6,4).']]},
+'hinh-khoi':{g:[
+ ['Sxq hình chóp tứ giác đều',()=>{const a=BX.ri(2,12),d=BX.ri(3,15);return{q:`Hình chóp tứ giác đều có cạnh đáy ${a} cm, trung đoạn ${d} cm. Tính diện tích xung quanh (cm²).`,a:2*a*d,s:`p = 4·${a}/2 = ${2*a}; S<sub>xq</sub> = p·d = ${2*a}·${d} = <b>${2*a*d} cm²</b>.`}}],
+ ['Thể tích hình chóp tứ giác đều',()=>{const a=BX.ri(2,12),h=BX.ri(1,8)*3;return{q:`Hình chóp tứ giác đều có cạnh đáy ${a} cm, chiều cao ${h} cm. Tính thể tích (cm³).`,a:a*a*h/3,s:`V = ⅓·S<sub>đáy</sub>·h = ⅓·${a*a}·${h} = <b>${a*a*h/3} cm³</b>.`}}],
+ ['Sxq hình chóp tam giác đều',()=>{const a=BX.ri(2,10)*2,d=BX.ri(3,12);return{q:`Hình chóp tam giác đều có cạnh đáy ${a} cm, trung đoạn ${d} cm. Tính diện tích xung quanh (cm²).`,a:3*a*d/2,s:`p = 3·${a}/2 = ${3*a/2}; S<sub>xq</sub> = ${3*a/2}·${d} = <b>${3*a*d/2} cm²</b>.`}}]],
+ nc:[['Kim tự tháp có dạng hình chóp tứ giác đều, cạnh đáy 230 m, cao 147 m. Tính thể tích.','V = ⅓·230²·147 = ⅓·52 900·147 = <b>2 592 100 m³</b>.'],
+ ['Hình chóp tứ giác đều cạnh đáy 10 cm, trung đoạn 13 cm. Tính chiều cao và thể tích.','h = √(13² − 5²) = 12 cm. V = ⅓·100·12 = <b>400 cm³</b>.'],
+ ['Hình chóp tứ giác đều cạnh đáy 6 cm, trung đoạn 5 cm. Tính diện tích toàn phần.','S<sub>xq</sub> = 12·5 = 60; S<sub>đáy</sub> = 36. S<sub>tp</sub> = <b>96 cm²</b>.']]},
+/* ===== KHTN 8: HOÁ ===== */
+'khtn8-phanung':{g:[
+ ['Tính số mol: n = m/M',()=>{const [c,M]=BX.pk(MOL),n=BX.pk([.1,.2,.25,.5,1,1.5,2,3]);return{q:`Tính số mol của ${BX.n(n*M)} g ${c} (M = ${BX.n(M)} g/mol).`,a:n,u:'mol',s:`n = m/M = ${BX.n(n*M)} : ${BX.n(M)} = <b>${BX.n(n)} mol</b>.`}}],
+ ['Tính khối lượng: m = n × M',()=>{const [c,M]=BX.pk(MOL),n=BX.pk([.1,.2,.3,.5,1.2,2,2.5]);return{q:`Tính khối lượng của ${BX.n(n)} mol ${c} (M = ${BX.n(M)} g/mol).`,a:n*M,u:'g',s:`m = n·M = ${BX.n(n)}·${BX.n(M)} = <b>${BX.n(n*M)} g</b>.`}}],
+ ['Thể tích khí ở đkc: V = n × 24,79',()=>{const [c,M]=BX.pk(KHI),n=BX.pk([.1,.2,.5,1,2]);return{q:`Tính thể tích ở điều kiện chuẩn (25 °C, 1 bar) của ${BX.n(n*M)} g khí ${c}.`,a:n*24.79,u:'L',s:`n = ${BX.n(n*M)} : ${M} = ${BX.n(n)} mol; V = n·24,79 = <b>${BX.n(n*24.79)} L</b>.`}}],
+ ['Tỉ khối chất khí',()=>{let A=BX.pk(KHI),B=BX.pk(KHI.concat([['không khí',29]]));if(A===B)B=['không khí',29];return{q:`Tính tỉ khối của khí ${A[0]} so với ${B[0]} (M = ${A[1]} và ${B[1]}). Làm tròn 2 chữ số thập phân.`,a:A[1]/B[1],s:`d = ${A[1]} : ${B[1]} ≈ <b>${BX.n(Math.round(A[1]/B[1]*100)/100)}</b>: khí ${A[0]} ${A[1]>B[1]?'nặng':'nhẹ'} hơn ${B[0]}.`}}],
+ ['Nồng độ phần trăm',()=>{const mdd=BX.pk([50,80,100,120,150,200,250,400,500]),c=BX.pk([2,4,5,8,10,12,15,20,25]),mct=mdd*c/100;return{q:`Hoà tan ${BX.n(mct)} g muối vào ${BX.n(mdd-mct)} g nước. Tính nồng độ phần trăm của dung dịch.`,a:c,u:'%',s:`m<sub>dd</sub> = ${BX.n(mct)} + ${BX.n(mdd-mct)} = ${mdd} g; C% = ${BX.n(mct)}/${mdd} × 100% = <b>${c}%</b>.`}}],
+ ['Nồng độ mol',()=>{const n=BX.pk([.1,.2,.25,.4,.5]),V=BX.pk([100,200,250,500]),m=n*40;return{q:`Hoà tan ${BX.n(m)} g NaOH (M = 40) vào nước được ${V} mL dung dịch. Tính nồng độ mol C<sub>M</sub>.`,a:n/(V/1000),u:'M',s:`n = ${BX.n(m)} : 40 = ${BX.n(n)} mol; V = ${BX.n(V/1000)} L; C<sub>M</sub> = ${BX.n(n)} : ${BX.n(V/1000)} = <b>${BX.n(n/(V/1000))} M</b>.`}}],
+ ['Định luật bảo toàn khối lượng',()=>{const a=BX.ri(10,60),b=BX.ri(5,40),c=BX.ri(5,a+b-3);return{q:`Cho ${a} g chất A phản ứng vừa đủ với ${b} g chất B tạo ra ${c} g chất C và chất D. Tính khối lượng D.`,a:a+b-c,u:'g',s:`m<sub>A</sub> + m<sub>B</sub> = m<sub>C</sub> + m<sub>D</sub> ⇒ m<sub>D</sub> = ${a} + ${b} − ${c} = <b>${a+b-c} g</b>.`}}],
+ ['Tính theo phương trình hoá học',()=>{const n=BX.pk([.1,.2,.3,.4,.5]);return{q:`Cho ${BX.n(n*65)} g Zn tác dụng hết với dung dịch HCl: Zn + 2HCl → ZnCl₂ + H₂. Tính thể tích khí H₂ ở đkc.`,a:n*24.79,u:'L',s:`n<sub>Zn</sub> = ${BX.n(n*65)} : 65 = ${BX.n(n)} mol. Theo PTHH n<sub>H₂</sub> = n<sub>Zn</sub> = ${BX.n(n)} mol ⇒ V = ${BX.n(n)}·24,79 = <b>${BX.n(n*24.79)} L</b>.`}}],
+ ['Hiệu suất phản ứng',()=>{const lt=BX.pk([10,20,25,40,50,80]),h=BX.pk([50,60,75,80,90]);return{q:`Theo tính toán thu được ${lt} g sản phẩm nhưng thực tế chỉ thu được ${BX.n(lt*h/100)} g. Tính hiệu suất.`,a:h,u:'%',s:`H = ${BX.n(lt*h/100)}/${lt} × 100% = <b>${h}%</b>.`}}]],
+ nc:[['Đốt cháy 4,8 g Mg trong oxygen: 2Mg + O₂ → 2MgO. Tính khối lượng MgO.','n<sub>Mg</sub> = 4,8 : 24 = 0,2 mol ⇒ n<sub>MgO</sub> = 0,2 mol ⇒ m = 0,2·40 = <b>8 g</b>.'],
+ ['Cần bao nhiêu gam NaCl để pha 200 g dung dịch NaCl 15%?','m<sub>ct</sub> = 200·15/100 = <b>30 g</b> (và 170 g nước).'],
+ ['Nhiệt phân 10 g CaCO₃: CaCO₃ → CaO + CO₂. Tính thể tích CO₂ ở đkc.','n = 10 : 100 = 0,1 mol ⇒ V = 0,1·24,79 = <b>2,479 L</b>.'],
+ ['Trộn 100 g dung dịch muối 10% với 200 g dung dịch muối 25%. Tính C% dung dịch mới.','m<sub>ct</sub> = 10 + 50 = 60 g; m<sub>dd</sub> = 300 g ⇒ C% = <b>20%</b>.'],
+ ['Khí X có tỉ khối so với H₂ bằng 22. Tính M của X, đoán X là khí gì (gồm C và O).','M = 22·2 = 44 g/mol ⇒ X là <b>CO₂</b>.'],
+ ['Cho 6,5 g Zn tác dụng với HCl dư, hiệu suất 80%. Tính thể tích H₂ thu được ở đkc.','Lí thuyết 0,1 mol H₂ = 2,479 L; thực tế = 2,479·80% ≈ <b>1,983 L</b>.'],
+ ['Cần bao nhiêu mL nước để pha loãng 50 g dung dịch 20% thành dung dịch 10%?','m<sub>ct</sub> = 10 g; m<sub>dd mới</sub> = 10 : 10% = 100 g ⇒ thêm <b>50 g ≈ 50 mL nước</b>.']]},
+'khtn8-hopchat':{g:[
+ ['Khối lượng mol của hợp chất',()=>{const [c,M,w]=BX.pk([['H₂SO₄',98,'2·1 + 32 + 4·16'],['HCl',36.5,'1 + 35,5'],['NaOH',40,'23 + 16 + 1'],['Ca(OH)₂',74,'40 + 2·(16 + 1)'],['CaO',56,'40 + 16'],['Al₂O₃',102,'2·27 + 3·16'],['CuSO₄',160,'64 + 32 + 4·16'],['Fe₂O₃',160,'2·56 + 3·16'],['KOH',56,'39 + 16 + 1'],['MgO',40,'24 + 16'],['Na₂CO₃',106,'2·23 + 12 + 3·16'],['HNO₃',63,'1 + 14 + 3·16']]);return{q:`Tính khối lượng mol của ${c} (H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, Al = 27, S = 32, Cl = 35,5, K = 39, Ca = 40, Fe = 56, Cu = 64).`,a:M,u:'g/mol',s:`M = ${w} = <b>${BX.n(M)} g/mol</b>.`}}],
+ ['Phản ứng trung hoà',()=>{const n=BX.pk([.1,.2,.25,.5]);return{q:`Cho ${BX.n(n*40)} g NaOH tác dụng vừa đủ với HCl: NaOH + HCl → NaCl + H₂O. Tính khối lượng muối NaCl.`,a:n*58.5,u:'g',s:`n<sub>NaOH</sub> = ${BX.n(n*40)} : 40 = ${BX.n(n)} mol = n<sub>NaCl</sub> ⇒ m = ${BX.n(n)}·58,5 = <b>${BX.n(n*58.5)} g</b>.`}}],
+ ['Acid tác dụng với kim loại',()=>{const n=BX.pk([.1,.2,.3,.5]);return{q:`Cho ${BX.n(n*56)} g Fe tác dụng hết với H₂SO₄ loãng: Fe + H₂SO₄ → FeSO₄ + H₂. Tính thể tích H₂ ở đkc.`,a:n*24.79,u:'L',s:`n<sub>Fe</sub> = ${BX.n(n)} mol = n<sub>H₂</sub> ⇒ V = <b>${BX.n(n*24.79)} L</b>.`}}],
+ ['Phần trăm khối lượng nguyên tố',()=>{const [c,e,a]=BX.pk([['CuO','Cu',80],['Fe₂O₃','Fe',70],['CaCO₃','Ca',40],['NH₄NO₃','N',35],['MgO','Mg',60],['SO₃','S',40],['CO(NH₂)₂ (urea)','N',46.67]]);return{q:`Tính phần trăm khối lượng của ${e} trong ${c} (làm tròn 2 chữ số thập phân).`,a:a,u:'%',s:`%${e} = (khối lượng ${e} trong 1 mol) : M × 100% ≈ <b>${BX.n(a)}%</b>.`}}],
+ ['Muối carbonate với acid',()=>{const n=BX.pk([.1,.2,.5]);return{q:`Cho ${BX.n(n*100)} g CaCO₃ tác dụng hết với HCl: CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O. Tính thể tích CO₂ ở đkc.`,a:n*24.79,u:'L',s:`n<sub>CaCO₃</sub> = ${BX.n(n)} mol = n<sub>CO₂</sub> ⇒ V = <b>${BX.n(n*24.79)} L</b>.`}}]],
+ nc:[['Trung hoà 200 mL dung dịch HCl 1M cần bao nhiêu mL dung dịch NaOH 2M?','n<sub>HCl</sub> = 0,2 mol = n<sub>NaOH</sub> ⇒ V = 0,2 : 2 = 0,1 L = <b>100 mL</b>.'],
+ ['Cần bao nhiêu kg phân urea CO(NH₂)₂ để cung cấp 14 kg nitrogen?','Trong 60 kg urea có 28 kg N ⇒ cần 14·60/28 = <b>30 kg</b>.'],
+ ['Oxide của kim loại hoá trị II chứa 20% oxygen về khối lượng. Tìm kim loại.','MO: 16/M<sub>MO</sub> = 20% ⇒ M<sub>MO</sub> = 80 ⇒ M = 64: <b>Cu (CuO)</b>.'],
+ ['Cho 5,6 g CaO vào nước dư: CaO + H₂O → Ca(OH)₂. Tính khối lượng Ca(OH)₂.','n = 0,1 mol ⇒ m = 0,1·74 = <b>7,4 g</b>.'],
+ ['Dung dịch A có pH = 3, dung dịch B có pH = 12. Trộn hai dung dịch, dùng quỳ tím để biết dư chất nào như thế nào?','Quỳ hoá <b>đỏ</b>: acid dư; hoá <b>xanh</b>: base dư; <b>không đổi màu</b>: trung hoà vừa đủ (pH = 7).']]},
+/* ===== KHTN 8: LÝ ===== */
+'khtn8-apsuat':{g:[
+ ['Khối lượng riêng: D = m/V',()=>{const [n,D]=BX.pk([['nhôm',2700],['sắt',7800],['nước',1000],['dầu ăn',800],['gỗ',600],['đồng',8900]]),V=BX.pk([.001,.002,.005,.01,.02,.5]);return{q:`Một khối ${n} có thể tích ${BX.n(V)} m³ và khối lượng ${BX.n(D*V)} kg. Tính khối lượng riêng (kg/m³).`,a:D,u:'kg/m³',s:`D = m/V = ${BX.n(D*V)} : ${BX.n(V)} = <b>${BX.n(D)} kg/m³</b>.`}}],
+ ['Tính khối lượng: m = D × V',()=>{const [n,D]=BX.pk([['nước',1000],['xăng',700],['sắt',7800],['nhôm',2700]]),L=BX.pk([2,5,10,20,50]);return{q:`Tính khối lượng của ${L} lít ${n} (D = ${D} kg/m³; 1 lít = 0,001 m³).`,a:D*L/1000,u:'kg',s:`V = ${L}·0,001 = ${BX.n(L/1000)} m³; m = D·V = ${D}·${BX.n(L/1000)} = <b>${BX.n(D*L/1000)} kg</b>.`}}],
+ ['Áp suất: p = F/S',()=>{const F=BX.pk([100,200,500,600,1000,1200,5000]),S=BX.pk([.01,.02,.05,.1,.2,.5]);return{q:`Áp lực ${F} N tác dụng lên diện tích ${BX.n(S)} m². Tính áp suất (Pa).`,a:F/S,u:'Pa',s:`p = F/S = ${F} : ${BX.n(S)} = <b>${BX.n(F/S)} Pa</b>.`}}],
+ ['Áp suất của người đứng',()=>{const m=BX.pk([30,40,45,50,60]),S=BX.pk([200,250,300,400]);return{q:`Bạn nặng ${m} kg đứng hai chân, tổng diện tích tiếp xúc ${S} cm². Tính áp suất lên mặt sàn (Pa).`,a:10*m/(S/10000),u:'Pa',s:`F = P = 10·${m} = ${10*m} N; S = ${S} cm² = ${BX.n(S/10000)} m²; p = ${10*m} : ${BX.n(S/10000)} = <b>${BX.n(10*m/(S/10000))} Pa</b>.`}}],
+ ['Áp suất chất lỏng: p = d × h',()=>{const h=BX.pk([.5,1,2,3,5,10,20]);return{q:`Tính áp suất của nước ở độ sâu ${BX.n(h)} m (d = 10 000 N/m³).`,a:10000*h,u:'Pa',s:`p = d·h = 10 000·${BX.n(h)} = <b>${BX.n(10000*h)} Pa</b>.`}}],
+ ['Lực đẩy Archimedes: F<sub>A</sub> = d × V',()=>{const V=BX.pk([50,100,200,250,500]),[l,d]=BX.pk([['nước',10000],['dầu',8000]]);return{q:`Một vật có thể tích ${V} cm³ chìm hoàn toàn trong ${l} (d = ${d} N/m³). Tính lực đẩy Archimedes (N).`,a:d*V/1e6,u:'N',s:`V = ${V} cm³ = ${BX.n(V/1e6)} m³; F<sub>A</sub> = ${d}·${BX.n(V/1e6)} = <b>${BX.n(d*V/1e6)} N</b>.`}}]],
+ nc:[['Vật nặng 0,5 kg, thể tích 200 cm³ thả vào nước. Vật nổi hay chìm? Tính lực đẩy Archimedes khi vật chìm hẳn.','D = 0,5 : 0,0002 = 2500 kg/m³ > 1000 ⇒ <b>chìm</b>. F<sub>A</sub> = 10 000·0,0002 = <b>2 N</b> (< P = 5 N).'],
+ ['Khối gỗ có D = 600 kg/m³ nổi trên nước. Phần chìm chiếm bao nhiêu phần trăm thể tích?','Khi nổi: F<sub>A</sub> = P ⇒ d<sub>nước</sub>·V<sub>chìm</sub> = d<sub>gỗ</sub>·V ⇒ V<sub>chìm</sub>/V = 600/1000 = <b>60%</b>.'],
+ ['Tàu ngầm ở độ sâu 150 m trong nước biển (d = 10 300 N/m³). Tính áp suất nước biển lên vỏ tàu.','p = 10 300·150 = <b>1 545 000 Pa</b>.'],
+ ['Treo vật vào lực kế: ngoài không khí chỉ 5 N, nhúng chìm trong nước chỉ 3 N. Tính thể tích vật.','F<sub>A</sub> = 5 − 3 = 2 N ⇒ V = 2 : 10 000 = 0,0002 m³ = <b>200 cm³</b>.'],
+ ['Cột thuỷ ngân cao 76 cm, d<sub>Hg</sub> = 136 000 N/m³. Tính áp suất khí quyển.','p = 136 000·0,76 = <b>103 360 Pa</b>.'],
+ ['Máy nén thuỷ lực có pít-tông nhỏ 2 cm², pít-tông lớn 200 cm². Tác dụng 100 N lên pít-tông nhỏ thì nâng được vật bao nhiêu N?','F/f = S/s = 100 ⇒ F = <b>10 000 N</b> (áp suất truyền nguyên vẹn).']]},
+'khtn8-moment':{g:[
+ ['Moment lực: M = F × d',()=>{const F=BX.ri(5,100),d=BX.pk([.1,.2,.25,.3,.5,1,1.5]);return{q:`Lực ${F} N có cánh tay đòn ${BX.n(d)} m. Tính moment lực (N·m).`,a:F*d,u:'N·m',s:`M = F·d = ${F}·${BX.n(d)} = <b>${BX.n(F*d)} N·m</b>.`}}],
+ ['Đòn bẩy: tìm lực',()=>{const F1=BX.ri(2,20)*10,d1=BX.pk([.2,.3,.4,.5]),k=BX.pk([2,3,4,5]),d2=d1*k;return{q:`Đòn bẩy cân bằng: vật nặng ${F1} N cách điểm tựa ${BX.n(d1)} m, tay đặt cách điểm tựa ${BX.n(d2)} m. Cần lực bao nhiêu N?`,a:F1/k,u:'N',s:`F₁·d₁ = F₂·d₂ ⇒ F₂ = ${F1}·${BX.n(d1)}/${BX.n(d2)} = <b>${BX.n(F1/k)} N</b>.`}}],
+ ['Đòn bẩy: tìm cánh tay đòn',()=>{const F1=BX.ri(2,10)*50,F2=BX.pk([50,100,125,200]),d1=BX.pk([.1,.2,.4,.5]);return{q:`F₁ = ${F1} N, d₁ = ${BX.n(d1)} m, F₂ = ${F2} N. Tính d₂ để đòn bẩy cân bằng (m).`,a:F1*d1/F2,u:'m',s:`d₂ = F₁·d₁/F₂ = ${F1}·${BX.n(d1)}/${F2} = <b>${BX.n(F1*d1/F2)} m</b>.`}}],
+ ['Bập bênh cân bằng',()=>{const m1=BX.pk([20,24,30,36,40]),m2=BX.pk([30,40,45,48,60]),d1=BX.pk([1,1.2,1.5,2]);return{q:`Bé nặng ${m1} kg ngồi cách trục ${BX.n(d1)} m. Bố nặng ${m2} kg phải ngồi cách trục bao nhiêu m để bập bênh cân bằng?`,a:m1*d1/m2,u:'m',s:`10·${m1}·${BX.n(d1)} = 10·${m2}·d₂ ⇒ d₂ = <b>${BX.n(m1*d1/m2)} m</b>.`}}]],
+ nc:[['Xà beng dài 1,2 m, điểm tựa cách đầu đặt vật 0,2 m. Muốn bẩy vật nặng 1000 N phải đặt lực bao nhiêu ở đầu kia?','d₂ = 1,2 − 0,2 = 1 m ⇒ F = 1000·0,2/1 = <b>200 N</b>.'],
+ ['Dùng cờ lê dài 0,25 m vặn ốc cần moment 50 N·m. Lực tay tối thiểu?','F = M/d = 50 : 0,25 = <b>200 N</b>.'],
+ ['Thanh nhẹ AB dài 1 m, treo vật 30 N ở A và 20 N ở B. Điểm tựa O cách A bao nhiêu để thanh cân bằng?','30·x = 20·(1 − x) ⇒ 50x = 20 ⇒ <b>x = 0,4 m</b>.'],
+ ['Vì sao tay nắm cửa đặt xa bản lề?','Cánh tay đòn lớn ⇒ cùng một moment cần <b>lực nhỏ hơn</b> (M = F·d).']]},
+'khtn8-dien':{g:[
+ ['Đổi đơn vị cường độ dòng điện',()=>{const v=BX.pk([.05,.12,.25,.5,1.5,2,.035]),dir=BX.ri(0,1);return dir?{q:`Đổi ${BX.n(v)} A ra mA.`,a:v*1000,u:'mA',s:`1 A = 1000 mA ⇒ ${BX.n(v)} A = <b>${BX.n(v*1000)} mA</b>.`}:{q:`Đổi ${BX.n(v*1000)} mA ra A.`,a:v,u:'A',s:`${BX.n(v*1000)} : 1000 = <b>${BX.n(v)} A</b>.`}}],
+ ['Đổi đơn vị hiệu điện thế',()=>{const v=BX.pk([.22,1.5,2.5,35,110,.5]);return{q:`Đổi ${BX.n(v)} kV ra V.`,a:v*1000,u:'V',s:`1 kV = 1000 V ⇒ <b>${BX.n(v*1000)} V</b>.`}}],
+ ['Pin mắc nối tiếp',()=>{const n=BX.ri(2,6),u=BX.pk([1.5,1.5,3,9]);return{q:`Mắc nối tiếp ${n} pin, mỗi pin ${BX.n(u)} V. Hiệu điện thế của bộ pin là bao nhiêu V?`,a:n*u,u:'V',s:`U = ${n}·${BX.n(u)} = <b>${BX.n(n*u)} V</b>.`}}],
+ ['Mạch nối tiếp: hiệu điện thế',()=>{const u1=BX.pk([1.5,2,2.5,3,4.5]),u2=BX.pk([1,1.5,3,4.5,6]);return{q:`Hai đèn mắc nối tiếp, U₁ = ${BX.n(u1)} V, U₂ = ${BX.n(u2)} V. Hiệu điện thế hai đầu đoạn mạch?`,a:u1+u2,u:'V',s:`Mạch nối tiếp: U = U₁ + U₂ = <b>${BX.n(u1+u2)} V</b>.`}}],
+ ['Mạch song song: cường độ dòng điện',()=>{const i1=BX.pk([.2,.3,.5,.6]),i2=BX.pk([.1,.2,.4,.5]);return{q:`Hai đèn mắc song song: I₁ = ${BX.n(i1)} A, I₂ = ${BX.n(i2)} A. Ampe kế ở mạch chính chỉ bao nhiêu A?`,a:i1+i2,u:'A',s:`Mạch song song: I = I₁ + I₂ = <b>${BX.n(i1+i2)} A</b>.`}}]],
+ nc:[['Ba vật A, B, C nhiễm điện. A hút B, B đẩy C, C nhiễm điện âm. A nhiễm điện gì?','B đẩy C ⇒ B âm; A hút B ⇒ A <b>dương</b>.'],
+ ['Bóng đèn ghi 6 V. Dùng 2 pin 1,5 V mắc nối tiếp thì đèn sáng thế nào?','U = 3 V < 6 V ⇒ đèn <b>sáng yếu hơn bình thường</b>.'],
+ ['Ampe kế có giới hạn đo 0,6 A, mỗi vạch chia 0,02 A. Kim chỉ vạch 17. Số chỉ là bao nhiêu?','17·0,02 = <b>0,34 A</b>.'],
+ ['Vì sao không được chạm vào dây điện bị hở dù đứng trên đất ẩm?','Cơ thể thành vật dẫn nối dây điện với đất, dòng điện chạy qua người gây <b>điện giật</b> (tác dụng sinh lí).']]},
+'khtn8-nhiet':{g:[
+ ['Đổi đơn vị năng lượng',()=>{const v=BX.pk([1.5,2,12,0.25,250,4.2]);return{q:`Đổi ${BX.n(v)} kJ ra J.`,a:v*1000,u:'J',s:`1 kJ = 1000 J ⇒ <b>${BX.n(v*1000)} J</b>.`}}],
+ ['Đọc joulemeter',()=>{const a=BX.ri(100,900),b=a+BX.ri(5,60)*100;return{q:`Joulemeter chỉ ${a} J trước khi đun và ${BX.n(b)} J sau khi đun. Năng lượng đã cung cấp là bao nhiêu J?`,a:b-a,u:'J',s:`${BX.n(b)} − ${a} = <b>${BX.n(b-a)} J</b>.`}}],
+ ['Sự nở vì nhiệt của thanh thép',()=>{const L=BX.pk([10,12,20,25,50]),t=BX.pk([20,30,40,50]);return{q:`Mỗi mét thép dài thêm 0,012 mm khi tăng 1 °C. Thanh ray dài ${L} m nóng thêm ${t} °C thì dài thêm bao nhiêu mm?`,a:.012*L*t,u:'mm',s:`ΔL = 0,012·${L}·${t} = <b>${BX.n(.012*L*t)} mm</b>.`}}],
+ ['Nhiệt lượng: Q = m·c·Δt (nâng cao)',()=>{const m=BX.pk([.5,1,1.5,2]),t1=BX.pk([20,25,30]),t2=100;return{q:`Tính năng lượng nhiệt cần đun ${BX.n(m)} kg nước từ ${t1} °C đến ${t2} °C (c = 4200 J/kg·K).`,a:m*4200*(t2-t1),u:'J',s:`Q = m·c·Δt = ${BX.n(m)}·4200·(${t2} − ${t1}) = <b>${BX.n(m*4200*(t2-t1))} J</b>.`}}]],
+ nc:[['Vì sao giữa các thanh ray có khe hở?','Trời nóng thanh ray <b>nở dài</b>; khe hở tránh ray bị cong vênh.'],
+ ['Đun 2 kg nước từ 20 °C đến 100 °C (c = 4200 J/kg·K). Tính Q.','Q = 2·4200·80 = <b>672 000 J</b> = 672 kJ.'],
+ ['Áo bông giữ ấm thế nào?','Giữa các sợi bông có nhiều <b>không khí</b> – chất dẫn nhiệt kém, giảm truyền nhiệt từ cơ thể ra ngoài.'],
+ ['Vì sao về mùa hè nên mặc áo màu sáng?','Màu sáng <b>hấp thụ ít bức xạ nhiệt</b> của Mặt Trời hơn màu tối.']]},
+/* ===== TOÁN 5 ===== */
+'lop5-on-tap':{g:[
+ ['Cộng phân số',()=>{const b=BX.ri(2,9),d=BX.ri(2,9),a=BX.ri(1,b),c=BX.ri(1,d);return{q:`Tính ${a}/${b} + ${c}/${d} (viết dạng phân số tối giản).`,a:a/b+c/d,s:`Quy đồng mẫu ${b*d}: ${a*d}/${b*d} + ${c*b}/${b*d} = ${a*d+c*b}/${b*d} = <b>${BX.fr(a*d+c*b,b*d)}</b>.`}}],
+ ['Trừ phân số',()=>{const b=BX.ri(2,9),d=BX.ri(2,9),a=BX.ri(b,2*b),c=BX.ri(1,d-1)||1;return{q:`Tính ${a}/${b} − ${c}/${d}.`,a:a/b-c/d,s:`= ${a*d}/${b*d} − ${c*b}/${b*d} = <b>${BX.fr(a*d-c*b,b*d)}</b>.`}}],
+ ['Nhân, chia phân số',()=>{const a=BX.ri(1,8),b=BX.ri(2,9),c=BX.ri(1,8),d=BX.ri(2,9),op=BX.ri(0,1);return op?{q:`Tính ${a}/${b} × ${c}/${d}.`,a:a*c/(b*d),s:`= ${a*c}/${b*d} = <b>${BX.fr(a*c,b*d)}</b>.`}:{q:`Tính ${a}/${b} : ${c}/${d}.`,a:a*d/(b*c),s:`Nhân với phân số đảo ngược: ${a}/${b} × ${d}/${c} = <b>${BX.fr(a*d,b*c)}</b>.`}}],
+ ['Hỗn số',()=>{const n=BX.ri(1,5),b=BX.ri(2,9),a=BX.ri(1,b-1);return{q:`Viết hỗn số ${n} ${a}/${b} thành phân số.`,a:n+a/b,s:`= (${n}×${b} + ${a})/${b} = <b>${n*b+a}/${b}</b>.`}}],
+ ['Tìm phân số của một số',()=>{const b=BX.ri(2,8),a=BX.ri(1,b-1),k=BX.ri(2,12);return{q:`Tìm ${a}/${b} của ${b*k}.`,a:a*k,s:`${b*k} × ${a}/${b} = <b>${a*k}</b>.`}}]],
+ nc:[['Tính nhanh 1/2 + 1/4 + 1/8 + 1/16.','= 1 − 1/16 = <b>15/16</b>.'],['Một lớp có 35 học sinh, 2/5 là nữ. Số học sinh nam?','Nữ: 35 × 2/5 = 14 ⇒ nam = <b>21</b>.'],['Tính 1/(1×2) + 1/(2×3) + 1/(3×4) + 1/(4×5).','= 1 − 1/2 + 1/2 − 1/3 + … − 1/5 = <b>4/5</b>.']]},
+'lop5-so-thap-phan':{g:[
+ ['Phân số thập phân → số thập phân',()=>{const a=BX.ri(1,999),m=BX.pk([10,100,1000]);return{q:`Viết ${a}/${m} dưới dạng số thập phân.`,a:a/m,s:`= <b>${BX.n(a/m)}</b>.`}}],
+ ['Đổi đơn vị độ dài',()=>{const v=BX.ri(105,995);return{q:`${v} cm = ? m (viết số thập phân).`,a:v/100,u:'m',s:`100 cm = 1 m ⇒ ${v} cm = <b>${BX.n(v/100)} m</b>.`}}],
+ ['Đổi đơn vị khối lượng',()=>{const v=BX.ri(1050,9950);return{q:`${BX.n(v)} g = ? kg.`,a:v/1000,u:'kg',s:`1000 g = 1 kg ⇒ <b>${BX.n(v/1000)} kg</b>.`}}],
+ ['Làm tròn số thập phân',()=>{const v=BX.ri(1000,99999)/1000;return{q:`Làm tròn ${BX.n(v)} đến hàng phần mười.`,a:Math.round(v*10)/10,s:`Xét chữ số hàng phần trăm: ${String(Math.floor(v*100)%10)} ${Math.floor(v*100)%10>=5?'≥ 5 nên làm tròn lên':'< 5 nên giữ nguyên'}: <b>${BX.n(Math.round(v*10)/10)}</b>.`}}]],
+ nc:[['Tìm số thập phân x có một chữ số ở phần thập phân sao cho 2,3 < x < 2,5.','<b>x = 2,4</b>.'],['Viết các số 3,05; 3,5; 3,005; 3,055 theo thứ tự từ bé đến lớn.','<b>3,005 < 3,05 < 3,055 < 3,5</b>.']]},
+'lop5-phep-tinh':{g:[
+ ['Cộng, trừ số thập phân',()=>{const a=BX.ri(100,9999)/100,b=BX.ri(100,5000)/100,op=BX.ri(0,1);return op?{q:`Tính ${BX.n(a)} + ${BX.n(b)}.`,a:a+b,s:`Đặt thẳng dấu phẩy rồi cộng: <b>${BX.n(a+b)}</b>.`}:{q:`Tính ${BX.n(Math.max(a,b))} − ${BX.n(Math.min(a,b))}.`,a:Math.abs(a-b),s:`Đặt thẳng dấu phẩy rồi trừ: <b>${BX.n(Math.abs(a-b))}</b>.`}}],
+ ['Nhân số thập phân',()=>{const a=BX.ri(11,99)/10,b=BX.ri(2,25)/10;return{q:`Tính ${BX.n(a)} × ${BX.n(b)}.`,a:a*b,s:`${Math.round(a*10)} × ${Math.round(b*10)} = ${Math.round(a*10)*Math.round(b*10)}, đếm 2 chữ số ở phần thập phân: <b>${BX.n(a*b)}</b>.`}}],
+ ['Chia số thập phân',()=>{const b=BX.pk([.2,.4,.5,1.2,2.5,0.25]),q=BX.ri(2,40);return{q:`Tính ${BX.n(q*b)} : ${BX.n(b)}.`,a:q,s:`Dời dấu phẩy ở cả số bị chia và số chia cho số chia thành số tự nhiên rồi chia: <b>${q}</b>.`}}],
+ ['Nhân, chia với 10, 100, 0,1',()=>{const a=BX.ri(101,9999)/100,[o,k]=BX.pk([['×',10],['×',100],[':',10],[':',100],['×',0.1],['×',0.01]]);const r=o==='×'?a*k:a/k;return{q:`Tính ${BX.n(a)} ${o} ${BX.n(k)}.`,a:r,s:`${o==='×'&&k>=10||o===':'&&k<1?'Dời dấu phẩy sang phải':'Dời dấu phẩy sang trái'}: <b>${BX.n(r)}</b>.`}}]],
+ nc:[['Tính nhanh 4,25 × 3,7 + 4,25 × 6,3.','= 4,25 × (3,7 + 6,3) = 4,25 × 10 = <b>42,5</b>.'],['Tính nhanh 0,25 × 7,9 × 40.','= (0,25 × 40) × 7,9 = 10 × 7,9 = <b>79</b>.'],['Tìm x: x × 2,5 = 12,5 − 2,5.','x × 2,5 = 10 ⇒ <b>x = 4</b>.']]},
+'lop5-hinh-phang':{g:[
+ ['Diện tích tam giác',()=>{const a=BX.ri(3,20),h=BX.ri(2,15);return{q:`Tam giác có đáy ${a} cm, chiều cao ${h} cm. Tính diện tích (cm²).`,a:a*h/2,u:'cm²',s:`S = a × h : 2 = ${a} × ${h} : 2 = <b>${BX.n(a*h/2)} cm²</b>.`}}],
+ ['Diện tích hình thang',()=>{const a=BX.ri(5,20),b=BX.ri(2,a-1),h=BX.ri(2,12);return{q:`Hình thang có hai đáy ${a} cm và ${b} cm, chiều cao ${h} cm. Tính diện tích (cm²).`,a:(a+b)*h/2,u:'cm²',s:`S = (a + b) × h : 2 = ${a+b} × ${h} : 2 = <b>${BX.n((a+b)*h/2)} cm²</b>.`}}],
+ ['Chu vi hình tròn',()=>{const r=BX.ri(1,15);return{q:`Hình tròn có bán kính ${r} cm. Tính chu vi (lấy π = 3,14).`,a:r*2*3.14,u:'cm',s:`C = r × 2 × 3,14 = ${r} × 2 × 3,14 = <b>${BX.n(r*2*3.14)} cm</b>.`}}],
+ ['Diện tích hình tròn',()=>{const r=BX.ri(1,12);return{q:`Hình tròn có bán kính ${r} cm. Tính diện tích (π = 3,14).`,a:r*r*3.14,u:'cm²',s:`S = r × r × 3,14 = ${r*r} × 3,14 = <b>${BX.n(r*r*3.14)} cm²</b>.`}}]],
+ nc:[['Bánh xe có đường kính 0,6 m lăn 100 vòng thì đi được bao nhiêu mét?','Chu vi = 0,6 × 3,14 = 1,884 m ⇒ 100 vòng = <b>188,4 m</b>.'],['Hình thang có diện tích 60 cm², hai đáy 7 cm và 13 cm. Tính chiều cao.','h = 60 × 2 : (7 + 13) = <b>6 cm</b>.'],['Bán kính hình tròn tăng gấp 2 thì diện tích tăng gấp mấy lần?','S = r × r × 3,14 ⇒ tăng <b>4 lần</b>.']]},
+'lop5-phan-tram':{g:[
+ ['Tỉ số phần trăm của hai số',()=>{const b=BX.pk([20,25,40,50,80,200]),a=BX.ri(1,b);return{q:`Tìm tỉ số phần trăm của ${a} và ${b}.`,a:a/b*100,u:'%',s:`${a} : ${b} = ${BX.n(a/b)} = <b>${BX.n(a/b*100)}%</b>.`}}],
+ ['Tìm a% của một số',()=>{const p=BX.pk([5,10,15,20,25,30,40,60,75]),b=BX.ri(2,40)*20;return{q:`Tìm ${p}% của ${b}.`,a:b*p/100,s:`${b} × ${p} : 100 = <b>${BX.n(b*p/100)}</b>.`}}],
+ ['Tìm một số khi biết a% của nó',()=>{const p=BX.pk([10,20,25,40,50]),x=BX.ri(2,30)*20;return{q:`${p}% của một số là ${x*p/100}. Tìm số đó.`,a:x,s:`${x*p/100} × 100 : ${p} = <b>${x}</b>.`}}],
+ ['Giảm giá',()=>{const g=BX.pk([100,150,200,250,400])*1000,p=BX.pk([10,20,25,30]);return{q:`Áo giá ${BX.n(g)} đồng, giảm ${p}%. Giá sau khi giảm là bao nhiêu đồng?`,a:g*(100-p)/100,u:'đồng',s:`Giảm ${BX.n(g*p/100)} đồng ⇒ còn <b>${BX.n(g*(100-p)/100)} đồng</b>.`}}]],
+ nc:[['Gửi tiết kiệm 10 000 000 đồng, lãi 6% một năm. Sau 1 năm có cả gốc lẫn lãi bao nhiêu?','Lãi 600 000 ⇒ <b>10 600 000 đồng</b>.'],['Giá tăng 10% rồi giảm 10%. Giá cuối so với ban đầu thế nào?','× 1,1 × 0,9 = 0,99 ⇒ <b>giảm 1%</b>.'],['Lớp có 40 bạn, 45% là nam. Số bạn nữ?','Nam 18 ⇒ nữ <b>22</b>.']]},
+'lop5-the-tich':{g:[
+ ['Đổi dm³ ↔ cm³',()=>{const v=BX.ri(2,95)/10;return{q:`${BX.n(v)} dm³ = ? cm³.`,a:v*1000,u:'cm³',s:`1 dm³ = 1000 cm³ ⇒ <b>${BX.n(v*1000)} cm³</b>.`}}],
+ ['Đổi m³ ↔ dm³',()=>{const v=BX.ri(105,9500);return{q:`${BX.n(v)} dm³ = ? m³.`,a:v/1000,u:'m³',s:`1000 dm³ = 1 m³ ⇒ <b>${BX.n(v/1000)} m³</b>.`}}],
+ ['Lít và dm³',()=>{const v=BX.ri(2,60)/2;return{q:`Bể chứa ${BX.n(v)} dm³ nước. Bể chứa bao nhiêu lít?`,a:v,u:'lít',s:`1 dm³ = 1 lít ⇒ <b>${BX.n(v)} lít</b>.`}}]],
+ nc:[['Một hình lập phương cạnh 1 m được xếp từ các khối cạnh 1 dm. Cần bao nhiêu khối?','10 × 10 × 10 = <b>1000 khối</b>.']]},
+'lop5-hinh-khoi':{g:[
+ ['Thể tích hình hộp chữ nhật',()=>{const a=BX.ri(2,12),b=BX.ri(2,10),c=BX.ri(2,9);return{q:`Hình hộp chữ nhật dài ${a} cm, rộng ${b} cm, cao ${c} cm. Tính thể tích (cm³).`,a:a*b*c,u:'cm³',s:`V = a × b × c = <b>${a*b*c} cm³</b>.`}}],
+ ['Thể tích hình lập phương',()=>{const a=BX.ri(2,12);return{q:`Hình lập phương cạnh ${a} cm. Tính thể tích (cm³).`,a:a**3,u:'cm³',s:`V = a × a × a = <b>${a**3} cm³</b>.`}}],
+ ['Diện tích xung quanh hình hộp chữ nhật',()=>{const a=BX.ri(3,12),b=BX.ri(2,a),c=BX.ri(2,9);return{q:`Hình hộp chữ nhật dài ${a} cm, rộng ${b} cm, cao ${c} cm. Tính diện tích xung quanh (cm²).`,a:(a+b)*2*c,u:'cm²',s:`S<sub>xq</sub> = (a + b) × 2 × c = ${(a+b)*2} × ${c} = <b>${(a+b)*2*c} cm²</b>.`}}],
+ ['Diện tích toàn phần hình lập phương',()=>{const a=BX.ri(2,12);return{q:`Hình lập phương cạnh ${a} cm. Tính diện tích toàn phần (cm²).`,a:6*a*a,u:'cm²',s:`S<sub>tp</sub> = a × a × 6 = <b>${6*a*a} cm²</b>.`}}]],
+ nc:[['Bể nước hình hộp dài 2 m, rộng 1,5 m, cao 1 m. Bể chứa được bao nhiêu lít nước?','V = 3 m³ = 3000 dm³ = <b>3000 lít</b>.'],['Cạnh hình lập phương tăng gấp 2 thì thể tích tăng mấy lần?','2 × 2 × 2 = <b>8 lần</b>.'],['Thả viên đá vào bể (dài 50 cm, rộng 40 cm), nước dâng thêm 2 cm. Thể tích viên đá?','50 × 40 × 2 = <b>4000 cm³</b>.']]},
+'lop5-van-toc':{g:[
+ ['Tính vận tốc: v = s : t',()=>{const v=BX.ri(4,60),t=BX.pk([1,1.5,2,2.5,3,4]);return{q:`Một xe đi ${BX.n(v*t)} km trong ${BX.n(t)} giờ. Tính vận tốc (km/giờ).`,a:v,u:'km/giờ',s:`v = s : t = ${BX.n(v*t)} : ${BX.n(t)} = <b>${v} km/giờ</b>.`}}],
+ ['Tính quãng đường: s = v × t',()=>{const v=BX.ri(4,60),t=BX.pk([.5,1.5,2,2.25,3]);return{q:`Đi với vận tốc ${v} km/giờ trong ${BX.n(t)} giờ. Tính quãng đường (km).`,a:v*t,u:'km',s:`s = v × t = <b>${BX.n(v*t)} km</b>.`}}],
+ ['Tính thời gian: t = s : v',()=>{const v=BX.pk([10,12,15,20,40,50,60]),t=BX.pk([.5,1.5,2,2.5,3]);return{q:`Quãng đường ${BX.n(v*t)} km, vận tốc ${v} km/giờ. Thời gian đi là bao nhiêu giờ?`,a:t,u:'giờ',s:`t = s : v = <b>${BX.n(t)} giờ</b> (= ${BX.n(t*60)} phút).`}}],
+ ['Đổi giờ – phút',()=>{const p=BX.pk([15,30,45,90,135,150]);return{q:`${p} phút = ? giờ (viết số thập phân).`,a:p/60,u:'giờ',s:`${p} : 60 = <b>${BX.n(p/60)} giờ</b>.`}}],
+ ['Hai xe ngược chiều gặp nhau',()=>{const v1=BX.ri(30,60),v2=BX.ri(20,50),t=BX.pk([1,1.5,2,2.5]);return{q:`Hai xe xuất phát cùng lúc từ hai đầu quãng đường ${BX.n((v1+v2)*t)} km, đi ngược chiều với vận tốc ${v1} và ${v2} km/giờ. Sau bao lâu gặp nhau (giờ)?`,a:t,u:'giờ',s:`Mỗi giờ gần nhau ${v1+v2} km ⇒ t = ${BX.n((v1+v2)*t)} : ${v1+v2} = <b>${BX.n(t)} giờ</b>.`}}]],
+ nc:[['Xe máy đi lúc 7 giờ 15 phút với vận tốc 40 km/giờ, đến nơi lúc 9 giờ 45 phút. Quãng đường dài bao nhiêu?','t = 2,5 giờ ⇒ s = <b>100 km</b>.'],['Một xe đạp đi trước 2 giờ với 12 km/giờ, xe máy đuổi theo với 36 km/giờ. Sau bao lâu đuổi kịp?','Khoảng cách 24 km, hiệu vận tốc 24 ⇒ <b>1 giờ</b>.'],['Thuyền xuôi dòng 18 km/giờ, ngược dòng 12 km/giờ. Vận tốc dòng nước?','(18 − 12) : 2 = <b>3 km/giờ</b>.']]},
+'lop5-thong-ke':{g:[
+ ['Số trung bình cộng',()=>{const L=Array.from({length:4},()=>BX.ri(20,60));const s=L.reduce((a,b)=>a+b,0);return{q:`Tìm số trung bình cộng của ${L.join('; ')}.`,a:s/4,s:`(${L.join(' + ')}) : 4 = ${s} : 4 = <b>${BX.n(s/4)}</b>.`}}],
+ ['Tỉ số khả năng xảy ra',()=>{const a=BX.ri(1,8),b=BX.ri(1,8);return{q:`Hộp có ${a} thẻ đỏ và ${b} thẻ xanh. Lấy 1 thẻ. Tỉ số khả năng lấy được thẻ xanh là?`,a:b/(a+b),s:`${b}/${a+b} = <b>${BX.fr(b,a+b)}</b>.`}}]],
+ nc:[['Trung bình cộng của 3 số là 20. Hai số là 15 và 25. Tìm số thứ ba.','Tổng 60 ⇒ số thứ ba = <b>20</b>.'],['Trung bình 4 bài kiểm tra là 8. Muốn trung bình 5 bài là 8,4 thì bài thứ năm cần bao nhiêu điểm?','5 × 8,4 − 4 × 8 = 42 − 32 = <b>10 điểm</b>.']]},
+};
+function btRender(){const r=location.hash.slice(1),B=BTL[r];if(!B||document.getElementById('bt-sec'))return;const st={ok:0,all:0},cur=[];
+ const sec=document.createElement('section');sec.className='band btl';sec.id='bt-sec';
+ sec.innerHTML=`<div class="wrap"><h2 style="margin:0 0 4px">✏️ Luyện tập</h2><p style="margin:0 0 14px">Mỗi dạng bài có thể bấm <b>Bài khác</b> để ra đề mới không giới hạn. Nhập đáp số (dùng dấu phẩy cho số thập phân, phân số viết a/b) rồi bấm <b>Kiểm tra</b>. <span id="bt-sc" style="font-weight:800"></span></p>
+ <div class="btg">${B.g.map(([t],i)=>`<div class="btc" id="btc${i}"><div class="btt">Dạng ${i+1} · ${t}</div><div class="btq"></div><div class="btr"><input inputmode="decimal" placeholder="Đáp số" aria-label="Đáp số"><span class="btu"></span><button class="btn" data-k="c">Kiểm tra</button><button class="btn ghost" data-k="s">Lời giải</button><button class="btn ghost" data-k="n">Bài khác ↻</button></div><div class="btf"></div></div>`).join('')}</div>
+ ${B.nc&&B.nc.length?`<h3 style="margin:26px 0 8px">🚀 Bài nâng cao</h3><ol class="btn-l">${B.nc.map(([q,s])=>`<li><div>${q}</div><details><summary>Xem lời giải</summary><div>${s}</div></details></li>`).join('')}</ol>`:''}</div>`;
+ const q=document.querySelector('#app section.quiz');q?q.before(sec):document.getElementById('app').appendChild(sec);
+ const sc=()=>{sec.querySelector('#bt-sc').textContent=st.all?`Đã làm đúng ${st.ok}/${st.all} lần kiểm tra.`:''};
+ const nw=i=>{const P=B.g[i][1](),c=sec.querySelector('#btc'+i);cur[i]=P;c.querySelector('.btq').innerHTML=P.q;c.querySelector('.btu').textContent=P.u||'';const inp=c.querySelector('input');inp.value='';c.querySelector('.btf').innerHTML='';c.classList.remove('ok','no')};
+ B.g.forEach((_,i)=>{nw(i);const c=sec.querySelector('#btc'+i);c.addEventListener('click',e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;const P=cur[i],f=c.querySelector('.btf');
+  if(k==='n')nw(i);else if(k==='s'){f.innerHTML='💡 '+P.s}else{const v=BX.par(c.querySelector('input').value);if(isNaN(v)){f.innerHTML='Hãy nhập một số.';return}const good=Math.abs(v-P.a)<=Math.max(.011,Math.abs(P.a)*.005);st.all++;if(good)st.ok++;c.classList.toggle('ok',good);c.classList.toggle('no',!good);f.innerHTML=good?'✅ Chính xác! '+P.s:'❌ Chưa đúng, thử lại hoặc bấm Lời giải.';sc()}});
+  c.querySelector('input').addEventListener('keydown',e=>{if(e.key==='Enter')c.querySelector('[data-k="c"]').click()})});}
+window.BTL=BTL;window.BX=BX;
+new MutationObserver(()=>btRender()).observe(document.getElementById('app'),{childList:true});
 /* ---------- shell ---------- */
 function chrome(parts){
   document.getElementById('crumb').innerHTML=parts.map(([t,h])=>`<span>›</span><a href="#${h}">${t}</a>`).join('');
