@@ -42,3 +42,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Luyện tập Tiếng Anh 5 và 8: chọn đáp án, gõ đáp án (chia động từ, quốc tịch, số thứ tự...), bài nâng cao
 - Luyện tập Tiếng Pháp 5 và 8: chia động từ tự sinh (présent, passé composé, futur, imparfait, conditionnel, subjonctif), số đếm, đại từ, bị động; gõ không dấu vẫn được chấm
 - Luyện tập Lịch sử và Địa lí 5, 8: năm sự kiện, thế kỉ, khoảng cách năm, tỉ lệ bản đồ, giờ địa phương, nhiệt độ, nhân vật, vùng biển
+- Luyện tập Ngữ văn 8 (10 bài) và Tiếng Việt 5 (8 chủ điểm): tác phẩm – tác giả, thể loại, biện pháp tu từ, từ loại, kiểu câu, liên kết câu
