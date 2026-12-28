@@ -9141,6 +9141,92 @@ const BTL={
 'tv5-thegioi':{g:[
  ['Tên phiên âm',()=>{const [r,w]=BX.pk([['Paris','Pa-ri'],['Moscow','Mát-xcơ-va'],['London','Luân Đôn'],['Tokyo','Tô-ky-ô'],['Thomas Edison','Tô-mát Ê-đi-xơn'],['Lev Tolstoy','Lép Tôn-xtôi']]);const bad=[w.toLowerCase(),w.replace(/-/g,' '),w.replace(/-(\S)/g,(m,c)=>'-'+c.toUpperCase())].filter(x=>x!==w);const o=[w,...[...new Set(bad)].slice(0,2)].sort(()=>Math.random()-.5);return{q:`Cách viết phiên âm đúng của "${r}" là?`,o,a:o.indexOf(w),s:`Đáp án: <b>${w}</b>. Viết hoa chữ cái đầu mỗi bộ phận tên; các tiếng trong một bộ phận nối bằng gạch ngang, chỉ tiếng đầu viết hoa.`}}]],
  nc:[['Nêu quy tắc viết tên người, tên địa lí nước ngoài phiên âm Hán Việt.','Viết như tên Việt Nam: hoa chữ đầu mỗi tiếng, ví dụ <b>Luân Đôn, Bắc Kinh, Mao Trạch Đông</b>.']]},
+/* ===== GDCD 8 ===== */
+'gdcd8-a':{g:[
+ ['Truyền thống dân tộc',()=>BX.mc('"{x}" thể hiện truyền thống',['Yêu nước','Hiếu học','Tôn sư trọng đạo','Đoàn kết','Hiếu thảo'],[['Thanh niên tình nguyện ra biên giới, hải đảo',0,''],['Văn Miếu khắc tên tiến sĩ trên bia đá',1,''],['Ngày 20/11 học sinh tri ân thầy cô',2,''],['"Lá lành đùm lá rách"',3,''],['Chăm sóc ông bà, cha mẹ khi ốm đau',4,''],['"Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao"',3,'']])],
+ ['Tôn trọng sự đa dạng',()=>BX.mc('"{x}" là',['Tôn trọng','Không tôn trọng'],[['Tìm hiểu trang phục, lễ hội của dân tộc khác',0,''],['Chê cười giọng nói của bạn ở vùng khác',1,''],['Tham gia ngày hội văn hoá các dân tộc',0,''],['Cho rằng chỉ văn hoá dân tộc mình là hay',1,'Kì thị văn hoá.'],['Học một bài hát của dân tộc bạn',0,'']])]],
+ nc:[['Nêu 3 việc học sinh làm để giữ gìn truyền thống dân tộc.','Học tập tốt, kính trọng thầy cô, tham gia hoạt động đền ơn đáp nghĩa, tìm hiểu lịch sử quê hương.'],['Em sẽ làm gì khi thấy bạn chế giễu trang phục của một bạn dân tộc thiểu số?','Nhẹ nhàng nhắc bạn tôn trọng sự khác biệt; giới thiệu vẻ đẹp của trang phục đó; báo thầy cô nếu cần.']]},
+'gdcd8-b':{g:[
+ ['Cần cù, sáng tạo?',()=>BX.mc('"{x}" thể hiện',['Cần cù, sáng tạo','Lười biếng, thụ động'],[['Tự làm đồ dùng học tập từ vật liệu tái chế',0,''],['Chép bài giải trên mạng',1,''],['Tìm nhiều cách giải cho một bài toán',0,''],['Làm việc qua loa cho xong',1,''],['Kiên trì luyện tập mỗi ngày',0,'']])],
+ ['Bảo vệ lẽ phải',()=>BX.mc('"{x}" là hành vi',['Bảo vệ lẽ phải','Không bảo vệ lẽ phải'],[['Lên tiếng khi thấy bạn bị bắt nạt',0,''],['Im lặng cho qua khi biết bạn gian lận thi',1,''],['Ủng hộ ý kiến đúng dù khác ý số đông',0,''],['"Gió chiều nào che chiều ấy"',1,''],['Tố giác hành vi trộm cắp cho người có trách nhiệm',0,'']])]],
+ nc:[['Phân biệt "cần cù" và "sáng tạo".','Cần cù: chăm chỉ, chịu khó, đều đặn; sáng tạo: tìm cách làm <b>mới, tốt hơn</b>. Hai phẩm chất bổ trợ nhau.'],['Khi bảo vệ lẽ phải, cần lưu ý gì để an toàn?','Chọn cách phù hợp: góp ý tế nhị, nhờ người lớn, báo cơ quan chức năng; không đối đầu nguy hiểm.']]},
+'gdcd8-c':{g:[
+ ['Bảo vệ môi trường',()=>BX.mc('"{x}"',['Bảo vệ môi trường','Gây hại môi trường'],[['Phân loại rác tại nguồn',0,''],['Đánh bắt cá bằng điện, thuốc nổ',1,''],['Tắt điện khi ra khỏi phòng',0,''],['Chặt phá rừng đầu nguồn',1,''],['Dùng túi vải thay túi ni lông',0,''],['Xả nước thải chưa xử lí ra sông',1,'']])],
+ ['Mục tiêu SMART',()=>BX.mc('Mục tiêu "{x}" thiếu yếu tố nào nhất?',['Cụ thể, đo được','Có thời hạn','Đã đầy đủ'],[['Em sẽ học giỏi hơn',0,'Chưa nói học môn gì, đạt bao nhiêu.'],['Em sẽ đạt 8 điểm Toán',1,'Chưa nói khi nào.'],['Em sẽ đọc xong 2 cuốn sách trong tháng 1',2,'']])]],
+ nc:[['Viết 1 mục tiêu ngắn hạn theo SMART.','Ví dụ: "Trong 4 tuần tới, mỗi ngày em học 10 từ tiếng Anh, cuối tháng thuộc 280 từ."'],['Kể tên 3 loại tài nguyên thiên nhiên cần bảo vệ.','Rừng, nước, đất, khoáng sản, sinh vật biển.']]},
+'gdcd8-d':{g:[
+ ['Bạo lực gia đình',()=>BX.mc('"{x}" là hình thức bạo lực',['Thể chất','Tinh thần','Kinh tế'],[['Đánh đập người thân',0,''],['Chửi mắng, xúc phạm, lăng mạ thường xuyên',1,''],['Không cho người thân đi làm, chiếm đoạt thu nhập',2,''],['Bỏ mặc, cô lập người thân',1,''],['Hành hạ, ngược đãi',0,'']])],
+ ['Kế hoạch chi tiêu',()=>{const m=BX.pk([200,300,500,400])*1000,p=BX.pk([10,20,25,30]);return{q:`Em có ${BX.n(m)} đồng tiền tiêu vặt mỗi tháng và để dành ${p}%. Mỗi tháng em để dành bao nhiêu đồng?`,a:m*p/100,u:'đồng',s:`${BX.n(m)} × ${p}% = <b>${BX.n(m*p/100)} đồng</b>.`}}],
+ ['Tiết kiệm mua đồ',()=>{const g=BX.pk([300,450,600,900,1200])*1000,w=BX.pk([20,25,30,50])*1000;const n=Math.ceil(g/w);return{q:`Em muốn mua món đồ giá ${BX.n(g)} đồng, mỗi tuần để dành ${BX.n(w)} đồng. Cần ít nhất bao nhiêu tuần?`,a:n,u:'tuần',s:`${BX.n(g)} : ${BX.n(w)} = ${BX.n(g/w)} ⇒ <b>${n} tuần</b>.`}}],
+ ['Cần hay muốn?',()=>BX.mc('"{x}" là khoản',['Cần thiết','Mong muốn (có thể hoãn)'],[['Mua vở, bút đi học',0,''],['Mua thêm đôi giày thứ ba cùng kiểu',1,''],['Tiền ăn sáng',0,''],['Mua thẻ trong trò chơi điện tử',1,''],['Đóng học phí',0,'']])]],
+ nc:[['Khi chứng kiến bạo lực gia đình, em nên làm gì?','Gọi người lớn tin cậy, gọi <b>Tổng đài 111</b> (bảo vệ trẻ em) hoặc công an <b>113</b>; không tự mình can thiệp nguy hiểm.'],['Lập kế hoạch chi tiêu gồm những bước nào?','Xác định mục tiêu → ước tính thu nhập → liệt kê khoản chi → ưu tiên khoản cần → theo dõi, điều chỉnh.']]},
+'gdcd8-e':{g:[
+ ['Phòng tai nạn',()=>BX.mc('"{x}"',['Nên làm','Không nên làm'],[['Báo công an khi phát hiện vật nghi là bom mìn',0,''],['Nghịch, tháo vật lạ nghi là vũ khí, đạn dược',1,''],['Ngắt điện, gọi 114 khi có cháy',0,''],['Đốt pháo trong ngày Tết',1,'Pháo nổ bị cấm.'],['Rửa kĩ rau quả trước khi ăn',0,''],['Đựng thuốc trừ sâu trong chai nước uống',1,'']])],
+ ['Số điện thoại khẩn cấp',()=>BX.mc('Gọi số nào khi {x}?',['113','114','115','111'],[['cần công an giúp đỡ',0,''],['có cháy, cần cứu nạn cứu hộ',1,''],['cần cấp cứu y tế',2,''],['trẻ em bị bạo lực, xâm hại',3,'']])],
+ ['Quyền và nghĩa vụ lao động',()=>BX.mc('{x}',['Quyền','Nghĩa vụ','Bị cấm'],[['Tự do lựa chọn việc làm, nghề nghiệp',0,''],['Lao động để nuôi sống bản thân, gia đình',1,''],['Sử dụng trẻ em làm công việc nặng nhọc, độc hại',2,''],['Được trả lương tương xứng',0,''],['Tuân thủ kỉ luật, nội quy lao động',1,'']])]],
+ nc:[['Người chưa thành niên có được lao động không?','Từ <b>15 đến dưới 18 tuổi</b> được làm việc phù hợp, không nặng nhọc độc hại; dưới 15 tuổi chỉ làm một số công việc nhẹ theo quy định.']]},
+/* ===== ĐẠO ĐỨC 5 ===== */
+'dd5-a':{g:[
+ ['Biết ơn',()=>BX.mc('"{x}"',['Thể hiện lòng biết ơn','Chưa thể hiện lòng biết ơn'],[['Thăm hỏi gia đình thương binh, liệt sĩ',0,''],['Dọn dẹp nghĩa trang liệt sĩ',0,''],['Vẽ bậy lên tượng đài',1,''],['Tìm hiểu về anh hùng của quê hương',0,''],['Đùa nghịch khi chào cờ',1,'']])],
+ ['Tôn trọng khác biệt',()=>BX.mc('"{x}"',['Tôn trọng','Không tôn trọng'],[['Lắng nghe ý kiến khác của bạn',0,''],['Chê bạn vì hoàn cảnh nghèo',1,''],['Chơi cùng bạn khuyết tật',0,''],['Bắt chước giọng nói vùng miền để trêu bạn',1,'']])]],
+ nc:[['Ngày 27/7 là ngày gì?','Ngày <b>Thương binh – Liệt sĩ</b>.']]},
+'dd5-b':{g:[
+ ['Vượt khó',()=>BX.mc('"{x}"',['Vượt qua khó khăn','Ngại khó'],[['Nhờ thầy cô giảng lại bài chưa hiểu',0,''],['Bỏ dở bài toán khó',1,''],['Tập bơi nhiều lần dù còn sợ nước',0,''],['Nhờ bạn làm hộ bài tập',1,'']])],
+ ['Bảo vệ cái đúng',()=>BX.mc('"{x}"',['Bảo vệ cái đúng, cái tốt','Không bảo vệ'],[['Nhắc bạn không vứt rác bừa bãi',0,''],['Cổ vũ bạn đánh nhau',1,''],['Khen ngợi việc tốt của bạn',0,''],['Biết bạn bị oan nhưng không nói',1,'']])]],
+ nc:[['Kể một tấm gương vượt khó mà em biết.','Ví dụ: thầy <b>Nguyễn Ngọc Ký</b> bị liệt hai tay, tập viết bằng chân và trở thành nhà giáo.']]},
+'dd5-c':{g:[
+ ['Môi trường sống',()=>BX.mc('"{x}"',['Bảo vệ môi trường','Gây hại'],[['Trồng cây ở sân trường',0,''],['Vứt vỏ chai xuống ao',1,''],['Tiết kiệm nước khi rửa tay',0,''],['Bẻ cành cây trong công viên',1,'']])],
+ ['Kế hoạch cá nhân',()=>{const h=BX.ri(6,8),m=BX.pk([0,15,30]),d=BX.pk([30,45,60,90]);const t=h*60+m+d;return{q:`Em bắt đầu học bài lúc ${h} giờ ${m||'đúng'}${m?' phút':''} tối và học ${d} phút. Em học xong lúc mấy giờ? (ghi số giờ, ví dụ 8,5 = 8 giờ 30)`,a:Math.round(t/60*100)/100,u:'giờ',s:`${h} giờ ${m} phút + ${d} phút = <b>${Math.floor(t/60)} giờ ${t%60} phút</b>.`}}]],
+ nc:[['Lập kế hoạch cá nhân cần có những gì?','Mục tiêu, việc cần làm, <b>thời gian</b>, người hỗ trợ, cách kiểm tra kết quả.']]},
+'dd5-d':{g:[
+ ['Phòng tránh xâm hại',()=>BX.mc('"{x}"',['Nên làm','Không nên làm'],[['Nói "Không!" và chạy đi khi bị đụng chạm khó chịu',0,''],['Giữ bí mật khi người lạ đề nghị',1,''],['Kể ngay với bố mẹ, thầy cô',0,''],['Đi theo người lạ cho kẹo',1,''],['Gọi 111 khi cần giúp đỡ',0,'']])],
+ ['Sử dụng tiền',()=>{const a=BX.pk([5,10,15,20])*1000,b=BX.pk([3,6,8,12])*1000,c=BX.pk([50,100])*1000;return{q:`Em có ${BX.n(c)} đồng, mua quyển vở ${BX.n(a)} đồng và cây bút ${BX.n(b)} đồng. Em còn lại bao nhiêu đồng?`,a:c-a-b,u:'đồng',s:`${BX.n(c)} − ${BX.n(a)} − ${BX.n(b)} = <b>${BX.n(c-a-b)} đồng</b>.`}}]],
+ nc:[['Vùng nào trên cơ thể không ai được chạm vào?','Vùng được che bởi <b>đồ bơi</b> (vùng riêng tư) và miệng; trừ khi bác sĩ khám có bố mẹ đi cùng.']]},
+/* ===== CÔNG NGHỆ 8 ===== */
+'cn8-a':{g:[
+ ['Loại nét vẽ',()=>BX.mc('{x} được vẽ bằng nét',['Liền đậm','Nét đứt mảnh','Gạch chấm mảnh','Liền mảnh'],[['Đường bao thấy',0,''],['Đường bao khuất',1,''],['Đường tâm, đường trục đối xứng',2,''],['Đường kích thước, đường gióng',3,'']])],
+ ['Vị trí hình chiếu',()=>BX.mc('{x}',['Hình chiếu đứng','Hình chiếu bằng','Hình chiếu cạnh'],[['Hướng chiếu từ trước tới',0,''],['Hướng chiếu từ trên xuống, đặt dưới hình chiếu đứng',1,''],['Hướng chiếu từ trái sang, đặt bên phải hình chiếu đứng',2,'']])],
+ ['Tỉ lệ bản vẽ',()=>{const [k,t]=BX.pk([[2,'1 : 2'],[5,'1 : 5'],[10,'1 : 10'],[100,'1 : 100']]),d=BX.ri(2,40)*5;return{q:`Bản vẽ tỉ lệ ${t}. Một kích thước trên bản vẽ là ${d} mm. Kích thước thật là bao nhiêu mm?`,a:d*k,u:'mm',s:`${d} × ${k} = <b>${BX.n(d*k)} mm</b>. Lưu ý: con số kích thước ghi trên bản vẽ luôn là kích thước thật.`}}],
+ ['Khổ giấy',()=>BX.mc('Khổ giấy {x} có kích thước?',['297 × 210 mm','420 × 297 mm','594 × 420 mm'],[['A4',0,''],['A3',1,''],['A2',2,'']])],
+ ['Hình chiếu của khối',()=>BX.mc('Hình chiếu đứng của {x} (đặt đứng) là hình gì?',['Hình chữ nhật','Tam giác cân','Hình tròn'],[['hình trụ',0,''],['hình nón',1,''],['hình cầu',2,'Mọi hình chiếu đều là hình tròn.'],['hình hộp chữ nhật',0,''],['hình chóp tứ giác đều',1,'']])]],
+ nc:[['Bản vẽ chi tiết gồm những nội dung nào?','Hình biểu diễn, <b>kích thước</b>, yêu cầu kĩ thuật, khung tên.'],['Trình tự đọc bản vẽ nhà?','Khung tên → hình biểu diễn → kích thước → các bộ phận.']]},
+'cn8-b':{g:[
+ ['Vật liệu cơ khí',()=>BX.mc('{x}',['Gang','Thép','Kim loại màu','Phi kim loại'],[['Hợp kim sắt – carbon, tỉ lệ carbon trên 2,14%, giòn',0,''],['Hợp kim sắt – carbon, tỉ lệ carbon không quá 2,14%',1,''],['Đồng, nhôm và hợp kim của chúng',2,''],['Cao su, chất dẻo',3,'']])],
+ ['Tỉ số truyền',()=>{const z1=BX.pk([20,24,30,40]),k=BX.pk([2,3,1.5,0.5]),z2=z1*k,n1=BX.pk([600,900,1200]);return{q:`Bộ truyền bánh răng: bánh dẫn có ${z1} răng quay ${n1} vòng/phút, bánh bị dẫn có ${z2} răng. Bánh bị dẫn quay bao nhiêu vòng/phút?`,a:n1*z1/z2,u:'vòng/phút',s:`n₂ = n₁ × Z₁ : Z₂ = ${n1} × ${z1} : ${z2} = <b>${BX.n(n1*z1/z2)}</b>. Tỉ số truyền i = Z₂ : Z₁ = ${BX.n(k)}.`}}],
+ ['Truyền động đai',()=>{const d1=BX.pk([10,15,20]),d2=d1*BX.pk([2,3,4]),n1=BX.pk([300,600,900]);return{q:`Truyền động đai: bánh dẫn đường kính ${d1} cm quay ${n1} vòng/phút, bánh bị dẫn đường kính ${d2} cm. Tốc độ bánh bị dẫn?`,a:n1*d1/d2,u:'vòng/phút',s:`n₂ = n₁ × D₁ : D₂ = <b>${n1*d1/d2}</b>.`}}],
+ ['Dụng cụ gia công',()=>BX.mc('Dụng cụ dùng để {x} là?',['Cưa','Dũa','Đục','Khoan','Thước cặp'],[['cắt kim loại thành từng phần',0,''],['làm nhẵn, làm phẳng bề mặt',1,''],['chặt, tạo rãnh trên kim loại',2,''],['tạo lỗ',3,''],['đo đường kính, chiều sâu lỗ chính xác',4,'']])]],
+ nc:[['Nêu ưu điểm của truyền động xích so với truyền động đai.','Tỉ số truyền chính xác hơn (không trượt), truyền lực lớn hơn.'],['Cơ cấu tay quay – con trượt biến đổi chuyển động như thế nào?','Biến chuyển động <b>quay</b> thành chuyển động <b>tịnh tiến</b> qua lại (và ngược lại).']]},
+'cn8-c':{g:[
+ ['An toàn điện',()=>BX.mc('"{x}"',['An toàn','Nguy hiểm'],[['Thả diều gần đường dây điện',1,''],['Ngắt cầu dao trước khi sửa điện',0,''],['Dùng bút thử điện kiểm tra',0,''],['Chạm tay ướt vào ổ cắm',1,''],['Trú mưa dưới trạm biến áp',1,''],['Đi giày, găng cách điện khi làm việc với điện',0,'']])],
+ ['Cứu người bị điện giật',()=>BX.mq('Bước đầu tiên khi thấy người bị điện giật là?','Ngắt nguồn điện (hoặc dùng vật cách điện tách nạn nhân)',['Kéo tay người bị nạn ra','Tạt nước vào người bị nạn'],'Không chạm trực tiếp vào người đang bị điện giật.')]],
+ nc:[['Nêu 3 nguyên nhân gây tai nạn điện.','Chạm trực tiếp vào vật mang điện; vi phạm khoảng cách an toàn lưới điện cao áp; đến gần dây điện bị đứt rơi xuống đất.']]},
+'cn8-d':{g:[
+ ['Định luật Ôm',()=>{const R=BX.pk([10,20,40,50,100]),I=BX.pk([0.1,0.2,0.5,1,2]);return{q:`Điện trở ${R} Ω có dòng điện ${BX.n(I)} A chạy qua. Hiệu điện thế hai đầu là bao nhiêu vôn?`,a:R*I,u:'V',s:`U = I × R = ${BX.n(I)} × ${R} = <b>${BX.n(R*I)} V</b>.`}}],
+ ['Công suất',()=>{const U=220,I=BX.pk([0.5,1,2,4,5]);return{q:`Một thiết bị dùng điện ${U} V, dòng điện ${BX.n(I)} A. Công suất là bao nhiêu oát?`,a:U*I,u:'W',s:`P = U × I = <b>${BX.n(U*I)} W</b>.`}}],
+ ['Tiền điện',()=>{const P=BX.pk([40,60,75,100,1000,1500]),h=BX.ri(2,8),d=30,g=2000;const kwh=P*h*d/1000;return{q:`Thiết bị ${P} W dùng ${h} giờ/ngày trong ${d} ngày. Giá điện ${BX.n(g)} đồng/kWh. Tiền điện là bao nhiêu đồng?`,a:kwh*g,u:'đồng',s:`A = ${P} × ${h} × ${d} = ${BX.n(P*h*d)} Wh = ${BX.n(kwh)} kWh ⇒ ${BX.n(kwh)} × ${BX.n(g)} = <b>${BX.n(kwh*g)} đồng</b> (giá giả định).`}}],
+ ['Mạch điện',()=>BX.mc('{x} thuộc bộ phận nào của mạch điện?',['Nguồn điện','Tải tiêu thụ','Dây dẫn','Thiết bị đóng cắt, bảo vệ','Cảm biến'],[['Pin, ắc quy',0,''],['Bóng đèn, quạt điện',1,''],['Dây đồng bọc nhựa',2,''],['Công tắc, cầu chì, aptomat',3,''],['Cảm biến ánh sáng, nhiệt độ',4,'']])],
+ ['Nối tiếp – song song',()=>{const a=BX.pk([10,20,30]),b=BX.pk([15,20,60]),nt=BX.pk([0,1]);return nt?{q:`Hai điện trở ${a} Ω và ${b} Ω mắc nối tiếp. Điện trở tương đương?`,a:a+b,u:'Ω',s:`R = R₁ + R₂ = <b>${a+b} Ω</b>.`}:{q:`Hai điện trở ${a} Ω và ${b} Ω mắc song song. Điện trở tương đương? (làm tròn 2 chữ số thập phân)`,a:Math.round(a*b/(a+b)*100)/100,u:'Ω',s:`R = R₁R₂ : (R₁ + R₂) = ${a*b} : ${a+b} ≈ <b>${BX.n(Math.round(a*b/(a+b)*100)/100)} Ω</b>.`}}]],
+ nc:[['Vì sao nên dùng đèn LED thay đèn sợi đốt?','Cùng độ sáng, LED tiêu thụ ít điện hơn nhiều, bền hơn, ít toả nhiệt.'],['Tính tiền điện tháng của bóng 9 W dùng 5 giờ/ngày (30 ngày, 2 000 đ/kWh).','9 × 5 × 30 = 1 350 Wh = 1,35 kWh ⇒ <b>2 700 đồng</b>.']]},
+'cn8-e':{g:[
+ ['Thiết kế kĩ thuật',()=>BX.mc('Bước "{x}" trong quy trình thiết kế đứng thứ mấy?',['1','2','3','4','5'],[['Xác định vấn đề, xây dựng tiêu chí',0,''],['Tìm hiểu tổng quan, đề xuất giải pháp',1,''],['Xây dựng nguyên mẫu',2,''],['Thử nghiệm, đánh giá',3,''],['Lập hồ sơ kĩ thuật',4,'']])],
+ ['Ngành nghề',()=>BX.mc('{x}',['Kĩ sư cơ khí','Kĩ sư điện','Kiến trúc sư','Kĩ thuật viên điện'],[['Thiết kế máy móc, chi tiết cơ khí',0,''],['Thiết kế hệ thống cung cấp điện',1,''],['Thiết kế nhà cửa, công trình',2,''],['Lắp đặt, sửa chữa thiết bị điện',3,'']])]],
+ nc:[['Thiết kế một hộp đựng bút: nêu 3 tiêu chí.','Đựng được ít nhất 10 bút; làm từ vật liệu tái chế; chi phí thấp, đẹp, chắc chắn.']]},
+/* ===== CÔNG NGHỆ 5 ===== */
+'cn5-a':{g:[
+ ['Nhà sáng chế',()=>BX.mc('{x} là ai?',['Ê-đi-xơn','Gra-ham Beo','Anh em Rai','Các-lơ Ben'],[['Người sáng chế bóng đèn điện',0,''],['Người sáng chế điện thoại',1,''],['Những người chế tạo máy bay đầu tiên',2,''],['Người chế tạo ô tô chạy xăng đầu tiên',3,'']])],
+ ['Sản phẩm công nghệ',()=>BX.mc('"{x}" là',['Sản phẩm công nghệ','Sản phẩm tự nhiên'],[['Quạt điện',0,''],['Cây xoài',1,''],['Ti vi',0,''],['Hòn đá',1,''],['Xe đạp',0,'']])],
+ ['Các bước thiết kế',()=>BX.mc('"{x}" là bước thứ mấy khi thiết kế sản phẩm?',['1','2','3','4'],[['Hình thành ý tưởng',0,''],['Vẽ phác thảo sản phẩm',1,''],['Làm sản phẩm mẫu',2,''],['Đánh giá, hoàn thiện',3,'']])]],
+ nc:[['Nêu 2 lợi ích và 1 tác hại khi lạm dụng công nghệ.','Lợi ích: tiện lợi, nhanh; tác hại: hại mắt, ít vận động, ô nhiễm nếu dùng sai.']]},
+'cn5-b':{g:[
+ ['Dùng điện thoại an toàn',()=>BX.mc('"{x}"',['Nên','Không nên'],[['Vừa sạc vừa chơi game lâu',1,''],['Gọi 115 khi cần cấp cứu',0,''],['Dùng điện thoại khi đang sạc ở nơi ẩm ướt',1,''],['Giữ khoảng cách mắt 30–40 cm',0,'']])],
+ ['Tủ lạnh',()=>BX.mc('{x}',['Ngăn đá','Ngăn mát'],[['Bảo quản thịt, cá lâu ngày',0,''],['Bảo quản rau, trái cây',1,''],['Làm đá viên',0,''],['Bảo quản sữa uống trong vài ngày',1,'']])],
+ ['Điện năng tủ lạnh',()=>{const k=BX.pk([0.8,1,1.2,1.5]),d=30,g=2000;return{q:`Tủ lạnh dùng ${BX.n(k)} kWh điện mỗi ngày. Giá điện ${BX.n(g)} đồng/kWh. Tiền điện ${d} ngày?`,a:k*d*g,u:'đồng',s:`${BX.n(k)} × ${d} × ${BX.n(g)} = <b>${BX.n(k*d*g)} đồng</b> (giá giả định).`}}]],
+ nc:[['Vì sao không nên mở cửa tủ lạnh quá lâu?','Hơi lạnh thoát ra, tủ phải chạy nhiều ⇒ <b>tốn điện</b>, thức ăn dễ hỏng.']]},
+'cn5-c':{g:[
+ ['Mô hình',()=>BX.mc('{x}',['Xe điện chạy bằng pin','Máy phát điện gió','Điện mặt trời'],[['Pin cung cấp điện cho động cơ làm bánh xe quay',0,''],['Cánh quạt quay nhờ gió làm quay máy phát',1,''],['Tấm pin biến ánh sáng thành điện',2,'']])],
+ ['Năng lượng sạch?',()=>BX.mc('Điện từ {x} là',['Năng lượng tái tạo','Không tái tạo'],[['gió',0,''],['mặt trời',0,''],['than đá',1,''],['dầu mỏ',1,''],['sức nước',0,'']])],
+ ['Pin mắc nối tiếp',()=>{const n=BX.ri(2,4),v=1.5;return{q:`Mắc nối tiếp ${n} viên pin, mỗi viên ${BX.n(v)} V. Hiệu điện thế tổng?`,a:n*v,u:'V',s:`${n} × ${BX.n(v)} = <b>${BX.n(n*v)} V</b>.`}}]],
+ nc:[['Vì sao nên dùng điện gió, điện mặt trời?','Nguồn <b>vô tận</b>, không thải khí gây ô nhiễm như than, dầu.']]},
 };
 function btRender(){const r=location.hash.slice(1),B=BTL[r];if(!B||document.getElementById('bt-sec'))return;const st={ok:0,all:0},cur=[];
  const sec=document.createElement('section');sec.className='band btl';sec.id='bt-sec';
