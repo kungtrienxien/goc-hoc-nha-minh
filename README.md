@@ -34,3 +34,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Toán 8: thêm khung "Kí hiệu trong công thức" cho 73 bài; cố định giao diện sáng để chữ không bị chìm khi máy bật chế độ tối
 - Luyện tập: bài tự sinh không giới hạn (tự chấm, có lời giải) và bài nâng cao cho Toán 5, Toán 8, KHTN 8 (Lý, Hoá)
 - Xáo ngẫu nhiên thứ tự đáp án trong mọi bài ôn nhanh (đổi mỗi lần mở trang)
+- Tin học 8 Chủ đề 4b (Bài 8b – 11b): chỉnh sửa ảnh với GIMP; máy biến đổi ảnh, máy lớp ảnh
