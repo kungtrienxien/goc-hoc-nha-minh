@@ -33,3 +33,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Mĩ thuật lớp 5 (kiến thức chung): yếu tố tạo hình, nguyên lí và bố cục, chất liệu và mĩ thuật truyền thống; máy pha màu, đậm nhạt, bố cục
 - Toán 8: thêm khung "Kí hiệu trong công thức" cho 73 bài; cố định giao diện sáng để chữ không bị chìm khi máy bật chế độ tối
 - Luyện tập: bài tự sinh không giới hạn (tự chấm, có lời giải) và bài nâng cao cho Toán 5, Toán 8, KHTN 8 (Lý, Hoá)
+- Xáo ngẫu nhiên thứ tự đáp án trong mọi bài ôn nhanh (đổi mỗi lần mở trang)

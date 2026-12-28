@@ -395,9 +395,11 @@ function hdt(){
   drawQuiz(Q,'quiz');
   document.getElementById('qreset').onclick=()=>{S.quiz={};drawQuiz(Q,'quiz')};
 }
+const QSALT=(Math.random()*1e9)|0;
+function qOrd(key,i,n){let h=QSALT^2166136261;for(const c of key+'#'+i)h=Math.imul(h^c.charCodeAt(0),16777619);const r=()=>{h=Math.imul(h^(h>>>15),2246822507);h=Math.imul(h^(h>>>13),3266489909);return ((h^=h>>>16)>>>0)/4294967296};const o=[...Array(n).keys()];for(let k=n-1;k>0;k--){const j=Math.floor(r()*(k+1));[o[k],o[j]]=[o[j],o[k]]}return o}
 function drawQuiz(Q,key){const A=S[key]=S[key]||{};
   const box_=document.getElementById('qs');if(!box_)return;
-  box_.innerHTML=Q.map(([ask,opts,ok,why],i)=>{const pick=A[i];return `<div class="q"><div class="ask">${/\?$/.test(ask)?ask:ask+' = ?'}</div>${opts.map((o,j)=>`<button data-q="${i}" data-o="${j}" class="${pick===undefined?'':j===ok?'right':j===pick?'wrong':''}" ${pick!==undefined?'disabled':''}>${o}</button>`).join('')}${pick!==undefined?`<div class="why">${pick===ok?'Đúng rồi! ':'Chưa đúng. '}${why}</div>`:''}</div>`}).join('');
+  box_.innerHTML=Q.map(([ask,opts,ok,why],i)=>{const pick=A[i];return `<div class="q"><div class="ask">${/\?$/.test(ask)?ask:ask+' = ?'}</div>${qOrd(key,i,opts.length).map(j=>[opts[j],j]).map(([o,j])=>`<button data-q="${i}" data-o="${j}" class="${pick===undefined?'':j===ok?'right':j===pick?'wrong':''}" ${pick!==undefined?'disabled':''}>${o}</button>`).join('')}${pick!==undefined?`<div class="why">${pick===ok?'Đúng rồi! ':'Chưa đúng. '}${why}</div>`:''}</div>`}).join('');
   const n=Object.keys(A).length,r=Object.entries(A).filter(([i,p])=>Q[i][2]===p).length;
   document.getElementById('score').textContent=n?`${r}/${Q.length}`:`0/${Q.length}`;
   box_.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{A[b.dataset.q]=+b.dataset.o;drawQuiz(Q,key)});
