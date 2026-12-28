@@ -8420,6 +8420,10 @@ const BX={ri:(a,b)=>a+Math.floor(Math.random()*(b-a+1)),pk:a=>a[Math.floor(Math.
  n(x){if(typeof x==='string')return x;let r=Math.round(x*10000)/10000;let [i,d]=String(Math.abs(r)).split('.');if(i.length>4)i=i.replace(/\B(?=(\d{3})+(?!\d))/g,' ');return (r<0?'−':'')+i+(d?','+d:'')},
  sg:x=>x<0?' − '+BX.n(-x):' + '+BX.n(x),
  mc(t,o,P){const [x,a,w]=BX.pk(P);return{q:t.replace('{x}',x),o,a,s:`Đáp án: <b>${o[a]}</b>. ${w}`}},
+ yq(B){const sh=[...B].sort(()=>Math.random()-.5),[y,e]=sh[0];let o=[y];for(const [z] of sh.slice(1))if(!o.includes(z)&&o.length<4)o.push(z);let k=1;while(o.length<4){const z=y+k*BX.pk([1,-1])*BX.ri(3,30);if(!o.includes(z)&&z>0)o.push(z);k++}o=o.sort(()=>Math.random()-.5);return{q:`${e} diễn ra năm nào?`,o:o.map(String),a:o.indexOf(y),s:`Đáp án: <b>${y}</b> – ${e}.`}},
+ cen(p){const [y,e]=p,tcn=y<0,c=Math.ceil(Math.abs(y)/100),R=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI'];return{q:`${e}${tcn?'':' – năm '+y}. Sự kiện thuộc thế kỉ thứ mấy${tcn?' TCN':''}? (ghi số)`,a:c,s:`${tcn?'Năm '+(-y)+' TCN':'Năm '+y} thuộc thế kỉ <b>${c}</b> (${R[c]}${tcn?' TCN':''}). Thế kỉ thứ n gồm các năm từ (n−1)01 đến n00.`}},
+ gap(B){const s=[...B].sort(()=>Math.random()-.5),[a,e1]=s[0],[b,e2]=s[1],[x,ex,y,ey]=a<b?[a,e1,b,e2]:[b,e2,a,e1];return{q:`Từ năm ${x} (${ex}) đến năm ${y} (${ey}) là bao nhiêu năm?`,a:y-x,u:'năm',s:`${y} − ${x} = <b>${y-x} năm</b>.`}},
+ scale(){const k=BX.pk([100000,200000,500000,1000000,6000000]),c=BX.ri(2,15);const km=c*k/100000;return{q:`Bản đồ tỉ lệ 1 : ${BX.n(k)}. Khoảng cách trên bản đồ là ${c} cm. Khoảng cách thực tế là bao nhiêu ki-lô-mét?`,a:km,u:'km',s:`${c} × ${BX.n(k)} = ${BX.n(c*k)} cm = <b>${BX.n(km)} km</b> (1 km = 100 000 cm).`}},
  mq(q,ok,wr,why){const o=[ok,...wr].sort(()=>Math.random()-.5);return{q,o,a:o.indexOf(ok),s:`Đáp án: <b>${ok}</b>. ${why}`}},
  nt:x=>String(x).toLowerCase().replace(/[’‘]/g,"'").replace(/[.!?,]/g,'').replace(/…|\.\.\./g,' ').replace(/\s+/g,' ').trim(),
  par(s){s=String(s).replace(/\s/g,'').replace(/−/g,'-').replace(/,/g,'.');if(!s)return NaN;if(s.includes('/')){const [a,b]=s.split('/');return +a/+b}return +s}};
@@ -8949,6 +8953,114 @@ const BTL={
  ['Câu bị động',()=>{const [act,pas,a]=BX.pk([['Le chat mange la souris.','La souris ___ mangée par le chat.','est'],['Les élèves écrivent les lettres.','Les lettres ___ écrites par les élèves.','sont'],['Victor Hugo a écrit ce livre.','Ce livre ___ écrit par Victor Hugo.','a été'],['On construira un pont.','Un pont ___ construit.','sera']]);return{q:`Chuyển sang bị động: ${act} → ${pas}`,t:1,a,s:`<b>${a}</b>. Bị động: être (chia theo thì của câu chủ động) + phân từ quá khứ (hoà hợp với chủ ngữ).`}}],
  ['Gérondif',()=>{const [v,g]=BX.pk([['manger','en mangeant'],['finir','en finissant'],['faire','en faisant'],['lire','en lisant'],['écouter','en écoutant'],['être','en étant'],['avoir','en ayant'],['prendre','en prenant']]);return{q:`Viết gérondif của "${v}": ___`,t:1,a:g,s:`<b>${g}</b>. en + gốc ngôi nous bỏ -ons + -ant (ngoại lệ: être → étant, avoir → ayant).`}}]],
  nc:[['Viết lại bằng gérondif: "Il écoute de la musique quand il fait ses devoirs."','Il fait ses devoirs <b>en écoutant</b> de la musique.']]},
+/* ===== LỊCH SỬ & ĐỊA LÍ ===== */
+'su5-dau':{g:[
+ ['Nhà nước đầu tiên',()=>BX.mc('{x}',['Văn Lang','Âu Lạc','Phù Nam','Champa'],[['Nhà nước do các vua Hùng đứng đầu, kinh đô Phong Châu.',0,'Văn Lang.'],['An Dương Vương xây thành Cổ Loa.',1,'Âu Lạc.'],['Cảng thị Óc Eo ở vùng Nam Bộ.',2,'Phù Nam.'],['Khu đền tháp Mỹ Sơn.',3,'Champa.'],['Truyền thuyết nỏ thần, Mị Châu – Trọng Thuỷ.',1,'Âu Lạc.'],['Trống đồng Đông Sơn, tục làm bánh chưng, bánh giầy.',0,'Văn Lang.']])],
+ ['Thế kỉ mấy?',()=>BX.cen(BX.pk([[-208,'Thục Phán lập nước Âu Lạc (khoảng năm 208 TCN)'],[192,'Champa ra đời (khoảng cuối thế kỉ II)'],[40,'Khởi nghĩa Hai Bà Trưng']]))],
+ ['Đúng hay sai?',()=>BX.mc('"{x}"',['Đúng','Sai'],[['Cư dân Văn Lang chủ yếu trồng lúa nước.',0,''],['Thành Cổ Loa có hình xoáy trôn ốc.',0,''],['Kinh đô Văn Lang là Thăng Long.',1,'Kinh đô là Phong Châu.'],['Óc Eo thuộc vương quốc Champa.',1,'Óc Eo thuộc Phù Nam.']])]],
+ nc:[['Nêu 3 phong tục của cư dân Văn Lang còn giữ đến nay.','Gói bánh chưng bánh giầy, ăn trầu, thờ cúng tổ tiên, nhuộm răng (xưa).'],['Vì sao thành Cổ Loa được xem là công trình quân sự độc đáo?','Thành nhiều vòng xoáy trôn ốc, có hào nước bao quanh, kết hợp thuỷ binh và bộ binh.']]},
+'su5-lytran':{g:[
+ ['Năm diễn ra sự kiện',()=>BX.yq([[40,'Khởi nghĩa Hai Bà Trưng'],[248,'Khởi nghĩa Bà Triệu'],[938,'Ngô Quyền chiến thắng trên sông Bạch Đằng'],[1010,'Lý Công Uẩn dời đô ra Thăng Long'],[1070,'Xây dựng Văn Miếu'],[1077,'Trận chiến trên sông Như Nguyệt'],[1258,'Kháng chiến chống quân Mông Cổ lần thứ nhất'],[1288,'Chiến thắng Bạch Đằng của Trần Hưng Đạo']])],
+ ['Ai là người?',()=>BX.mc('{x}',['Ngô Quyền','Lý Công Uẩn','Lý Thường Kiệt','Trần Hưng Đạo','Hai Bà Trưng'],[['Đánh tan quân Nam Hán năm 938.',0,''],['Viết Chiếu dời đô.',1,''],['Gắn với bài thơ "Nam quốc sơn hà".',2,''],['Viết Hịch tướng sĩ.',3,''],['Khởi nghĩa năm 40 ở Mê Linh.',4,''],['Chỉ huy trận Bạch Đằng năm 1288.',3,'']])],
+ ['Thế kỉ mấy?',()=>BX.cen(BX.pk([[938,'Chiến thắng Bạch Đằng của Ngô Quyền'],[1010,'Dời đô ra Thăng Long'],[1288,'Chiến thắng Bạch Đằng lần thứ ba'],[1077,'Trận sông Như Nguyệt'],[248,'Khởi nghĩa Bà Triệu']]))],
+ ['Bao nhiêu năm?',()=>BX.gap([[938,'Ngô Quyền thắng Bạch Đằng'],[1010,'dời đô ra Thăng Long'],[1288,'Trần Hưng Đạo thắng Bạch Đằng'],[40,'khởi nghĩa Hai Bà Trưng']])]],
+ nc:[['Vì sao Lý Công Uẩn chọn Đại La (Thăng Long) làm kinh đô?','Vùng đất ở <b>trung tâm</b>, rộng rãi bằng phẳng, cao ráo, giao thông thuận lợi, muôn vật phong phú.'],['Kể tên 3 lần kháng chiến chống Mông – Nguyên.','Năm <b>1258, 1285, 1287–1288</b>.'],['Cách đánh của Ngô Quyền và Trần Hưng Đạo trên sông Bạch Đằng giống nhau ở điểm nào?','Đều dùng <b>cọc gỗ đóng dưới lòng sông</b>, lợi dụng thuỷ triều để nhử địch vào bãi cọc.']]},
+'su5-lenguyen':{g:[
+ ['Năm diễn ra sự kiện',()=>BX.yq([[1418,'Lê Lợi dựng cờ khởi nghĩa Lam Sơn'],[1427,'Chiến thắng Chi Lăng – Xương Giang'],[1428,'Lê Lợi lên ngôi, lập triều Hậu Lê'],[1802,'Nguyễn Ánh lên ngôi, lập triều Nguyễn'],[1789,'Quang Trung đại phá quân Thanh']])],
+ ['Ai là người?',()=>BX.mc('{x}',['Lê Lợi','Nguyễn Trãi','Lê Thánh Tông','Gia Long','Quang Trung'],[['Lãnh đạo khởi nghĩa Lam Sơn.',0,''],['Viết "Bình Ngô đại cáo".',1,''],['Ban hành Bộ luật Hồng Đức.',2,''],['Vị vua đầu tiên của triều Nguyễn.',3,''],['Đại phá quân Thanh mùa xuân năm 1789.',4,'']])],
+ ['Kinh đô',()=>BX.mc('Kinh đô của {x} ở đâu?',['Thăng Long','Phú Xuân (Huế)'],[['triều Hậu Lê',0,''],['triều Nguyễn',1,''],['triều Lý',0,''],['triều Trần',0,'']])],
+ ['Bao nhiêu năm?',()=>BX.gap([[1418,'khởi nghĩa Lam Sơn bùng nổ'],[1428,'triều Hậu Lê thành lập'],[1802,'triều Nguyễn thành lập']])]],
+ nc:[['Khởi nghĩa Lam Sơn kéo dài bao nhiêu năm?','1418 → 1427: khoảng <b>10 năm</b>.'],['Nêu 2 di sản của triều Nguyễn được UNESCO công nhận.','Quần thể di tích <b>Cố đô Huế</b>; Nhã nhạc cung đình Huế (và Mộc bản triều Nguyễn, Châu bản…).']]},
+'su5-hiendai':{g:[
+ ['Ngày diễn ra sự kiện',()=>BX.mc('{x}',['3/2/1930','19/8/1945','2/9/1945','7/5/1954','30/4/1975'],[['Đảng Cộng sản Việt Nam được thành lập.',0,''],['Cách mạng tháng Tám thành công ở Hà Nội.',1,''],['Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập.',2,''],['Chiến thắng Điện Biên Phủ.',3,''],['Giải phóng miền Nam, thống nhất đất nước.',4,'']])],
+ ['Năm diễn ra sự kiện',()=>BX.yq([[1911,'Nguyễn Tất Thành ra đi tìm đường cứu nước'],[1930,'Thành lập Đảng Cộng sản Việt Nam'],[1945,'Cách mạng tháng Tám'],[1954,'Chiến thắng Điện Biên Phủ'],[1975,'Giải phóng miền Nam'],[1986,'Bắt đầu công cuộc Đổi mới']])],
+ ['Bao nhiêu năm?',()=>BX.gap([[1945,'Cách mạng tháng Tám'],[1954,'Chiến thắng Điện Biên Phủ'],[1975,'thống nhất đất nước'],[1986,'bắt đầu Đổi mới'],[1911,'Bác Hồ ra đi tìm đường cứu nước']])]],
+ nc:[['Tuyên ngôn Độc lập được đọc ở đâu?','Quảng trường <b>Ba Đình</b>, Hà Nội, ngày 2/9/1945.'],['Chiến dịch Điện Biên Phủ kéo dài bao lâu?','<b>56 ngày đêm</b> (13/3 – 7/5/1954).']]},
+'su5-vanminh':{g:[
+ ['Ai Cập hay Hy Lạp?',()=>BX.mc('{x} thuộc nền văn minh nào?',['Ai Cập cổ đại','Hy Lạp cổ đại'],[['Kim tự tháp',0,''],['Chữ tượng hình',0,''],['Ướp xác',0,''],['Sông Nin',0,''],['Thế vận hội Olympic',1,''],['Đền Pác-tê-nông',1,''],['Thần thoại về thần Dớt',1,''],['Hệ chữ cái A-pha, Bê-ta',1,'']])]],
+ nc:[['Vì sao nói "Ai Cập là tặng phẩm của sông Nin"?','Sông Nin bồi đắp <b>phù sa</b> màu mỡ, cung cấp nước, giúp nông nghiệp phát triển giữa vùng sa mạc.'],['Nêu 2 thành tựu của Hy Lạp cổ đại còn dùng ngày nay.','Thế vận hội Olympic; hệ chữ cái; định lí Pi-ta-go; kiến trúc cột đá.']]},
+'dl5-vn':{g:[
+ ['Điểm cực',()=>BX.mc('{x} là điểm cực nào trên đất liền nước ta?',['Cực Bắc','Cực Nam','Cực Tây','Cực Đông'],[['Lũng Cú',0,''],['Đất Mũi (Cà Mau)',1,''],['A Pa Chải (Điện Biên)',2,''],['Mũi Đôi (Khánh Hoà)',3,'']])],
+ ['Tỉ lệ bản đồ',()=>BX.scale()],
+ ['Địa hình',()=>BX.mc('{x}',['Đồi núi','Đồng bằng'],[['Chiếm khoảng 3/4 diện tích phần đất liền.',0,''],['Chiếm khoảng 1/4 diện tích phần đất liền.',1,''],['Nơi có đỉnh Phan-xi-păng.',0,''],['Vùng trồng lúa lớn nhất nước ta.',1,'']])],
+ ['Khí hậu',()=>BX.mc('{x}',['Miền Bắc','Miền Nam'],[['Có mùa đông lạnh.',0,'Gió mùa đông bắc.'],['Nóng quanh năm, có mùa mưa và mùa khô.',1,'']])]],
+ nc:[['Phần đất liền nước ta có hình dạng gì?','Hẹp ngang, kéo dài theo chiều Bắc – Nam, cong như <b>chữ S</b>.'],['Kể tên 3 nước có chung biên giới đất liền với Việt Nam.','<b>Trung Quốc, Lào, Cam-pu-chia</b>.']]},
+'dl5-bien':{g:[
+ ['Quần đảo, đảo',()=>BX.mc('{x}',['Hoàng Sa','Trường Sa','Phú Quốc'],[['Quần đảo thuộc thành phố Đà Nẵng.',0,''],['Quần đảo thuộc tỉnh Khánh Hoà.',1,''],['Đảo lớn nhất nước ta.',2,'']])],
+ ['Mật độ dân số',()=>{const S=BX.pk([1000,2000,5000,4000]),d=BX.ri(50,1200);return{q:`Một vùng có diện tích ${BX.n(S)} km² và ${BX.n(S*d)} người. Mật độ dân số là bao nhiêu người/km²?`,a:d,u:'người/km²',s:`${BX.n(S*d)} : ${BX.n(S)} = <b>${d} người/km²</b>.`}}],
+ ['Dân tộc',()=>BX.mc('{x}',['54','Kinh','Đồng bằng'],[['Việt Nam có bao nhiêu dân tộc?',0,''],['Dân tộc đông nhất nước ta?',1,''],['Dân cư nước ta tập trung đông ở vùng nào?',2,'Đồng bằng và ven biển.']])]],
+ nc:[['Nêu 3 vai trò của biển đối với nước ta.','Cung cấp hải sản, muối, dầu khí; du lịch biển; giao thông vận tải; điều hoà khí hậu.']]},
+'dl5-langgieng':{g:[
+ ['Thủ đô',()=>BX.mc('Thủ đô của {x} là?',['Bắc Kinh','Viêng Chăn','Phnôm Pênh'],[['Trung Quốc',0,''],['Lào',1,''],['Cam-pu-chia',2,'']])],
+ ['Công trình nổi tiếng',()=>BX.mc('{x} ở nước nào?',['Trung Quốc','Lào','Cam-pu-chia'],[['Vạn Lý Trường Thành',0,''],['Cố cung',0,''],['Thạt Luổng',1,''],['Cánh đồng Chum',1,''],['Ăng-co Vát',2,''],['Biển Hồ (Tôn-lê Sáp)',2,'']])]],
+ nc:[['Nước nào trong ba nước láng giềng không giáp biển?','<b>Lào</b>.']]},
+'dl5-thegioi':{g:[
+ ['Châu lục, đại dương',()=>BX.mc('{x}',['Châu Á','Châu Nam Cực','Thái Bình Dương','Châu Phi'],[['Châu lục rộng nhất, đông dân nhất.',0,''],['Châu lục lạnh nhất, gần như không có người ở.',1,''],['Đại dương rộng nhất.',2,''],['Có hoang mạc Xa-ha-ra rộng lớn.',3,'']])],
+ ['Đếm',()=>BX.mc('{x}',['6','4','5'],[['Thế giới có bao nhiêu châu lục (theo sách giáo khoa)?',0,'Á, Âu, Phi, Mỹ, Đại Dương, Nam Cực.'],['Thế giới có bao nhiêu đại dương (theo SGK lớp 5)?',1,'Thái Bình Dương, Đại Tây Dương, Ấn Độ Dương, Bắc Băng Dương.']])],
+ ['Bảo vệ môi trường',()=>BX.mc('"{x}" là việc làm',['Bảo vệ môi trường','Gây hại môi trường'],[['Trồng cây xanh',0,''],['Phân loại rác',0,''],['Đốt rừng làm rẫy',1,''],['Xả rác xuống sông',1,''],['Tiết kiệm điện, nước',0,'']])]],
+ nc:[['Vì sao cần chung tay xây dựng thế giới hoà bình?','Chiến tranh gây chết chóc, tàn phá; hoà bình giúp mọi người được sống, học tập, phát triển.']]},
+'lsdl8-cmts':{g:[
+ ['Năm diễn ra sự kiện',()=>BX.yq([[1640,'Cách mạng tư sản Anh bùng nổ'],[1776,'Tuyên ngôn Độc lập của Mỹ'],[1789,'Cách mạng tư sản Pháp bùng nổ (phá ngục Ba-xti)'],[1764,'Máy kéo sợi Gien-ni ra đời'],[1784,'Giêm Oát hoàn thiện máy hơi nước']])],
+ ['Ai, nước nào?',()=>BX.mc('{x}',['Anh','Pháp','Bắc Mỹ (Mỹ)'],[['Nơi diễn ra Cách mạng công nghiệp đầu tiên.',0,''],['Phá ngục Ba-xti ngày 14/7.',1,''],['13 thuộc địa đấu tranh giành độc lập.',2,''],['Ra đời "Tuyên ngôn Nhân quyền và Dân quyền".',1,''],['Ô-li-vơ Crôm-oen lãnh đạo cách mạng.',0,'']])],
+ ['Thế kỉ mấy?',()=>BX.cen(BX.pk([[1640,'Cách mạng tư sản Anh'],[1776,'Tuyên ngôn Độc lập Mỹ'],[1789,'Cách mạng Pháp'],[1814,'Xti-phen-xơn chế tạo đầu máy xe lửa']]))]],
+ nc:[['Hệ quả của Cách mạng công nghiệp?','Năng suất tăng, nhiều thành phố mới; hình thành hai giai cấp <b>tư sản</b> và <b>vô sản</b>.'],['Vì sao Cách mạng Pháp 1789 được xem là cuộc cách mạng tư sản triệt để nhất?','Lật đổ chế độ phong kiến, xử tử vua, giải quyết phần nào ruộng đất cho nông dân.']]},
+'lsdl8-dna':{g:[
+ ['Bị nước nào xâm lược?',()=>BX.mc('{x} trở thành thuộc địa của nước nào?',['Anh','Pháp','Hà Lan','Tây Ban Nha, sau đó là Mỹ'],[['In-đô-nê-xi-a',2,''],['Mi-an-ma',0,''],['Ma-lai-xi-a',0,''],['Việt Nam, Lào, Cam-pu-chia',1,''],['Phi-líp-pin',3,'']])],
+ ['Nước giữ được độc lập',()=>BX.mc('{x}',['Xiêm (Thái Lan)','In-đô-nê-xi-a','Việt Nam'],[['Nước duy nhất ở Đông Nam Á không trở thành thuộc địa.',0,'Nhờ cải cách của vua Ra-ma V và chính sách ngoại giao mềm dẻo.']])]],
+ nc:[['Vì sao Xiêm giữ được độc lập?','Cải cách theo phương Tây (Ra-ma V) và ngoại giao khéo léo, lợi dụng mâu thuẫn Anh – Pháp làm "vùng đệm".']]},
+'lsdl8-vn1618':{g:[
+ ['Năm diễn ra sự kiện',()=>BX.yq([[1527,'Mạc Đăng Dung lập nhà Mạc'],[1771,'Khởi nghĩa Tây Sơn bùng nổ'],[1785,'Chiến thắng Rạch Gầm – Xoài Mút'],[1789,'Chiến thắng Ngọc Hồi – Đống Đa']])],
+ ['Ai là người?',()=>BX.mc('{x}',['Nguyễn Huệ','Mạc Đăng Dung','Hoàng Công Chất'],[['Đánh tan quân Xiêm ở Rạch Gầm – Xoài Mút.',0,''],['Lập ra nhà Mạc.',1,''],['Lãnh đạo khởi nghĩa nông dân ở Đàng Ngoài thế kỉ XVIII.',2,''],['Lên ngôi hoàng đế, lấy niên hiệu Quang Trung.',0,'']])],
+ ['Đàng Trong – Đàng Ngoài',()=>BX.mc('{x}',['Sông Gianh','Thăng Long','Phú Xuân'],[['Ranh giới chia cắt Đàng Trong và Đàng Ngoài.',0,''],['Trung tâm của chúa Trịnh ở Đàng Ngoài.',1,''],['Thủ phủ của chúa Nguyễn ở Đàng Trong (thế kỉ XVIII).',2,'']])],
+ ['Bao nhiêu năm?',()=>BX.gap([[1527,'nhà Mạc thành lập'],[1771,'khởi nghĩa Tây Sơn'],[1789,'đại phá quân Thanh'],[1802,'nhà Nguyễn thành lập']])]],
+ nc:[['Vì sao trận Ngọc Hồi – Đống Đa được xem là thần tốc?','Quân Tây Sơn hành quân từ Phú Xuân ra Bắc rất nhanh, đánh trong <b>5 ngày Tết Kỷ Dậu</b> (1789) đã giải phóng Thăng Long.']]},
+'lsdl8-chauau':{g:[
+ ['Năm diễn ra sự kiện',()=>BX.yq([[1848,'"Tuyên ngôn của Đảng Cộng sản" ra đời'],[1861,'Nội chiến Mỹ bùng nổ'],[1871,'Công xã Pa-ri'],[1914,'Chiến tranh thế giới thứ nhất bùng nổ'],[1917,'Cách mạng tháng Mười Nga']])],
+ ['Ai là người?',()=>BX.mc('{x}',['C. Mác và Ph. Ăng-ghen','V. I. Lê-nin','A. Lin-côn'],[['Soạn thảo "Tuyên ngôn của Đảng Cộng sản".',0,''],['Lãnh đạo Cách mạng tháng Mười Nga.',1,''],['Tổng thống Mỹ thời nội chiến, xoá bỏ chế độ nô lệ.',2,'']])],
+ ['Bao nhiêu năm?',()=>BX.gap([[1914,'Chiến tranh thế giới I bắt đầu'],[1918,'Chiến tranh thế giới I kết thúc'],[1861,'Nội chiến Mỹ bắt đầu'],[1865,'Nội chiến Mỹ kết thúc'],[1871,'Công xã Pa-ri']])]],
+ nc:[['Công xã Pa-ri tồn tại bao lâu?','Khoảng <b>72 ngày</b> (18/3 – 28/5/1871).'],['Chiến tranh thế giới thứ nhất kéo dài mấy năm?','1914 – 1918: khoảng <b>4 năm</b>.']]},
+'lsdl8-khkt':{g:[
+ ['Nhà khoa học, nghệ sĩ',()=>BX.mc('{x}',['Ê-đi-xơn','Đác-uyn','Men-đê-lê-ép','Vích-to Huy-gô','Bết-tô-ven','Pa-xtơ'],[['Sáng chế bóng đèn điện.',0,''],['Thuyết tiến hoá.',1,''],['Bảng tuần hoàn các nguyên tố hoá học.',2,''],['Tiểu thuyết "Những người khốn khổ".',3,''],['Nhạc sĩ Đức, tác giả bản Giao hưởng số 9.',4,''],['Chế tạo vắc xin phòng bệnh dại.',5,'']])],
+ ['Năm phát minh',()=>BX.yq([[1869,'Bảng tuần hoàn của Men-đê-lê-ép'],[1876,'Điện thoại của Gra-ham Beo'],[1903,'Anh em Rai bay thử máy bay'],[1814,'Đầu máy xe lửa của Xti-phen-xơn']])]],
+ nc:[['Kể 2 phát minh thế kỉ XIX ảnh hưởng đến cuộc sống ngày nay.','Điện thoại, bóng đèn điện, máy điện tín, đầu máy xe lửa…']]},
+'lsdl8-chaua':{g:[
+ ['Năm diễn ra sự kiện',()=>BX.yq([[1840,'Chiến tranh thuốc phiện bùng nổ'],[1868,'Cuộc Duy tân Minh Trị ở Nhật Bản'],[1885,'Đảng Quốc đại Ấn Độ thành lập'],[1911,'Cách mạng Tân Hợi ở Trung Quốc']])],
+ ['Nước nào?',()=>BX.mc('{x}',['Trung Quốc','Nhật Bản','Ấn Độ'],[['Cách mạng Tân Hợi do Tôn Trung Sơn lãnh đạo.',0,''],['Thiên hoàng Minh Trị tiến hành cải cách.',1,''],['Thuộc địa của Anh, có Đảng Quốc đại.',2,''],['Thoát khỏi số phận thuộc địa, trở thành nước đế quốc.',1,'']])]],
+ nc:[['Vì sao Nhật Bản thoát khỏi thân phận thuộc địa?','Nhờ cuộc <b>Duy tân Minh Trị</b> (1868): cải cách toàn diện kinh tế, chính trị, giáo dục, quân sự theo phương Tây.']]},
+'lsdl8-vn19':{g:[
+ ['Năm diễn ra sự kiện',()=>BX.yq([[1802,'Nhà Nguyễn thành lập'],[1858,'Liên quân Pháp – Tây Ban Nha nổ súng ở Đà Nẵng'],[1862,'Hiệp ước Nhâm Tuất'],[1884,'Hiệp ước Pa-tơ-nốt'],[1885,'Chiếu Cần vương được ban ra'],[1911,'Nguyễn Tất Thành ra đi tìm đường cứu nước']])],
+ ['Ai lãnh đạo?',()=>BX.mc('{x}',['Phan Đình Phùng','Hoàng Hoa Thám','Nguyễn Trung Trực','Phan Bội Châu','Trương Định','Tôn Thất Thuyết'],[['Khởi nghĩa Hương Khê.',0,''],['Khởi nghĩa Yên Thế.',1,''],['Đốt tàu chiến Pháp trên sông Nhật Tảo.',2,''],['Phong trào Đông du.',3,''],['Được phong "Bình Tây đại nguyên soái".',4,''],['Phát động phong trào Cần vương cùng vua Hàm Nghi.',5,'']])],
+ ['Bao nhiêu năm?',()=>BX.gap([[1858,'Pháp nổ súng xâm lược'],[1884,'Hiệp ước Pa-tơ-nốt'],[1885,'Chiếu Cần vương'],[1911,'Bác Hồ ra đi tìm đường cứu nước']])],
+ ['Thế kỉ mấy?',()=>BX.cen(BX.pk([[1802,'Nhà Nguyễn thành lập'],[1858,'Pháp xâm lược Việt Nam'],[1911,'Nguyễn Tất Thành ra đi tìm đường cứu nước']]))]],
+ nc:[['Câu nói "Bao giờ người Tây nhổ hết cỏ nước Nam thì mới hết người Nam đánh Tây" là của ai?','<b>Nguyễn Trung Trực</b>.'],['Vì sao phong trào Cần vương thất bại?','Thiếu đường lối đúng đắn, lực lượng phân tán, lãnh đạo là văn thân sĩ phu theo hệ tư tưởng phong kiến.']]},
+'lsdl8-vitri':{g:[
+ ['Điểm cực',()=>BX.mc('{x} là điểm cực nào phần đất liền?',['Cực Bắc','Cực Nam','Cực Tây','Cực Đông'],[['Lũng Cú',0,''],['Đất Mũi',1,''],['A Pa Chải',2,''],['Mũi Đôi',3,'']])],
+ ['Tỉ lệ bản đồ',()=>BX.scale()],
+ ['Giờ địa phương',()=>{const [c,z]=BX.pk([['Luân Đôn (Anh)',0],['Tô-ki-ô (Nhật Bản)',9],['Pa-ri (Pháp)',1],['Bắc Kinh (Trung Quốc)',8],['Niu Đê-li (Ấn Độ)',5.5]]),h=BX.ri(8,20);const t=(h-7+z+24)%24;return{q:`Khi Hà Nội (UTC+7) là ${h} giờ thì ở ${c} (UTC${z>=0?'+':''}${BX.n(z)}) là mấy giờ? (ghi số giờ, 30 phút = ,5)`,a:t,u:'giờ',s:`${h} − 7 + ${BX.n(z)} = <b>${BX.n(t)} giờ</b> (bỏ qua giờ mùa hè).`}}],
+ ['Khoáng sản',()=>BX.mc('{x} tập trung chủ yếu ở đâu?',['Quảng Ninh','Thềm lục địa phía Nam','Tây Nguyên','Lào Cai'],[['Than đá',0,''],['Dầu mỏ và khí tự nhiên',1,''],['Bô-xít',2,''],['A-pa-tít',3,'']])]],
+ nc:[['Nêu ý nghĩa vị trí địa lí đối với khí hậu nước ta.','Nằm trong vùng <b>nội chí tuyến</b>, giáp biển, trong khu vực gió mùa ⇒ khí hậu nhiệt đới ẩm gió mùa.'],['Đỉnh núi cao nhất Việt Nam?','<b>Phan-xi-păng</b> (khoảng 3 143 m), dãy Hoàng Liên Sơn.']]},
+'lsdl8-khihau':{g:[
+ ['Biên độ nhiệt',()=>{const mn=BX.ri(14,20),mx=BX.ri(28,30);return{q:`Một trạm có nhiệt độ tháng thấp nhất ${mn}°C, cao nhất ${mx}°C. Biên độ nhiệt năm?`,a:mx-mn,u:'°C',s:`${mx} − ${mn} = <b>${mx-mn}°C</b>.`}}],
+ ['Nhiệt độ theo độ cao',()=>{const t=BX.ri(24,30),h=BX.pk([500,1000,1500,2000,3000]),r=Math.round((t-h/100*0.6)*10)/10;return{q:`Chân núi nhiệt độ ${t}°C. Cứ lên cao 100 m nhiệt độ giảm 0,6°C. Ở độ cao ${BX.n(h)} m nhiệt độ khoảng bao nhiêu?`,a:r,u:'°C',s:`${t} − ${h/100} × 0,6 = <b>${BX.n(r)}°C</b>.`}}],
+ ['Nhiệt độ trung bình',()=>{const T=Array.from({length:4},()=>BX.ri(15,30));const s=T.reduce((a,b)=>a+b,0);return{q:`Nhiệt độ đo lúc 1h, 7h, 13h, 19h là ${T.join('°C, ')}°C. Nhiệt độ trung bình ngày?`,a:s/4,u:'°C',s:`(${T.join(' + ')}) : 4 = <b>${BX.n(s/4)}°C</b>.`}}],
+ ['Gió mùa, sông ngòi',()=>BX.mc('{x}',['Gió mùa Đông Bắc','Gió mùa Tây Nam','Sông Hồng','Sông Mê Công (Cửu Long)'],[['Gió gây ra mùa đông lạnh ở miền Bắc.',0,''],['Gió mang mưa lớn vào mùa hạ.',1,''],['Hệ thống sông có nước màu đỏ phù sa, chảy qua Hà Nội.',2,''],['Sông đổ ra biển bằng nhiều cửa ở Nam Bộ.',3,'']])]],
+ nc:[['Vì sao khí hậu nước ta có tính chất ẩm?','Giáp <b>Biển Đông</b> rộng lớn, gió mùa mang hơi ẩm ⇒ lượng mưa lớn 1 500 – 2 000 mm/năm, độ ẩm trên 80%.']]},
+'lsdl8-dat':{g:[
+ ['Nhóm đất',()=>BX.mc('{x}',['Đất feralit','Đất phù sa','Đất mùn núi cao'],[['Nhóm đất chiếm diện tích lớn nhất (khoảng 65%).',0,''],['Phân bố ở đồng bằng, thích hợp trồng lúa.',1,''],['Phân bố ở vùng núi cao trên 1 600 – 1 700 m.',2,''],['Màu đỏ vàng, nhiều sắt, nhôm, ở vùng đồi núi thấp.',0,'']])],
+ ['Bảo vệ đất, rừng',()=>BX.mc('"{x}"',['Bảo vệ','Gây hại'],[['Trồng rừng phủ xanh đồi trọc',0,''],['Canh tác ruộng bậc thang',0,''],['Phá rừng làm nương rẫy',1,''],['Lạm dụng phân bón hoá học',1,'']])],
+ ['Tỉ lệ che phủ rừng',()=>{const S=BX.pk([1000,2000,5000]),p=BX.ri(20,60);return{q:`Một tỉnh có ${BX.n(S)} km², trong đó ${BX.n(S*p/100)} km² là rừng. Tỉ lệ che phủ rừng là bao nhiêu phần trăm?`,a:p,u:'%',s:`${BX.n(S*p/100)} : ${BX.n(S)} × 100 = <b>${p}%</b>.`}}]],
+ nc:[['Kể tên 3 vườn quốc gia của nước ta.','Cúc Phương, Ba Vì, Phong Nha – Kẻ Bàng, Bạch Mã, Cát Tiên…'],['Vì sao đất feralit dễ bị thoái hoá?','Ở vùng đồi núi dốc, mưa lớn ⇒ xói mòn, rửa trôi nếu mất lớp phủ thực vật.']]},
+'lsdl8-bien':{g:[
+ ['Vùng biển',()=>BX.mc('{x}',['Lãnh hải','Vùng đặc quyền kinh tế','Nội thuỷ'],[['Rộng 12 hải lí tính từ đường cơ sở.',0,''],['Rộng 200 hải lí tính từ đường cơ sở.',1,''],['Vùng nước phía trong đường cơ sở.',2,'']])],
+ ['Hải lí ra km',()=>{const n=BX.pk([12,24,200,50,100]);return{q:`1 hải lí = 1 852 m. ${n} hải lí bằng bao nhiêu ki-lô-mét?`,a:Math.round(n*1.852*1000)/1000,u:'km',s:`${n} × 1,852 = <b>${BX.n(Math.round(n*1.852*1000)/1000)} km</b>.`}}],
+ ['Quần đảo',()=>BX.mc('Quần đảo {x} thuộc đơn vị hành chính nào?',['Thành phố Đà Nẵng','Tỉnh Khánh Hoà'],[['Hoàng Sa',0,''],['Trường Sa',1,'']])]],
+ nc:[['Nêu 3 tài nguyên của Biển Đông.','Hải sản, dầu khí, muối, cát, du lịch biển.']]},
+'lsdl8-chautho':{g:[
+ ['Châu thổ nào?',()=>BX.mc('{x}',['Châu thổ sông Hồng','Châu thổ sông Cửu Long'],[['Có hệ thống đê bao quanh dài hàng nghìn ki-lô-mét.',0,''],['Có chợ nổi, kênh rạch chằng chịt.',1,''],['Gắn với nền văn minh Văn Lang – Âu Lạc.',0,''],['Gắn với văn hoá Óc Eo của Phù Nam.',1,''],['Diện tích khoảng 40 000 km², lớn nhất nước ta.',1,'']])]],
+ nc:[['Vì sao người dân châu thổ sông Hồng đắp đê?','Để <b>chống lũ</b> sông Hồng, bảo vệ đồng ruộng và làng xóm.']]},
+'lsdl8-chuquyen':{g:[
+ ['Bằng chứng chủ quyền',()=>BX.mc('{x}',['Đội Hoàng Sa','Vua Minh Mạng','Luật Biển Việt Nam','Công ước Luật Biển 1982'],[['Thời chúa Nguyễn, ra Hoàng Sa khai thác sản vật, đo đạc.',0,''],['Năm 1836 cho cắm mốc, dựng bia chủ quyền ở Hoàng Sa.',1,''],['Được Quốc hội thông qua năm 2012.',2,''],['Cơ sở pháp lí quốc tế về các vùng biển (UNCLOS).',3,'']])]],
+ nc:[['Học sinh có thể làm gì để góp phần bảo vệ chủ quyền biển đảo?','Tìm hiểu lịch sử, luật biển; tuyên truyền; ủng hộ chiến sĩ và ngư dân; phản đối thông tin sai lệch.']]},
 };
 function btRender(){const r=location.hash.slice(1),B=BTL[r];if(!B||document.getElementById('bt-sec'))return;const st={ok:0,all:0},cur=[];
  const sec=document.createElement('section');sec.className='band btl';sec.id='bt-sec';
