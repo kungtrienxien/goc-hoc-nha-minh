@@ -39,3 +39,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Luyện tập Tin học 5: bài tự sinh và bài nâng cao cho 4 trang chủ đề
 - Luyện tập Khoa học 5: dạng chọn đáp án tự sinh và bài tính, bài nâng cao cho 6 chủ đề
 - Luyện tập KHTN 8 phần Sinh (cơ thể người, sinh vật và môi trường) và Mở đầu (an toàn phòng thí nghiệm)
+- Luyện tập Tiếng Anh 5 và 8: chọn đáp án, gõ đáp án (chia động từ, quốc tịch, số thứ tự...), bài nâng cao
