@@ -36,3 +36,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Xáo ngẫu nhiên thứ tự đáp án trong mọi bài ôn nhanh (đổi mỗi lần mở trang)
 - Tin học 8 Chủ đề 4b (Bài 8b – 11b): chỉnh sửa ảnh với GIMP; máy biến đổi ảnh, máy lớp ảnh
 - Luyện tập Tin học 8: bài tự sinh và bài nâng cao cho cả 5 trang chương
+- Luyện tập Tin học 5: bài tự sinh và bài nâng cao cho 4 trang chủ đề

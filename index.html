@@ -8679,6 +8679,39 @@ const BTL={
  ['Chương trình in các số từ 1 đến 10 nhưng in ra 1 đến 9. Lỗi có thể ở đâu và sửa thế nào?','Điều kiện lặp sai (ví dụ "lặp đến khi i = 10" kiểm tra trước khi in). Sửa thành <b>lặp đến khi i > 10</b> hoặc lặp 10 lần. Đây là lỗi <b>logic</b>, gỡ bằng cách chạy từng bước.'],
  ['Tìm số lớn nhất trong 3 số a, b, c bằng cấu trúc rẽ nhánh.','max ← a; nếu b > max thì max ← b; nếu c > max thì max ← c; nói max.'],
  ['Tính tổng các số chẵn từ 2 đến 100 bằng vòng lặp. Kết quả?','tổng ← 0; lặp i từ 2 đến 100 bước 2: tổng ← tổng + i. Kết quả <b>2550</b>.']]},
+/* ===== TIN HỌC 5 ===== */
+'tin5-a':{g:[
+ ['Đếm tệp trong thư mục',()=>{const n=BX.ri(2,6),k=BX.ri(2,9);return{q:`Thư mục "Lớp 5A" có ${n} thư mục con, mỗi thư mục con chứa ${k} tệp. Có tất cả bao nhiêu tệp?`,a:n*k,u:'tệp',s:`${n} × ${k} = <b>${n*k} tệp</b>.`}}],
+ ['Trang kết quả tìm kiếm',()=>{const k=BX.ri(11,58);return{q:`Mỗi trang kết quả tìm kiếm có 10 kết quả. Kết quả thứ ${k} nằm ở trang thứ mấy?`,a:Math.ceil(k/10),s:`Trang 1: kết quả 1–10, trang 2: 11–20… ⇒ kết quả ${k} ở <b>trang ${Math.ceil(k/10)}</b>.`}}],
+ ['Tốc độ gõ phím',()=>{const v=BX.pk([10,12,15,20,25]),t=BX.ri(2,8);return{q:`Em gõ được ${v} từ mỗi phút. Gõ đoạn văn ${v*t} từ mất bao nhiêu phút?`,a:t,u:'phút',s:`${v*t} : ${v} = <b>${t} phút</b>.`}}],
+ ['Đường dẫn thư mục',()=>{const L=['D:','HocTap','Lop5','Toan','BaiTap'].slice(0,BX.ri(3,5));return{q:`Tệp nằm ở <b>${L.join('\\')}\\bai1.docx</b>. Tệp nằm trong bao nhiêu thư mục lồng nhau (không tính ổ đĩa)?`,a:L.length-1,u:'thư mục',s:`Các thư mục: ${L.slice(1).join(' → ')} ⇒ <b>${L.length-1}</b>.`}}]],
+ nc:[['Muốn tìm cách làm diều bằng giấy, nên gõ từ khoá nào cho hiệu quả?','Ngắn gọn, đúng ý: <b>"cách làm diều giấy"</b>. Có thể thêm "cho học sinh" để kết quả phù hợp hơn.'],
+ ['Đặt tên tệp thế nào cho dễ tìm?','Tên ngắn, rõ nội dung, có thể kèm ngày: ví dụ <b>Toan_Baitap_0912</b>; lưu vào đúng thư mục môn học.'],
+ ['Gặp trang web lạ yêu cầu nhập mật khẩu tài khoản, em làm gì?','<b>Không nhập</b>, đóng trang và báo cho bố mẹ hoặc thầy cô.']]},
+'tin5-b':{g:[
+ ['Số trang văn bản',()=>{const k=BX.pk([20,25,30,40]),n=BX.ri(30,170);return{q:`Mỗi trang chứa ${k} dòng. Văn bản dài ${n} dòng cần bao nhiêu trang?`,a:Math.ceil(n/k),u:'trang',s:`${n} : ${k} = ${BX.n(n/k)} ⇒ cần <b>${Math.ceil(n/k)} trang</b> (trang cuối không đầy cũng tính 1 trang).`}}],
+ ['Thu nhỏ ảnh giữ tỉ lệ',()=>{const [w,h]=BX.pk([[8,6],[12,9],[10,8],[16,12]]),W=w/2;return{q:`Ảnh chèn vào văn bản rộng ${w} cm, cao ${h} cm. Kéo góc ảnh để chiều rộng còn ${W} cm (giữ tỉ lệ). Chiều cao mới bao nhiêu cm?`,a:h/2,u:'cm',s:`Chiều rộng giảm một nửa thì chiều cao cũng giảm một nửa: <b>${BX.n(h/2)} cm</b>.`}}],
+ ['Cỡ chữ',()=>{const a=BX.pk([12,14,16]),b=a+BX.pk([2,4,6,8]);return{q:`Tiêu đề cỡ chữ ${b}, nội dung cỡ chữ ${a}. Tiêu đề lớn hơn mấy cỡ?`,a:b-a,s:`${b} − ${a} = <b>${b-a}</b>.`}}]],
+ nc:[['Em lấy một bài thơ trên mạng để đưa vào bài trình bày. Em cần làm gì để tôn trọng bản quyền?','Ghi rõ <b>tên tác giả và nguồn</b>; không sửa rồi nhận là của mình.'],
+ ['Nên định dạng tiêu đề văn bản thế nào?','Cỡ chữ to hơn, <b>in đậm</b>, căn giữa; nội dung cỡ nhỏ hơn, căn đều hai bên.'],
+ ['Phím tắt in đậm, in nghiêng, gạch chân?','<b>Ctrl + B</b>, <b>Ctrl + I</b>, <b>Ctrl + U</b>.']]},
+'tin5-c':{g:[
+ ['Lặp lại n lần',()=>{const n=BX.ri(3,10),s=BX.pk([5,10,20,25,30]);return{q:`Lặp lại ${n} lần [di chuyển ${s} bước]. Nhân vật đi tổng cộng bao nhiêu bước?`,a:n*s,u:'bước',s:`${n} × ${s} = <b>${n*s} bước</b>.`}}],
+ ['Vẽ đa giác đều',()=>{const n=BX.pk([3,4,5,6,8,10,12]);return{q:`Để vẽ hình ${n} cạnh đều: lặp lại ${n} lần [di chuyển 50 bước, xoay ? độ]. Số độ cần xoay?`,a:360/n,u:'độ',s:`Đi hết một vòng xoay đủ 360°: 360 : ${n} = <b>${BX.n(360/n)}°</b>.`}}],
+ ['Chu vi hình vẽ',()=>{const a=BX.pk([40,50,60,80,100]);return{q:`Lặp lại 4 lần [di chuyển ${a} bước, xoay 90 độ]. Tổng quãng đường nhân vật đi?`,a:4*a,u:'bước',s:`4 × ${a} = <b>${4*a} bước</b> (vẽ hình vuông cạnh ${a}).`}}],
+ ['Cấu trúc rẽ nhánh',()=>{const d=BX.ri(3,10),t=BX.pk([5,7,8]);return{q:`Nếu điểm ≥ ${t} thì nhân vật nói "Giỏi quá!" (1), nếu không thì nói "Cố lên!" (2). Điểm = ${d}. Nhân vật nói câu số mấy?`,a:d>=t?1:2,s:`${d} ${d>=t?'≥':'<'} ${t} ⇒ câu <b>${d>=t?'1 "Giỏi quá!"':'2 "Cố lên!"'}</b>.`}}],
+ ['Cấu trúc tuần tự',()=>{const x=BX.ri(-100,100),a=BX.ri(10,60),b=BX.ri(10,60);return{q:`Nhân vật ở x = ${x}. Lần lượt: thay đổi x một lượng ${a}, rồi thay đổi x một lượng −${b}. x cuối cùng?`,a:x+a-b,s:`${x} + ${a} − ${b} = <b>${x+a-b}</b>.`}}]],
+ nc:[['Viết chương trình để mèo đi qua lại không ngừng trên sân khấu.','Lặp lại mãi [di chuyển 10 bước; nếu chạm cạnh thì bật lại].'],
+ ['Muốn vẽ hình tam giác đều cạnh 100, viết các lệnh thế nào?','Lặp lại 3 lần [di chuyển 100 bước; xoay <b>120</b> độ].'],
+ ['Vì sao nên dùng lệnh lặp thay vì viết đi viết lại một lệnh?','Chương trình <b>ngắn gọn</b>, dễ đọc, dễ sửa (chỉ đổi số lần lặp).']]},
+'tin5-d':{g:[
+ ['Biến đếm điểm',()=>{const k=BX.pk([1,2,5,10]),n=BX.ri(3,15);return{q:`Điểm ← 0. Mỗi lần bắt được táo, điểm tăng ${k}. Bắt được ${n} quả. Điểm bằng bao nhiêu?`,a:n*k,s:`0 + ${n} × ${k} = <b>${n*k}</b>.`}}],
+ ['Đếm ngược thời gian',()=>{const t=BX.pk([30,45,60,90]),p=BX.ri(5,25);return{q:`Thời gian ← ${t}. Mỗi giây thời gian giảm 1. Sau ${p} giây còn bao nhiêu?`,a:t-p,u:'giây',s:`${t} − ${p} = <b>${t-p} giây</b>.`}}],
+ ['Biểu thức trong chương trình',()=>{const a=BX.ri(2,9),b=BX.ri(1,9),c=BX.ri(2,5);return{q:`a = ${a}, b = ${b}. Kết quả của (a + b) × ${c}?`,a:(a+b)*c,s:`(${a} + ${b}) × ${c} = ${a+b} × ${c} = <b>${(a+b)*c}</b>.`}}],
+ ['Máy tính nhẩm',()=>{const a=BX.ri(10,99),b=BX.ri(10,99),[o,v]=BX.pk([['+',a+b],['−',Math.max(a,b)-Math.min(a,b)],['×',a*b]]);const [x,y]=o==='−'?[Math.max(a,b),Math.min(a,b)]:[a,b];return{q:`Chương trình hỏi "Số thứ nhất?" em nhập ${x}, "Số thứ hai?" em nhập ${y}, rồi nói kết quả của số thứ nhất ${o} số thứ hai. Máy nói gì?`,a:v,s:`${x} ${o} ${y} = <b>${v}</b>.`}}]],
+ nc:[['Trò chơi: bắt được táo +1 điểm, bắt nhầm bom −2 điểm. Bắt 10 táo và 2 bom thì được mấy điểm?','10 − 4 = <b>6 điểm</b>.'],
+ ['Viết kịch bản trò chơi đố vui: hỏi 7 × 8 = ?, trả lời đúng thì khen, sai thì nhắc đáp án.','Hỏi "7 × 8 = ?" và đợi; nếu trả lời = 56 thì nói "Đúng rồi!", nếu không thì nói "Đáp án là 56".'],
+ ['Chương trình chạy chưa đúng ý, em làm gì?','<b>Chạy thử</b> từng phần, xem lệnh nào sai, sửa rồi chạy lại.']]},
 };
 function btRender(){const r=location.hash.slice(1),B=BTL[r];if(!B||document.getElementById('bt-sec'))return;const st={ok:0,all:0},cur=[];
  const sec=document.createElement('section');sec.className='band btl';sec.id='bt-sec';
