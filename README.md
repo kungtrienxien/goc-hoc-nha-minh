@@ -46,3 +46,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Luyện tập GDCD 8, Đạo đức 5, Công nghệ 8 (bản vẽ, truyền động, định luật Ôm, tiền điện) và Công nghệ 5
 - Bảng tiến độ luyện tập (#tien-do): lưu kết quả từng lần kiểm tra theo hồ sơ bé, biểu đồ 14 ngày, bài nên ôn lại, bài chưa luyện
 - Đồng bộ nhiều máy: mã đồng bộ (chép/dán hoặc tệp) gộp hồ sơ, bài đã thuộc, tiến độ luyện tập; tự đồng bộ khi mở trên claude.ai cùng tài khoản
+- Luyện tập Âm nhạc 5 (tên nốt, trường độ, đếm phách, nhạc cụ) và Mĩ thuật 5 (pha màu, đậm nhạt, nguyên lí tạo hình, tranh dân gian, chất liệu)
