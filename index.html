@@ -8505,7 +8505,7 @@ function syncUI(el,K,redraw){const st=SY.cloud==='on'?'🟢 Đang tự đồng b
  const out=el.querySelector('#sy-out'),msg=el.querySelector('#sy-msg');
  el.querySelector('#sy-mk').onclick=async()=>{out.value=await syncPack();el.querySelector('#sy-cp').disabled=false;el.querySelector('#sy-dl').disabled=false;msg.textContent=`Mã dài ${out.value.length} kí tự.`};
  el.querySelector('#sy-cp').onclick=async()=>{try{await navigator.clipboard.writeText(out.value);msg.textContent='✅ Đã chép mã.'}catch(e){out.select();document.execCommand('copy');msg.textContent='✅ Đã chép mã.'}};
- el.querySelector('#sy-dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out.value],{type:'text/plain'}));a.download='goc-hoc-dong-bo.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+ el.querySelector('#sy-dl').onclick=async()=>{if(window.claude&&claude.use){try{const dl=await claude.use('downloads');if(dl){try{await dl.save({filename:'goc-hoc-dong-bo.txt',data:out.value});msg.textContent='✅ Đã lưu tệp.'}catch(e){msg.textContent='Chưa lưu được tệp, hãy dùng nút Chép mã.'}return}}catch(e){}}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out.value],{type:'text/plain'}));a.download='goc-hoc-dong-bo.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
  const doIn=async v=>{try{const n=await syncUnpack(v);msg.textContent=n?`✅ Đã gộp dữ liệu từ ${n} máy.`:'Dữ liệu này đã có sẵn hoặc là của chính máy này.';if(n)redraw()}catch(e){msg.textContent='❌ Mã không đúng. Hãy chép lại đầy đủ mã bắt đầu bằng GHN1.'}};
  el.querySelector('#sy-im').onclick=()=>doIn(el.querySelector('#sy-in').value);
  el.querySelector('#sy-f').onchange=e=>{const f=e.target.files[0];if(f)f.text().then(doIn)}}
