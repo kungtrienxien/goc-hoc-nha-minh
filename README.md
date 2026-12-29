@@ -44,3 +44,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Luyện tập Lịch sử và Địa lí 5, 8: năm sự kiện, thế kỉ, khoảng cách năm, tỉ lệ bản đồ, giờ địa phương, nhiệt độ, nhân vật, vùng biển
 - Luyện tập Ngữ văn 8 (10 bài) và Tiếng Việt 5 (8 chủ điểm): tác phẩm – tác giả, thể loại, biện pháp tu từ, từ loại, kiểu câu, liên kết câu
 - Luyện tập GDCD 8, Đạo đức 5, Công nghệ 8 (bản vẽ, truyền động, định luật Ôm, tiền điện) và Công nghệ 5
+- Bảng tiến độ luyện tập (#tien-do): lưu kết quả từng lần kiểm tra theo hồ sơ bé, biểu đồ 14 ngày, bài nên ôn lại, bài chưa luyện
