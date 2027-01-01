@@ -47,3 +47,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Bảng tiến độ luyện tập (#tien-do): lưu kết quả từng lần kiểm tra theo hồ sơ bé, biểu đồ 14 ngày, bài nên ôn lại, bài chưa luyện
 - Đồng bộ nhiều máy: mã đồng bộ (chép/dán hoặc tệp) gộp hồ sơ, bài đã thuộc, tiến độ luyện tập; tự đồng bộ khi mở trên claude.ai cùng tài khoản
 - Luyện tập Âm nhạc 5 (tên nốt, trường độ, đếm phách, nhạc cụ) và Mĩ thuật 5 (pha màu, đậm nhạt, nguyên lí tạo hình, tranh dân gian, chất liệu)
+- Lớp 1–3: Toán, Tiếng Việt, TNXH, Đạo đức, Tiếng Anh 3, Tin học 3, Công nghệ 3 (bài, câu đố, luyện tập)
