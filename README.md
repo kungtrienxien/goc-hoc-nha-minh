@@ -49,3 +49,4 @@ Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt g
 - Luyện tập Âm nhạc 5 (tên nốt, trường độ, đếm phách, nhạc cụ) và Mĩ thuật 5 (pha màu, đậm nhạt, nguyên lí tạo hình, tranh dân gian, chất liệu)
 - Lớp 1–3: Toán, Tiếng Việt, TNXH, Đạo đức, Tiếng Anh 3, Tin học 3, Công nghệ 3 (bài, câu đố, luyện tập)
 - Lớp 4 (Toán, TV, TA, Khoa học, LSĐL, Đạo đức, Tin, CN) + Âm nhạc, Mĩ thuật, Tiếng Pháp lớp 1–4
+- Tách nhỏ lớp 1–2 theo từng chủ đề (66 bài)
